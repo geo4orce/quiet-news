@@ -327,10 +327,10 @@
         "request": {
           "fingerprint": "32918c5b147a7330ec8922b107d829add9dd70a2cf6a7b770b5c6732184ad986",
           "claimId": "30a42acb-dedd-45ab-9f2b-7c3ba8ebb529",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-11-28T23:07:52.784Z",
-          "responseId": null
+          "responseId": "resp_039a5b4199525955006b0b5ecca40c87d1b263a9e4dfb321ad"
         },
         "result": null,
         "observedAt": "2026-11-28T23:07:52.694Z"
