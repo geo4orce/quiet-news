@@ -327,13 +327,169 @@
         "request": {
           "fingerprint": "32918c5b147a7330ec8922b107d829add9dd70a2cf6a7b770b5c6732184ad986",
           "claimId": "30a42acb-dedd-45ab-9f2b-7c3ba8ebb529",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-11-28T23:07:52.784Z",
           "responseId": "resp_039a5b4199525955006b0b5ecca40c87d1b263a9e4dfb321ad"
         },
-        "result": null,
-        "observedAt": "2026-11-28T23:07:52.694Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "UKMTO said the armed individuals who boarded a cargo ship southwest of Balhaf at 06:30 UTC on November 28 subsequently left, the crew were safe, and the vessel was proceeding to its next port. Reuters said responsibility remained unclear. Earlier, three Puntland security officials told AFP the vessel was the Panama-flagged MV Marsa Virgo, operated by UAE-based Marsa Ocean Shipping, and attributed the seizure to six Somali gunmen. They reported 19 crew sheltering in a safe room and the ship heading toward Somalia. UKMTO did not independently confirm those identification and attribution details.",
+                "category": "maritime-security",
+                "title": "UKMTO says armed boarders leave cargo ship off Yemen and crew are safe",
+                "event_date": "2026-11-28",
+                "candidate_id": "yemen-cargo-ship-seizure-2026-11-28",
+                "geography": "Gulf of Aden, southwest of Balhaf, Yemen",
+                "sources": [
+                  {
+                    "name": "Reuters via Devdiscourse",
+                    "url": "https://www.devdiscourse.com/article/international/4013467-armed-individuals-exit-ship-off-yemen-with-crew-safe-says-uk-agency"
+                  },
+                  {
+                    "name": "UK Maritime Trade Operations",
+                    "url": "https://www.ukmto.org/-/media/ukmto/products/20261128-ukmto_warning_225_26.pdf"
+                  },
+                  {
+                    "name": "AFP via Arab News",
+                    "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"
+                  }
+                ]
+              },
+              {
+                "summary": "AP reported November 28, citing an anonymous person familiar with the incident, that the Air Force Cloud One intrusion occurred in early 2026 and did not affect mission-critical or classified systems. The person said the threat had been mitigated and an investigation involving White House security councils continued. The Air Force declined to discuss specific networks' operational status. These are newly reported assessments of the breach disclosed by Reuters on November 27, not evidence of a new November 28 intrusion.",
+                "category": "cybersecurity",
+                "title": "AP source says Air Force cloud breach spared critical and classified systems",
+                "event_date": "2026-11-28",
+                "candidate_id": "air-force-cloud-one-impact-assessment-2026-11-28",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Associated Press via CityNews",
+                    "url": "https://toronto.citynews.ca/2026/11/28/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+                  }
+                ]
+              },
+              {
+                "summary": "UN special rapporteur Francesca Albanese left Costa Rica on November 28 and arrived in Mexico City at approximately 16:30 UTC, Reuters reported. Costa Rican authorities had denied her entry on November 26, citing an alleged international terrorism-related alert without publicly providing evidence; Albanese rejected the allegation. AP reported that a court blocked her deportation and later permitted a hotel stay before departure. Her entry ban remained in place. She had spent more than 50 hours at the airport after traveling to receive an honorary degree.",
+                "category": "diplomacy",
+                "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica entry refusal",
+                "event_date": "2026-11-28",
+                "candidate_id": "albanese-costa-rica-departure-mexico-2026-11-28",
+                "geography": "Costa Rica and Mexico City, Mexico",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/UN%2Brapporteur%2BAlbanese%2Barrives%2Bin%2BMexico%2Bafter%2BCosta%2BRica%2Bbarred%2Bher%2Bentry/27409598.html"
+                  },
+                  {
+                    "name": "Associated Press via ABC News",
+                    "url": "https://abcnews.com/amp/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310"
+                  }
+                ]
+              },
+              {
+                "summary": "Rivers overflowed across northern Peru and coastal Ecuador on November 28, prompting evacuations, rescues and road closures. In Ecuador's Esmeraldas province, police and firefighters evacuated families after two rivers burst their banks. More than 50 road sections nationwide had sustained flood or landslide damage by Saturday morning. Peru's Tumbes River rose to nearly twice the level authorities consider dangerous, flooding homes, schools and farmland. Ecuador's reported 34 deaths were cumulative since late August, not a November 28 death toll.",
+                "category": "disaster",
+                "title": "Overflowing rivers force evacuations in Peru and Ecuador",
+                "event_date": "2026-11-28",
+                "candidate_id": "peru-ecuador-river-flooding-2026-11-28",
+                "geography": "Northern Peru and coastal Ecuador",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/el-nino-peru-ecuador-floods-weather-storms-004a80e269d4f28c882f583c4c42854b"
+                  }
+                ]
+              },
+              {
+                "summary": "The International Tribunal for the Law of the Sea rejected Argentina's request for provisional measures to halt British-authorized hydrocarbon activity near the Falkland Islands on November 28. Argentina had sought suspension of the Sea Lion project and restrictions on new resource-exploitation authorizations while arbitration proceedings continued. The tribunal's order concerns interim measures; it does not settle sovereignty over the islands or constitute a final merits judgment in the underlying arbitration.",
+                "category": "international-law",
+                "title": "Maritime tribunal rejects Argentina's interim bid to halt Falklands oil activity",
+                "event_date": "2026-11-28",
+                "candidate_id": "itlos-argentina-falklands-interim-measures-2026-11-28",
+                "geography": "Hamburg, Germany; Falkland Islands / Islas Malvinas, South Atlantic",
+                "sources": [
+                  {
+                    "name": "International Tribunal for the Law of the Sea — order",
+                    "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf"
+                  },
+                  {
+                    "name": "International Tribunal for the Law of the Sea — separate opinion",
+                    "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_sepop_Infante_Caffi_orig.pdf"
+                  },
+                  {
+                    "name": "International Tribunal for the Law of the Sea — press release",
+                    "url": "https://www.itlos.org/fileadmin/itlos/documents/press_releases_english/PR_406_en.pdf"
+                  }
+                ]
+              },
+              {
+                "summary": "World Liberty Financial's WLFI token lost approximately half its value from late November 27 into early November 28, Reuters reported, trading around $0.018 on Saturday morning versus $0.039 a day earlier. Binance said it was reviewing market activity and execution data after reports of automatically closed perpetual-futures positions. At 3:09 p.m. Eastern on November 28, World Liberty said it had sold treasury-owned ETH and mETH to reduce debt and consolidate collateral, while asserting it had sold no WLFI tokens in that process. The cause of the abrupt selloff remained unclear.",
+                "category": "finance",
+                "title": "World Liberty token falls sharply as Binance reviews trading activity",
+                "event_date": "2026-11-28",
+                "candidate_id": "world-liberty-wlfi-selloff-response-2026-11-28",
+                "geography": "United States and global cryptocurrency markets",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Trump-backed%2BWorld%2BLiberty%2Bcrypto%2Btoken%2Bfalls%2Baround%2B50%25%2Bovernight/27409590.html"
+                  },
+                  {
+                    "name": "The Block",
+                    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+                  }
+                ]
+              },
+              {
+                "summary": "Local sources told Narinjara that a Myanmar military aircraft bombed a wedding-preparation site near Moe Bye around noon on November 28. AFP subsequently cited an aid organization's leader reporting 21 deaths, including five children, and more than 40 wounded. The military could not be reached for comment.",
+                "category": "conflict",
+                "title": "Aid organization reports 21 killed in strike on Myanmar wedding venue",
+                "event_date": "2026-11-28",
+                "candidate_id": "myanmar-moe-bye-wedding-airstrike-2026-11-28",
+                "geography": "Moe Bye area, Shan–Kayah border region, Myanmar",
+                "sources": [
+                  {
+                    "name": "Narinjara",
+                    "url": "https://www.narinjara.com/news/detail/6b0acb80269f750656342367"
+                  },
+                  {
+                    "name": "AFP via The Guardian",
+                    "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-11-28"
+          },
+          "metadata": {
+            "responseId": "resp_039a5b4199525955006b0b5ecca40c87d1b263a9e4dfb321ad",
+            "requestId": "req_f7ff87c83a5342cfb2350cab79c4a45c",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1199,
+            "inputTokens": 57325,
+            "outputTokens": 3373,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-11-28",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 84926,
+            "attemptDurationMs": 84926,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-11-28T23:07:52.694Z",
+        "capturedAt": "2026-11-28T23:09:17.710Z"
       }
     ],
     "sift": null
