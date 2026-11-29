@@ -261,13 +261,119 @@
         "request": {
           "fingerprint": "da802ce2a0728bb1aecea7fdc1ccd5ffeb8cb79bd1e83bb1c7750a265546be0f",
           "claimId": "b6528f51-607e-4d58-b874-6f4d28b19684",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-11-29T23:07:54.306Z",
           "responseId": "resp_0d5a5c9229e9b330006b0cb04e42b487d29ceba6dc6e0ac796"
         },
-        "result": null,
-        "observedAt": "2026-11-29T23:07:54.199Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Prime Minister Pedro Sánchez conceded defeat in Spain’s November 29 parliamentary election, congratulating Popular Party leader Alberto Núñez Feijóo by telephone, according to Sánchez’s spokesperson. RTVE and El País called the election for the PP while counting continued. Reuters, citing state news agency EFE, reported that the PP and far-right Vox had secured a combined parliamentary majority. No coalition agreement or new government had been announced.",
+                "category": "politics",
+                "title": "Sánchez concedes Spanish election as PP and Vox secure combined majority",
+                "event_date": "2026-11-29",
+                "candidate_id": "spain-snap-general-election-voting-opens",
+                "geography": "Spain",
+                "sources": [
+                  {
+                    "name": "Sky News",
+                    "url": "https://news.sky.com/story/spain-election-latest-far-right-hoping-to-exploit-pms-snap-vote-gamble-as-spaniards-go-to-polls-13616562?postid=12944544"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Spain%27s%2BPM%2BSanchez%2Bconcedes%2Bdefeat%2Bin%2Belection%2C%2BEFE%2Breports/27409726.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Jordan’s Court of Cassation on November 29 upheld death sentences against three men convicted over the October 23 attack during a funeral at Saint George’s Orthodox Church in Hmoud, state news agency Petra reported. The court also upheld prison sentences of six and three years for two other defendants; the rulings are final. The Public Security Directorate announced Sunday that another victim had died of injuries, raising the attack’s death toll from nine to 10. Thirty-four people were wounded in the attack.",
+                "category": "justice",
+                "title": "Jordan upholds church-attack death sentences as reported toll rises to 10",
+                "event_date": "2026-11-29",
+                "candidate_id": "jordan-church-attack-death-sentences-upheld",
+                "geography": "Jordan",
+                "sources": [
+                  {
+                    "name": "The National",
+                    "url": "https://www.thenationalnews.com/news/mena/2026/11/29/jordan-court-upholds-death-sentences-for-three-men-over-deadly-church-attack/"
+                  },
+                  {
+                    "name": "Reuters via HUM News",
+                    "url": "https://www.humenglish.com/news/1000098/jordans-court-upholds-death-sentences-for-perpetrators-of-deadly-church-attack"
+                  }
+                ]
+              },
+              {
+                "summary": "Swiss voters approved a revision of arms-export rules in the November 29 referendum, with 54.29% supporting it in provisional final results. The revision would relax restrictions for 36 partner countries, subject to neutrality and international-law obligations. In the other nationwide ballots, 59.8% approved an initiative against private use of loud fireworks, while voters rejected a VAT increase to fund an additional state pension payment and a proposal to change taxation of married couples. The votes do not establish that the measures took effect immediately.",
+                "category": "politics",
+                "title": "Swiss voters approve arms-export revision and loud-fireworks initiative",
+                "event_date": "2026-11-29",
+                "candidate_id": "switzerland-referendum-arms-exports-fireworks",
+                "geography": "Switzerland",
+                "sources": [
+                  {
+                    "name": "SWI swissinfo.ch",
+                    "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
+                  },
+                  {
+                    "name": "Anadolu Agency",
+                    "url": "https://www.aa.com.tr/en/politics/swiss-voters-approve-easing-arms-export-re-export-restrictions/4142190"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/switzerland-referendum-weapons-exports-b8922fa3c149e88220398332bcce50e0"
+                  }
+                ]
+              },
+              {
+                "summary": "Israel announced on November 29 that it would allow an International Stabilization Force into Gaza, The Times of Israel reported. Board of Peace representative Nickolay Mladenov said Israel had signed a Status of Forces Agreement regulating the multinational force and that the agreement paved the way for an initial deployment. The announcement concerned authorization and preparations; it did not establish that the force had entered Gaza or that Hamas had been disarmed.",
+                "category": "international",
+                "title": "Israel agrees to allow international stabilization force into Gaza",
+                "event_date": "2026-11-29",
+                "candidate_id": "israel-gaza-international-force-agreement",
+                "geography": "Israel; Gaza",
+                "sources": [
+                  {
+                    "name": "The Times of Israel",
+                    "url": "https://www.timesofisrael.com/liveblog_entry/mladenov-israels-decision-to-allow-isf-is-critical-and-meaningful-step-to-demilitarize-gaza/"
+                  },
+                  {
+                    "name": "The Times of Israel",
+                    "url": "https://www.timesofisrael.com/liveblog-november-29-2026"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-11-29"
+          },
+          "metadata": {
+            "responseId": "resp_0d5a5c9229e9b330006b0cb04e42b487d29ceba6dc6e0ac796",
+            "requestId": "req_3f5261ecc3aa40e0a30d16d16900ad5d",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 865,
+            "inputTokens": 56698,
+            "outputTokens": 2072,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-11-29",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 69232,
+            "attemptDurationMs": 69232,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-11-29T23:07:54.199Z",
+        "capturedAt": "2026-11-29T23:09:03.539Z"
       }
     ],
     "sift": null
