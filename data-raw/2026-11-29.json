@@ -133,13 +133,97 @@
         "request": {
           "fingerprint": "2a456e4c08318bfd9129f64ab5e90fdc4fa2dbe3b804bf76c74d15d49072e68f",
           "claimId": "6794ff2f-cc22-4721-a786-2cca9befe653",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-11-29T17:08:04.271Z",
           "responseId": "resp_02d07e1a62fe6fbe006b0c5bf8738c87d2ab8f12d9c031fbc1"
         },
-        "result": null,
-        "observedAt": "2026-11-29T17:08:04.202Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Turnout in Spain’s snap general election reached 45.75% by 2 p.m. mainland time on November 29, compared with 40.48% at the same hour in July 2023, according to reported Interior Ministry figures. The interim figures exclude postal ballots. Prime Minister Pedro Sánchez’s Socialists are contesting the election against Alberto Núñez Feijóo’s Popular Party and other parties. Voting remained underway; no election result had been established.",
+                "category": "politics",
+                "title": "Spain reports higher afternoon turnout in snap general election",
+                "event_date": "2026-11-29",
+                "candidate_id": "spain-snap-general-election-voting-opens",
+                "geography": "Spain",
+                "sources": [
+                  {
+                    "name": "ElConstitucional",
+                    "url": "https://www.elconstitucional.es/en/ecm/find/participation-29n-at-14-00-4575-five-points-more-than-in-2023_10862_102.html"
+                  },
+                  {
+                    "name": "teleSUR",
+                    "url": "https://www.telesurenglish.net/spain-elections-turnout-2pm-higher-2023/"
+                  },
+                  {
+                    "name": "NPR via Georgia Public Broadcasting",
+                    "url": "https://www.gpb.org/news/2026/11/29/spaniards-vote-in-contentious-election-could-see-far-right-gains"
+                  }
+                ]
+              },
+              {
+                "summary": "Benjamin Netanyahu and Gadi Eisenkot met on November 29 to discuss a possible Israeli unity government. Their parties said the talks sought to bridge substantial differences. A source briefed on the meeting told CNN that negotiations would not continue because of significant disagreements on substantive issues and that no follow-up meeting was scheduled. Eisenkot subsequently met Naftali Bennett; Eisenkot’s Yashar party said their coalition negotiations were continuing. No government agreement was announced.",
+                "category": "politics",
+                "title": "Netanyahu–Eisenkot unity talks end with substantial differences unresolved",
+                "event_date": "2026-11-29",
+                "candidate_id": "israel-netanyahu-eisenkot-unity-talks",
+                "geography": "Israel",
+                "sources": [
+                  {
+                    "name": "CNN via KESQ",
+                    "url": "https://kesq.com/news/national-world/cnn-world/2026/11/29/running-out-of-options-israels-netanyahu-offers-power-sharing-deal-to-main-rival-eisenkot/"
+                  },
+                  {
+                    "name": "The Times of Israel",
+                    "url": "https://www.timesofisrael.com/liveblog-november-29-2026"
+                  }
+                ]
+              },
+              {
+                "summary": "Jordan’s Court of Cassation on November 29 upheld death sentences against three men convicted over the October 23 attack on a Greek Orthodox church in Hamoud, Reuters reported, citing the state news agency. Nine people were killed and 34 wounded when gunmen attacked a funeral. The state news agency said the ruling was final and could not be appealed.",
+                "category": "justice",
+                "title": "Jordanian court upholds death sentences over October church attack",
+                "event_date": "2026-11-29",
+                "candidate_id": "jordan-church-attack-death-sentences-upheld",
+                "geography": "Jordan",
+                "sources": [
+                  {
+                    "name": "Reuters via HUM News",
+                    "url": "https://www.humenglish.com/news/1000098/jordans-court-upholds-death-sentences-for-perpetrators-of-deadly-church-attack"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-11-29"
+          },
+          "metadata": {
+            "responseId": "resp_02d07e1a62fe6fbe006b0c5bf8738c87d2ab8f12d9c031fbc1",
+            "requestId": "req_ed5774b94dfd491b9618e4c8ee849527",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 838,
+            "inputTokens": 56188,
+            "outputTokens": 1522,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-11-29",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 64011,
+            "attemptDurationMs": 64011,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-11-29T17:08:04.202Z",
+        "capturedAt": "2026-11-29T17:09:08.283Z"
       }
     ],
     "sift": null
