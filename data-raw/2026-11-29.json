@@ -261,10 +261,10 @@
         "request": {
           "fingerprint": "da802ce2a0728bb1aecea7fdc1ccd5ffeb8cb79bd1e83bb1c7750a265546be0f",
           "claimId": "b6528f51-607e-4d58-b874-6f4d28b19684",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-11-29T23:07:54.306Z",
-          "responseId": null
+          "responseId": "resp_0d5a5c9229e9b330006b0cb04e42b487d29ceba6dc6e0ac796"
         },
         "result": null,
         "observedAt": "2026-11-29T23:07:54.199Z"
