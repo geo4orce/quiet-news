@@ -690,6 +690,50 @@
         "capturedAt": "2026-11-29T08:09:15.307Z"
       }
     ],
-    "sift": null
+    "sift": {
+      "inputFingerprint": "78963f556dd639fe9e49d142cafc2463b33aeb3c269b84d069276897f2e979c4",
+      "priorStories": [
+        {
+          "headline": "Reuters reports breach of Air Force cloud",
+          "body": "Hackers breached the U.S. Air Force’s Cloud One computing platform, Reuters reported Friday, citing people familiar with the matter. The breach was discovered during upgrade work within roughly the preceding month, and application migrations and updates were disrupted.\n\nThe report disclosed the intrusion publicly; it did not establish when the breach occurred. Reuters could not determine who was responsible, its full scope or whether data had been stolen. The Air Force declined to discuss the security or operational status of specific systems.",
+          "sources": [
+            {
+              "name": "Reuters via StreetInsider",
+              "url": "https://www.streetinsider.com/Reuters/Hackers%2Bbreach%2BUS%2BAir%2BForce%2Bflagship%2BCloud%2BOne%2Bcomputing%2Bplatform/27405284.html"
+            },
+            {
+              "name": "Federal News Network",
+              "url": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/?readmore=1"
+            }
+          ]
+        },
+        {
+          "headline": "Norse cancels all flights, halts ticket sales",
+          "body": "Norse said all flights were cancelled and ticket sales stopped after its Norwegian operating subsidiary failed to secure enough short-term funding. The subsidiary’s board decided Friday to file a bankruptcy petition with Agder District Court in Norway.\n\nThe planned filing covers Norse Atlantic Airways AS, not the listed parent, Norse Atlantic ASA, or other group companies. Management said it was seeking a solution for the remaining business, including its UK subsidiary.",
+          "sources": [
+            {
+              "name": "Norse Atlantic stock exchange announcement via Cision",
+              "url": "https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--norwegian-operating-subsidiary-filing-for-bankruptcy,c4430282"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "successfulBatches": 4,
+        "expectedBatches": 4,
+        "coveredThroughHour": 24,
+        "missingIntervals": []
+      },
+      "request": {
+        "fingerprint": "cf935c336b5a125544a3d5cbaa9e0c6b1121deb41d9222cc3772ae842727e477",
+        "claimId": "e06eb7d8-b52c-4667-a03c-30555fce812a",
+        "status": "submitting",
+        "attempts": 1,
+        "startedAt": "2026-11-29T09:07:54.069Z",
+        "responseId": null
+      },
+      "result": null
+    }
   }
 }
