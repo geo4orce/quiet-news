@@ -41,13 +41,61 @@
         "request": {
           "fingerprint": "88bc8d6ca57bc3354aea3ee7ba869faa9921281dd73bac962507b97755e3b60e",
           "claimId": "9e78a701-954e-4d51-a84b-f140879c14a2",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-11-29T11:07:50.794Z",
           "responseId": "resp_0b34e8b07a2003d6006b0c078af81087d2a38ca723aae79030"
         },
-        "result": null,
-        "observedAt": "2026-11-29T11:07:50.764Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Voting began in Spain’s snap general election on November 29, with polling stations opening on the mainland at 08:00 UTC. Prime Minister Pedro Sánchez’s Socialist Party is contesting the election against Alberto Núñez Feijóo’s conservative Popular Party and other parties. Sánchez called the early election after parliament rejected emergency housing measures following protests over housing costs. Voting remained underway during the coverage interval; no results were available.",
+                "category": "politics",
+                "title": "Voting opens in Spain’s snap general election",
+                "event_date": "2026-11-29",
+                "candidate_id": "spain-snap-general-election-voting-opens",
+                "geography": "Spain",
+                "sources": [
+                  {
+                    "name": "NPR via Georgia Public Broadcasting",
+                    "url": "https://www.gpb.org/news/2026/11/29/spaniards-vote-in-contentious-election-could-see-far-right-gains"
+                  },
+                  {
+                    "name": "Al Jazeera",
+                    "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-11-29"
+          },
+          "metadata": {
+            "responseId": "resp_0b34e8b07a2003d6006b0c078af81087d2a38ca723aae79030",
+            "requestId": "req_db0d7191712c4693a4e5a21a652557be",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 478,
+            "inputTokens": 34717,
+            "outputTokens": 729,
+            "webSearchCalls": 4,
+            "stage": "discovery",
+            "targetDate": "2026-11-29",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 32741,
+            "attemptDurationMs": 32741,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-11-29T11:07:50.764Z",
+        "capturedAt": "2026-11-29T11:08:23.535Z"
       }
     ],
     "sift": null
