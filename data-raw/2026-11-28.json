@@ -728,12 +728,142 @@
       "request": {
         "fingerprint": "cf935c336b5a125544a3d5cbaa9e0c6b1121deb41d9222cc3772ae842727e477",
         "claimId": "e06eb7d8-b52c-4667-a03c-30555fce812a",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-11-29T09:07:54.069Z",
         "responseId": "resp_095157a09f9a8a81006b0beb6d994487d28397096fe2403911"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "air-force-cloud-one-impact-assessment-2026-11-28",
+              "code": "prior_day_repetition"
+            },
+            {
+              "candidate_id": "albanese-costa-rica-departure-mexico-2026-11-28",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "banco-master-augusto-lima-arrest-2026-11-28",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "beach-boys-mike-love-death-2026-11-28",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "eight-governments-palestinian-elections-call-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "gavdos-migrant-survivors-bodies-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "iowa-detonation-initial-water-results-2026-11-28",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "itlos-argentina-falklands-interim-measures-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "macys-postponed-parade-held-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "manhattan-beach-earthquakes-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "mohamed-yusuf-death-minnesota-2026-11-28",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "palmeiras-copa-libertadores-title-2026-11-28",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "peru-ecuador-river-flooding-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "taiwan-local-elections-taipei-concession-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "taiwan-nuclear-policy-referendum-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "tirana-anti-government-protest-clashes-2026-11-28",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "world-liberty-wlfi-selloff-response-2026-11-28",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "yemen-cargo-ship-seizure-2026-11-28",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": [
+            {
+              "body": "An explosion struck a primary and middle school outside Asadabad in Afghanistan’s Kunar province on Saturday morning. Interior Ministry spokesman Abdul Mateen Qani said 10 people were killed and 110 wounded, most of them children.\n\nA provincial official said preliminary findings pointed to negligence at a neighboring depot storing explosives for mining companies. Authorities were investigating; the cause had not been conclusively established.",
+              "candidate_id": "kunar-school-explosion-2026-11-28",
+              "headline": "Afghanistan school explosion kills 10, wounds 110",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
+                },
+                {
+                  "name": "Sky News",
+                  "url": "https://news.sky.com/story/explosion-near-school-kills-10-and-wounds-more-than-100-in-afghanistan-13617431"
+                }
+              ]
+            },
+            {
+              "body": "An aid organization’s leader told AFP that 21 people, including five children, were killed and more than 40 wounded in a bombing near Moe Bye, on Myanmar’s Shan–Kayah border.\n\nLocal sources told Narinjara that a Myanmar military aircraft bombed a site where people were preparing for a wedding around noon Saturday. The military could not be reached for comment.",
+              "candidate_id": "myanmar-moe-bye-wedding-airstrike-2026-11-28",
+              "headline": "Aid group reports 21 killed in Myanmar strike",
+              "sources": [
+                {
+                  "name": "Narinjara",
+                  "url": "https://www.narinjara.com/news/detail/6b0acb80269f750656342367"
+                },
+                {
+                  "name": "AFP via The Guardian",
+                  "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_095157a09f9a8a81006b0beb6d994487d28397096fe2403911",
+          "requestId": "req_4525f890ba60431e89d1788a062cc68e",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 2457,
+          "inputTokens": 5913,
+          "outputTokens": 3604,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-11-28",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 63306,
+          "attemptDurationMs": 63306,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
