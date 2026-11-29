@@ -96,6 +96,50 @@
         },
         "observedAt": "2026-11-29T11:07:50.764Z",
         "capturedAt": "2026-11-29T11:08:23.535Z"
+      },
+      {
+        "slot": 12,
+        "fromHour": 6,
+        "priorStories": [
+          {
+            "headline": "Afghanistan school explosion kills 10, wounds 110",
+            "body": "An explosion struck a primary and middle school outside Asadabad in Afghanistan’s Kunar province on Saturday morning. Interior Ministry spokesman Abdul Mateen Qani said 10 people were killed and 110 wounded, most of them children.\n\nA provincial official said preliminary findings pointed to negligence at a neighboring depot storing explosives for mining companies. Authorities were investigating; the cause had not been conclusively established.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
+              },
+              {
+                "name": "Sky News",
+                "url": "https://news.sky.com/story/explosion-near-school-kills-10-and-wounds-more-than-100-in-afghanistan-13617431"
+              }
+            ]
+          },
+          {
+            "headline": "Aid group reports 21 killed in Myanmar strike",
+            "body": "An aid organization’s leader told AFP that 21 people, including five children, were killed and more than 40 wounded in a bombing near Moe Bye, on Myanmar’s Shan–Kayah border.\n\nLocal sources told Narinjara that a Myanmar military aircraft bombed a site where people were preparing for a wedding around noon Saturday. The military could not be reached for comment.",
+            "sources": [
+              {
+                "name": "Narinjara",
+                "url": "https://www.narinjara.com/news/detail/6b0acb80269f750656342367"
+              },
+              {
+                "name": "AFP via The Guardian",
+                "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "2a456e4c08318bfd9129f64ab5e90fdc4fa2dbe3b804bf76c74d15d49072e68f",
+          "claimId": "6794ff2f-cc22-4721-a786-2cca9befe653",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-11-29T17:08:04.271Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-11-29T17:08:04.202Z"
       }
     ],
     "sift": null
