@@ -1,29 +1,33 @@
 {
-  "edition_date": "2026-11-27",
-  "published_at": "2026-11-28T09:09:06.977Z",
-  "expires_at": "2026-11-29T10:00:00.000Z",
+  "edition_date": "2026-11-28",
+  "published_at": "2026-11-29T09:08:59.660Z",
+  "expires_at": "2026-11-30T10:00:00.000Z",
   "stories": [
     {
-      "headline": "Reuters reports breach of Air Force cloud",
-      "body": "Hackers breached the U.S. Air Force’s Cloud One computing platform, Reuters reported Friday, citing people familiar with the matter. The breach was discovered during upgrade work within roughly the preceding month, and application migrations and updates were disrupted.\n\nThe report disclosed the intrusion publicly; it did not establish when the breach occurred. Reuters could not determine who was responsible, its full scope or whether data had been stolen. The Air Force declined to discuss the security or operational status of specific systems.",
+      "headline": "Afghanistan school explosion kills 10, wounds 110",
+      "body": "An explosion struck a primary and middle school outside Asadabad in Afghanistan’s Kunar province on Saturday morning. Interior Ministry spokesman Abdul Mateen Qani said 10 people were killed and 110 wounded, most of them children.\n\nA provincial official said preliminary findings pointed to negligence at a neighboring depot storing explosives for mining companies. Authorities were investigating; the cause had not been conclusively established.",
       "sources": [
         {
-          "name": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Hackers%2Bbreach%2BUS%2BAir%2BForce%2Bflagship%2BCloud%2BOne%2Bcomputing%2Bplatform/27405284.html"
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
         },
         {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/?readmore=1"
+          "name": "Sky News",
+          "url": "https://news.sky.com/story/explosion-near-school-kills-10-and-wounds-more-than-100-in-afghanistan-13617431"
         }
       ]
     },
     {
-      "headline": "Norse cancels all flights, halts ticket sales",
-      "body": "Norse said all flights were cancelled and ticket sales stopped after its Norwegian operating subsidiary failed to secure enough short-term funding. The subsidiary’s board decided Friday to file a bankruptcy petition with Agder District Court in Norway.\n\nThe planned filing covers Norse Atlantic Airways AS, not the listed parent, Norse Atlantic ASA, or other group companies. Management said it was seeking a solution for the remaining business, including its UK subsidiary.",
+      "headline": "Aid group reports 21 killed in Myanmar strike",
+      "body": "An aid organization’s leader told AFP that 21 people, including five children, were killed and more than 40 wounded in a bombing near Moe Bye, on Myanmar’s Shan–Kayah border.\n\nLocal sources told Narinjara that a Myanmar military aircraft bombed a site where people were preparing for a wedding around noon Saturday. The military could not be reached for comment.",
       "sources": [
         {
-          "name": "Norse Atlantic stock exchange announcement via Cision",
-          "url": "https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--norwegian-operating-subsidiary-filing-for-bankruptcy,c4430282"
+          "name": "Narinjara",
+          "url": "https://www.narinjara.com/news/detail/6b0acb80269f750656342367"
+        },
+        {
+          "name": "AFP via The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
         }
       ]
     }
