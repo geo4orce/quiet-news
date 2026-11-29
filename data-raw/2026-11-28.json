@@ -523,13 +523,171 @@
         "request": {
           "fingerprint": "2d13e2a8355e23cd1931f1d27a15b6f652c51e9dcbb3a8b4d7d402b37dffdcb8",
           "claimId": "0dea898a-49bf-4eb3-9c06-1d6a5e1271bb",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-11-29T08:07:46.353Z",
           "responseId": "resp_02e000b1b724cc7d006b0bdd55f02487d2a4d3283503ff0e11"
         },
-        "result": null,
-        "observedAt": "2026-11-29T08:07:46.237Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Radio Taiwan International reported that the completed count from November 28 local elections gave the Kuomintang 11 city and county leadership posts, the Democratic Progressive Party 10 and an independent one. KMT incumbent Chiang Wan-an retained Taipei, while the DPP's Ho Hsin-chun won Taichung. These totals supersede the earlier incomplete tally of nine DPP and 10 KMT victories. Formal announcement of winners by the Central Election Commission remained pending.",
+                "category": "politics",
+                "title": "Completed Taiwan local-election count gives KMT 11 leadership posts and DPP 10",
+                "event_date": "2026-11-28",
+                "candidate_id": "taiwan-local-elections-taipei-concession-2026-11-28",
+                "geography": "Taiwan",
+                "sources": [
+                  {
+                    "name": "Radio Taiwan International — election results",
+                    "url": "https://election2026.rti.org.tw/en/results.html"
+                  },
+                  {
+                    "name": "Radio Taiwan International — election reporting",
+                    "url": "https://election2026.rti.org.tw/en/"
+                  }
+                ]
+              },
+              {
+                "summary": "Taiwan's November 28 referendum on using nuclear power and abolishing the nuclear-free homeland policy passed its voting threshold, Radio Taiwan International reported, citing Central Election Commission figures. At 8:46 p.m. local time, 7,022,794 votes supported the proposal and 4,327,456 opposed it; the final tally remained pending. Passage does not itself establish that any reactor restarted or that implementing measures took effect that day.",
+                "category": "energy",
+                "title": "Taiwan referendum to abandon nuclear-free policy passes voting threshold",
+                "event_date": "2026-11-28",
+                "candidate_id": "taiwan-nuclear-policy-referendum-2026-11-28",
+                "geography": "Taiwan",
+                "sources": [
+                  {
+                    "name": "Radio Taiwan International — referendum reporting",
+                    "url": "https://election2026.rti.org.tw/en/referendum.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Brazilian Federal Police arrested former Banco Master chief executive Augusto Lima on November 28, two police sources told Reuters. Police and the Supreme Court separately confirmed a precautionary arrest in the bank investigation without publicly identifying the suspect; police said the person had breached earlier precautionary measures. The investigation concerns suspected organized crime, money laundering and financial-system offenses. Lima's lawyer declined to comment.",
+                "category": "law-enforcement",
+                "title": "Reuters sources identify former Banco Master CEO as suspect arrested in bank inquiry",
+                "event_date": "2026-11-28",
+                "candidate_id": "banco-master-augusto-lima-arrest-2026-11-28",
+                "geography": "Brazil",
+                "sources": [
+                  {
+                    "name": "Reuters via Investing.com",
+                    "url": "https://www.investing.com/news/world-news/brazil-police-arrest-former-banco-master-ceo-sources-say-5054466"
+                  }
+                ]
+              },
+              {
+                "summary": "Beach Boys co-founder, vocalist and songwriter Mike Love died on the evening of November 28 at age 85, his spokesperson said. He was surrounded by family. No cause of death was provided.",
+                "category": "culture",
+                "title": "Beach Boys co-founder Mike Love dies at 85",
+                "event_date": "2026-11-28",
+                "candidate_id": "beach-boys-mike-love-death-2026-11-28",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "ABC News",
+                    "url": "https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877"
+                  },
+                  {
+                    "name": "NPR via KPBS",
+                    "url": "https://www.kpbs.org/news/2026/11/28/beach-boys-co-founder-mike-love-dies-aged-85"
+                  }
+                ]
+              },
+              {
+                "summary": "Palmeiras defeated Estudiantes 1–0 in the Copa Libertadores final at Montevideo's Centenario Stadium on November 28, winning its fourth title in the competition. Ramón Sosa scored seven minutes into the second half following Jhon Arias's header, Reuters reported.",
+                "category": "sports",
+                "title": "Palmeiras defeats Estudiantes to win fourth Copa Libertadores title",
+                "event_date": "2026-11-28",
+                "candidate_id": "palmeiras-copa-libertadores-title-2026-11-28",
+                "geography": "Montevideo, Uruguay; Brazil and Argentina",
+                "sources": [
+                  {
+                    "name": "Reuters via Devdiscourse",
+                    "url": "https://www.devdiscourse.com/article/international/4013527-soccer-palmeiras-beat-estudiantes-1-0-to-win-fourth-copa-libertadores-title"
+                  }
+                ]
+              },
+              {
+                "summary": "The foreign ministers of Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the United Kingdom issued a joint statement on November 28 urging the Palestinian Authority to hold legislative and presidential elections in the first quarter of 2027. They regretted President Mahmoud Abbas's postponement of the legislative election scheduled for that day and the presidential election previously planned for early 2027. They offered support through election observation or assistance to the independent electoral commission. The statement did not establish a new election date.",
+                "category": "diplomacy",
+                "title": "Eight governments urge Palestinian elections in first quarter of 2027",
+                "event_date": "2026-11-28",
+                "candidate_id": "eight-governments-palestinian-elections-call-2026-11-28",
+                "geography": "Palestinian territories; international",
+                "sources": [
+                  {
+                    "name": "French Ministry for Europe and Foreign Affairs",
+                    "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-conjointe-des-ministres-des-affaires-etrangeres-sur-la-necessite-d-organiser-des"
+                  }
+                ]
+              },
+              {
+                "summary": "A magnitude 5.0 earthquake struck offshore near Manhattan Beach at approximately 9:30 a.m. Pacific time on November 28, followed by a magnitude 4.5 earthquake at 11:41 a.m. and further aftershocks. Los Angeles firefighters completed infrastructure surveys without finding significant structural damage or injuries within the city. ABC News reported shattered windows at Los Angeles International Airport.",
+                "category": "disaster",
+                "title": "Offshore earthquakes shake Los Angeles area; airport windows damaged",
+                "event_date": "2026-11-28",
+                "candidate_id": "manhattan-beach-earthquakes-2026-11-28",
+                "geography": "Los Angeles County, California, United States",
+                "sources": [
+                  {
+                    "name": "ABC News via Good Morning America",
+                    "url": "https://www.goodmorningamerica.com/news/story/magnitude-50-earthquake-reported-west-manhattan-beach-california-138501975"
+                  },
+                  {
+                    "name": "Los Angeles Fire Department — incident alerts",
+                    "url": "https://lafd.com/alerts?page=0"
+                  },
+                  {
+                    "name": "Center for Engineering Strong Motion Data — 2026 earthquake archive",
+                    "url": "https://www.strongmotioncenter.org/cgi-bin/CESMD/archive.pl?Archives=2026"
+                  }
+                ]
+              },
+              {
+                "summary": "Mohamed Yusuf, a Somali American Uber driver attacked in Hopkins, Minnesota, on November 14, died from his injuries on November 28, according to the Minnesota chapter of the Council on American-Islamic Relations. Passenger Samit Apurva Patel had been charged with attempted murder and carjacking. Hennepin County Attorney Mary Moriarty subsequently said those charges would be upgraded to second-degree intentional murder; the report did not establish that the amended charge had already been filed.",
+                "category": "public-safety",
+                "title": "Minnesota Uber driver Mohamed Yusuf dies two weeks after attack",
+                "event_date": "2026-11-28",
+                "candidate_id": "mohamed-yusuf-death-minnesota-2026-11-28",
+                "geography": "Hopkins and Minneapolis, Minnesota, United States",
+                "sources": [
+                  {
+                    "name": "MPR News",
+                    "url": "https://www.mprnews.org/story/2026/11/28/somali-america-uber-driver-attacked-in-hopkins-dies"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-11-28"
+          },
+          "metadata": {
+            "responseId": "resp_02e000b1b724cc7d006b0bdd55f02487d2a4d3283503ff0e11",
+            "requestId": "req_fe53d1cfc2a54dfba713e375a44b43ef",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1287,
+            "inputTokens": 74254,
+            "outputTokens": 3245,
+            "webSearchCalls": 8,
+            "stage": "discovery",
+            "targetDate": "2026-11-28",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 88954,
+            "attemptDurationMs": 88954,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-11-29T08:07:46.237Z",
+        "capturedAt": "2026-11-29T08:09:15.307Z"
       }
     ],
     "sift": null
