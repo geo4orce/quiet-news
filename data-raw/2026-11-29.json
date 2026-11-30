@@ -504,6 +504,54 @@
         "capturedAt": "2026-11-30T08:08:51.112Z"
       }
     ],
-    "sift": null
+    "sift": {
+      "inputFingerprint": "1449ad49c42e918f508f971de679da1e38953cba9451653d800700b7775b5f1b",
+      "priorStories": [
+        {
+          "headline": "Afghanistan school explosion kills 10, wounds 110",
+          "body": "An explosion struck a primary and middle school outside Asadabad in Afghanistan’s Kunar province on Saturday morning. Interior Ministry spokesman Abdul Mateen Qani said 10 people were killed and 110 wounded, most of them children.\n\nA provincial official said preliminary findings pointed to negligence at a neighboring depot storing explosives for mining companies. Authorities were investigating; the cause had not been conclusively established.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
+            },
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/explosion-near-school-kills-10-and-wounds-more-than-100-in-afghanistan-13617431"
+            }
+          ]
+        },
+        {
+          "headline": "Aid group reports 21 killed in Myanmar strike",
+          "body": "An aid organization’s leader told AFP that 21 people, including five children, were killed and more than 40 wounded in a bombing near Moe Bye, on Myanmar’s Shan–Kayah border.\n\nLocal sources told Narinjara that a Myanmar military aircraft bombed a site where people were preparing for a wedding around noon Saturday. The military could not be reached for comment.",
+          "sources": [
+            {
+              "name": "Narinjara",
+              "url": "https://www.narinjara.com/news/detail/6b0acb80269f750656342367"
+            },
+            {
+              "name": "AFP via The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "successfulBatches": 4,
+        "expectedBatches": 4,
+        "coveredThroughHour": 24,
+        "missingIntervals": []
+      },
+      "request": {
+        "fingerprint": "d0cfab81a9ad827356ac0f6c4c227e3fa607ab3539875ff765040ce0bc49c96d",
+        "claimId": "28d6109b-e8bb-4dc6-8bfe-1428130d6436",
+        "status": "submitting",
+        "attempts": 1,
+        "startedAt": "2026-11-30T09:07:49.508Z",
+        "responseId": null
+      },
+      "result": null
+    }
   }
 }
