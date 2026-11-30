@@ -313,13 +313,89 @@
         "request": {
           "fingerprint": "2e3c06440184ace32a4c2db60aceb7549623f4bdfc0ff46b28a315334a212aa4",
           "claimId": "0872a614-7635-4752-ad50-1a6f35773ec1",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-11-30T23:07:44.070Z",
           "responseId": "resp_047d1ee07ede99be006b0e01c3e6cc87d2a68688fd2897ec63"
         },
-        "result": null,
-        "observedAt": "2026-11-30T23:07:43.967Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "A magnitude-6.8 earthquake struck Chiapas in southern Mexico at 13:36 UTC on November 30. President Claudia Sheinbaum said inspection protocols were being implemented, with no immediate damage reported; local officials initially reported no deaths or injuries. CNN reported fallen roof tiles at a church and a temporary suspension of operations at a state-owned refinery in Oaxaca.",
+                "category": "disaster",
+                "title": "Magnitude-6.8 earthquake strikes southern Mexico",
+                "event_date": "2026-11-30",
+                "candidate_id": "mexico-chiapas-earthquake-november-30",
+                "geography": "Mexico",
+                "sources": [
+                  {
+                    "name": "EarthScope National Geophysical Facility",
+                    "url": "https://ngf.earthscope.org/geophysical-event/us6000uei4-earthquake-near-nuevo-mexico-mexico"
+                  },
+                  {
+                    "name": "CNN via ABC17 News",
+                    "url": "https://abc17news.com/news/national-world/cnn-world/2026/11/30/6-8-magnitude-earthquake-strikes-southern-mexico/"
+                  }
+                ]
+              },
+              {
+                "summary": "A suspension of cobalt exports from the Democratic Republic of Congo took effect on November 30, according to a regulator's notice reported by AP. The measure covers industrial, semi-industrial, small-scale and artisanal mining operations and remains in place until further notice. Authorities described the suspension as an effort to support global cobalt prices.",
+                "category": "economy",
+                "title": "Congo's suspension of cobalt exports takes effect",
+                "event_date": "2026-11-30",
+                "candidate_id": "congo-cobalt-export-suspension",
+                "geography": "Democratic Republic of Congo",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/congo-minerals-cobalt-exports-8940b18155b090c03e74aefe30f0ecb5"
+                  }
+                ]
+              },
+              {
+                "summary": "US stocks rose in the November 30 session, with the Nasdaq gaining about 1.4% as AI-related shares advanced, Reuters reported after the close. The dollar reached a 19-month high following stronger-than-expected regional manufacturing data. The daily stock-market gains came at the end of a difficult month for equities.",
+                "category": "economy",
+                "title": "Nasdaq rises about 1.4% in November's final trading session",
+                "event_date": "2026-11-30",
+                "candidate_id": "us-markets-november-final-session",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Trading%2BDay%3A%2BAI%2Btrade%2Bends%2Bbruising%2Bmonth%2Bon%2Ba%2Bhigh/27415624.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-11-30"
+          },
+          "metadata": {
+            "responseId": "resp_047d1ee07ede99be006b0e01c3e6cc87d2a68688fd2897ec63",
+            "requestId": "req_b8344bfec4cb4b19b0976a1e37cda639",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 866,
+            "inputTokens": 57684,
+            "outputTokens": 1446,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-11-30",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 59120,
+            "attemptDurationMs": 59120,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-11-30T23:07:43.967Z",
+        "capturedAt": "2026-11-30T23:08:43.190Z"
       }
     ],
     "sift": null
