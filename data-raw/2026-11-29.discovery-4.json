@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-11-29",
+  "batch": 4,
+  "captured_at": "2026-11-30T08:08:51.112Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "With almost all votes counted in Spain’s November 29 election and overseas ballots pending, the Popular Party won 132 seats and Vox 52, EFE reported. Their combined 184 seats exceeded the 176 needed for a majority in the 350-seat Congress; the PP’s ally UPN won another two. Pedro Sánchez conceded defeat. The results positioned PP leader Alberto Núñez Feijóo to seek a government requiring support from Vox, but no coalition agreement or new government had been announced.",
+        "category": "politics",
+        "title": "Spain’s PP and Vox win parliamentary majority as Sánchez concedes",
+        "event_date": "2026-11-29",
+        "candidate_id": "spain-snap-general-election-voting-opens",
+        "geography": "Spain",
+        "sources": [
+          {
+            "name": "EFE",
+            "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/"
+          },
+          {
+            "name": "Sky News",
+            "url": "https://news.sky.com/story/spain-election-latest-far-right-hoping-to-exploit-pms-snap-vote-gamble-as-spaniards-go-to-polls-13616562?postid=12944544"
+          }
+        ]
+      },
+      {
+        "summary": "At its November 29 ministerial meeting, OPEC+ endorsed a production-capacity assessment as a reference for 2027 baselines, while allowing further deliberations requested by some members through March 2027. Its statement deferred a decision on subsequent production levels until June 6, 2027, or earlier if conditions permitted. Reuters reported that Iraq challenged the assessment’s findings and that the talks left uncertainty over the alliance’s 2027 output policy.",
+        "category": "economy",
+        "title": "OPEC+ defers production-level decision amid capacity-assessment disagreements",
+        "event_date": "2026-11-29",
+        "candidate_id": "opec-plus-defers-2027-output-decision",
+        "geography": "International",
+        "sources": [
+          {
+            "name": "OPEC",
+            "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/OPEC%2B%2Bfails%2Bto%2Bmake%2Bprogress%2Bon%2Bkey%2B2027%2Bdecisions%2Bas%C2%A0rifts%2Bemerge/27409686.html"
+          }
+        ]
+      },
+      {
+        "summary": "Ecuador completed voting on November 29 for local authorities and seven members of the Council for Citizen Participation and Social Control. National Electoral Council president José Cabrera reported turnout above 80%. The council began publishing preliminary tally-sheet results that evening, including initial records for Quito’s mayoral election and several provincial prefectures. Counting remained under way; these initial records did not establish final winners.",
+        "category": "politics",
+        "title": "Ecuador begins publishing preliminary local-election results",
+        "event_date": "2026-11-29",
+        "candidate_id": "ecuador-local-elections-preliminary-count",
+        "geography": "Ecuador",
+        "sources": [
+          {
+            "name": "El Universo",
+            "url": "https://www.eluniverso.com/politica/elecciones/en-el-sistema-del-consejo-nacional-electoral-ya-empiezan-a-reflejarse-los-primeros-resultados-de-las-actas-de-escrutinios-nota/"
+          },
+          {
+            "name": "El Comercio",
+            "url": "https://www.elcomercio.com/elecciones/ecuador-cierra-urnas-conteo-votos-noviembre/"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-11-29"
+  },
+  "metadata": {
+    "responseId": "resp_0f20224557aad882006b0d2ed7e0b487d2ac0078540e8a3e75",
+    "requestId": "req_2ff05f902d1440239bcf813a2fc6f4f2",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 781,
+    "inputTokens": 49161,
+    "outputTokens": 1535,
+    "webSearchCalls": 5,
+    "stage": "discovery",
+    "targetDate": "2026-11-29",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 63111,
+    "attemptDurationMs": 63111,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
