@@ -546,10 +546,10 @@
       "request": {
         "fingerprint": "d0cfab81a9ad827356ac0f6c4c227e3fa607ab3539875ff765040ce0bc49c96d",
         "claimId": "28d6109b-e8bb-4dc6-8bfe-1428130d6436",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-11-30T09:07:49.508Z",
-        "responseId": null
+        "responseId": "resp_0c0f0eb59ef7fce2006b0d3ce95df087d2848bc91898bf2869"
       },
       "result": null
     }
