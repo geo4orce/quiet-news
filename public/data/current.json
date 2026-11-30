@@ -1,33 +1,19 @@
 {
-  "edition_date": "2026-11-28",
-  "published_at": "2026-11-29T09:08:59.660Z",
-  "expires_at": "2026-11-30T10:00:00.000Z",
+  "edition_date": "2026-11-29",
+  "published_at": "2026-11-30T09:08:35.865Z",
+  "expires_at": "2026-12-01T10:00:00.000Z",
   "stories": [
     {
-      "headline": "Afghanistan school explosion kills 10, wounds 110",
-      "body": "An explosion struck a primary and middle school outside Asadabad in Afghanistan’s Kunar province on Saturday morning. Interior Ministry spokesman Abdul Mateen Qani said 10 people were killed and 110 wounded, most of them children.\n\nA provincial official said preliminary findings pointed to negligence at a neighboring depot storing explosives for mining companies. Authorities were investigating; the cause had not been conclusively established.",
+      "headline": "Spain’s PP and Vox win parliamentary majority",
+      "body": "With almost all votes counted in Spain’s November 29 election, the Popular Party won 132 seats and Vox 52, EFE reported. Their combined 184 seats exceeded the 176 needed for a majority in the 350-seat Congress. Pedro Sánchez conceded defeat.\n\nThe result positioned PP leader Alberto Núñez Feijóo to seek a government with support from Vox. Overseas ballots were still pending, and neither a coalition agreement nor a new government had been announced.",
       "sources": [
         {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
+          "name": "EFE",
+          "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/"
         },
         {
           "name": "Sky News",
-          "url": "https://news.sky.com/story/explosion-near-school-kills-10-and-wounds-more-than-100-in-afghanistan-13617431"
-        }
-      ]
-    },
-    {
-      "headline": "Aid group reports 21 killed in Myanmar strike",
-      "body": "An aid organization’s leader told AFP that 21 people, including five children, were killed and more than 40 wounded in a bombing near Moe Bye, on Myanmar’s Shan–Kayah border.\n\nLocal sources told Narinjara that a Myanmar military aircraft bombed a site where people were preparing for a wedding around noon Saturday. The military could not be reached for comment.",
-      "sources": [
-        {
-          "name": "Narinjara",
-          "url": "https://www.narinjara.com/news/detail/6b0acb80269f750656342367"
-        },
-        {
-          "name": "AFP via The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+          "url": "https://news.sky.com/story/spain-election-latest-far-right-hoping-to-exploit-pms-snap-vote-gamble-as-spaniards-go-to-polls-13616562?postid=12944544"
         }
       ]
     }
