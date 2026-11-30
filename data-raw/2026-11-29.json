@@ -546,12 +546,79 @@
       "request": {
         "fingerprint": "d0cfab81a9ad827356ac0f6c4c227e3fa607ab3539875ff765040ce0bc49c96d",
         "claimId": "28d6109b-e8bb-4dc6-8bfe-1428130d6436",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-11-30T09:07:49.508Z",
         "responseId": "resp_0c0f0eb59ef7fce2006b0d3ce95df087d2848bc91898bf2869"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "ecuador-local-elections-preliminary-count",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "israel-gaza-international-force-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "israel-netanyahu-eisenkot-unity-talks",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "jordan-church-attack-death-sentences-upheld",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "opec-plus-defers-2027-output-decision",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "switzerland-referendum-arms-exports-fireworks",
+              "code": "narrow_interest"
+            }
+          ],
+          "stories": [
+            {
+              "body": "With almost all votes counted in Spain’s November 29 election, the Popular Party won 132 seats and Vox 52, EFE reported. Their combined 184 seats exceeded the 176 needed for a majority in the 350-seat Congress. Pedro Sánchez conceded defeat.\n\nThe result positioned PP leader Alberto Núñez Feijóo to seek a government with support from Vox. Overseas ballots were still pending, and neither a coalition agreement nor a new government had been announced.",
+              "candidate_id": "spain-snap-general-election-voting-opens",
+              "headline": "Spain’s PP and Vox win parliamentary majority",
+              "sources": [
+                {
+                  "name": "EFE",
+                  "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/"
+                },
+                {
+                  "name": "Sky News",
+                  "url": "https://news.sky.com/story/spain-election-latest-far-right-hoping-to-exploit-pms-snap-vote-gamble-as-spaniards-go-to-polls-13616562?postid=12944544"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_0c0f0eb59ef7fce2006b0d3ce95df087d2848bc91898bf2869",
+          "requestId": "req_088710c0a2ec486798cd5d610bd3c9b1",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 878,
+          "inputTokens": 2924,
+          "outputTokens": 1343,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-11-29",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 44239,
+          "attemptDurationMs": 44239,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
