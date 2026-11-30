@@ -411,10 +411,10 @@
         "request": {
           "fingerprint": "693da24d5af53a9326646f1558292c573858ff5786f916a6a4652f5ca8d8f37c",
           "claimId": "181b4c43-bc97-40df-adee-2a9884c79566",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-11-30T08:07:48.001Z",
-          "responseId": null
+          "responseId": "resp_0f20224557aad882006b0d2ed7e0b487d2ac0078540e8a3e75"
         },
         "result": null,
         "observedAt": "2026-11-30T08:07:47.937Z"
