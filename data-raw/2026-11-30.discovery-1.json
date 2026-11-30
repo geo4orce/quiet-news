@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-11-30",
+  "batch": 1,
+  "captured_at": "2026-11-30T11:09:02.705Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Rodrigo Duterte pleaded not guilty to all three charges as his crimes-against-humanity trial opened at the International Criminal Court in The Hague on November 30. The charges concern alleged killings during anti-drug campaigns while he was mayor of Davao and president of the Philippines. Prosecutors allege the killings formed part of a widespread and systematic attack on civilians.",
+        "category": "justice",
+        "title": "Duterte pleads not guilty as ICC trial opens",
+        "event_date": "2026-11-30",
+        "candidate_id": "duterte-icc-trial-opens",
+        "geography": "Philippines; Netherlands",
+        "sources": [
+          {
+            "name": "AFP via Newswires",
+            "url": "https://news.johnwarburton.net/story.php?article_id=16332355"
+          },
+          {
+            "name": "International Criminal Court",
+            "url": "https://www.icc-cpi.int/sites/default/files/2026-11/DuterteEng-1126.pdf"
+          }
+        ]
+      },
+      {
+        "summary": "Thailand's Senate approved the Clean Air Bill on November 30, following lower-house approval the previous week. The legislation establishes a right to clean air, strengthens pollution-control enforcement and incorporates fees, fines and taxes under a polluter-pays principle. Royal approval remained outstanding; the parliamentary vote did not itself complete enactment.",
+        "category": "environment",
+        "title": "Thailand's parliament approves Clean Air Bill, with royal approval pending",
+        "event_date": "2026-11-30",
+        "candidate_id": "thailand-parliament-clean-air-bill",
+        "geography": "Thailand",
+        "sources": [
+          {
+            "name": "AFP via Newswires",
+            "url": "https://news.johnwarburton.net/story.php?article_id=16332131"
+          }
+        ]
+      },
+      {
+        "summary": "A Hanoi court sentenced author Nguyen Thanh Nam to six years in prison on November 30 over a book about Ho Chi Minh, AFP reported, citing VNExpress. Three publishing officials received terms of three and a half to four years, and influencer Tran Viet Anh received five years for discussing the book online. The court characterized the material as anti-state; the book had been recalled after publication in May.",
+        "category": "justice",
+        "title": "Vietnam court sentences author and publishers over Ho Chi Minh book",
+        "event_date": "2026-11-30",
+        "candidate_id": "vietnam-ho-chi-minh-book-sentences",
+        "geography": "Vietnam",
+        "sources": [
+          {
+            "name": "AFP via Newswires",
+            "url": "https://news.johnwarburton.net/story.php?article_id=16332495"
+          }
+        ]
+      },
+      {
+        "summary": "Hong Kong's government argued in court on November 30 for forfeiture of more than HK$120 million belonging to imprisoned Apple Daily founder Jimmy Lai, alleging the assets financed national-security offenses. His defense disputed the legal basis and argued that confiscation would impose additional punishment. The hearing was adjourned until December 1 without a reported forfeiture ruling.",
+        "category": "justice",
+        "title": "Hong Kong government presses court to approve seizure of Jimmy Lai's assets",
+        "event_date": "2026-11-30",
+        "candidate_id": "hong-kong-jimmy-lai-asset-hearing",
+        "geography": "Hong Kong",
+        "sources": [
+          {
+            "name": "AFP via Newswires",
+            "url": "https://news.johnwarburton.net/story.php?article_id=16332503"
+          }
+        ]
+      },
+      {
+        "summary": "Hamas spokesperson Hazem Kassem called on November 30 for a genuine Gaza ceasefire and for a Palestinian technocratic committee to manage daily affairs and aid delivery. He reiterated the group's commitment to a previously negotiated disarmament agreement. His remarks followed Israel's November 29 announcement permitting an international stabilization force to enter Gaza; they did not establish that deployment or disarmament had occurred.",
+        "category": "international",
+        "title": "Hamas reiterates disarmament commitment after Gaza force announcement",
+        "event_date": "2026-11-30",
+        "candidate_id": "hamas-ceasefire-disarmament-statement",
+        "geography": "Gaza; Israel",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-30-2026-ab83ba3e35348124047ffadb20188ee3"
+          }
+        ]
+      },
+      {
+        "summary": "India's government introduced legislation on November 30 to expand the Lok Sabha, redraw constituency boundaries using the 2011 census and reserve one-third of seats for women. Opposition parties, including those governing southern states, argued that the proposed redistribution could diminish their representation. The measures remained proposals requiring parliamentary approval.",
+        "category": "politics",
+        "title": "India introduces parliamentary expansion and electoral-boundary legislation",
+        "event_date": "2026-11-30",
+        "candidate_id": "india-parliament-expansion-bills",
+        "geography": "India",
+        "sources": [
+          {
+            "name": "AFP via Newswires",
+            "url": "https://news.johnwarburton.net/story.php?article_id=16332095"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-11-30"
+  },
+  "metadata": {
+    "responseId": "resp_0ca28318bcdaad60006b0d5908ae9c87d2a10a6eff65bc443e",
+    "requestId": "req_bb875e2792fc49fcb63727786b531e99",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 909,
+    "inputTokens": 55383,
+    "outputTokens": 2010,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-11-30",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 74041,
+    "attemptDurationMs": 74041,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
