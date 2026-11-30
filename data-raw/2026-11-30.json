@@ -175,13 +175,121 @@
         "request": {
           "fingerprint": "06df14968ea91cb5c5025ab338094a3ab8a1f27d4887b6cf76f6b0401cf13d9e",
           "claimId": "d7bdd7ac-ed58-4000-9fd0-1ec3764aa5ba",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-11-30T17:07:49.025Z",
           "responseId": "resp_0c96bd4271be38a2006b0dad69094087d28196ffd0734aae96"
         },
-        "result": null,
-        "observedAt": "2026-11-30T17:07:48.956Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Pedro Sánchez announced on November 30 that he was resigning as secretary-general of Spain's Socialist Party following its defeat in the November 29 general election. He informed the party's executive committee and subsequently made a statement at party headquarters. An interim management committee was proposed to oversee the party pending a leadership congress. His resignation concerned the party leadership; he remained acting prime minister pending formation of a new government.",
+                "category": "politics",
+                "title": "Sánchez resigns as Socialist Party leader after election defeat",
+                "event_date": "2026-11-30",
+                "candidate_id": "spain-sanchez-resigns-socialist-leader",
+                "geography": "Spain",
+                "sources": [
+                  {
+                    "name": "Catalan News",
+                    "url": "https://www.catalannews.com/politics/item/pedro-sanchez-resigns-as-socialists-leader-after-election-defeat"
+                  },
+                  {
+                    "name": "AFP via The Local",
+                    "url": "https://www.thelocal.es/20261130/sanchez-resigns-as-spains-socialist-leader-after-election-loss"
+                  }
+                ]
+              },
+              {
+                "summary": "Polish President Karol Nawrocki vetoed two bills on November 30 that would have permitted abortions in cases of fetal abnormalities and decriminalized assistance in obtaining an abortion. The vetoes left existing restrictions unchanged. Prime Minister Donald Tusk criticized the decisions. Overriding the vetoes would require a three-fifths majority in the Sejm, which the governing coalition lacks without opposition support.",
+                "category": "politics",
+                "title": "Polish president vetoes two bills easing abortion restrictions",
+                "event_date": "2026-11-30",
+                "candidate_id": "poland-president-vetoes-abortion-bills",
+                "geography": "Poland",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Polish%2Bpresident%2Bvetoes%2Babortion%2Bbills,%2Bpreserving%2Bnear-total%2Bban/27413189.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Jean Léonard Teganya was charged at Kicukiro Primary Court in Kigali on November 30 with killing and rape as acts of genocide, incitement to genocide, and extermination and rape as crimes against humanity in connection with Rwanda's 1994 genocide. He denied all charges. The hearing followed his deportation from the United States earlier in November after completing a sentence for concealing his involvement in the genocide while seeking asylum.",
+                "category": "justice",
+                "title": "Rwanda charges deported genocide suspect Jean Léonard Teganya",
+                "event_date": "2026-11-30",
+                "candidate_id": "rwanda-teganya-genocide-charges",
+                "geography": "Rwanda; United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Rwandan%2Bman%2Bdeported%2Bfrom%2BUS%2Bcharged%2Bin%2BKigali%2Bover%2B1994%2Bgenocide/27412983.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Germany's federal statistics office released preliminary figures on November 30 showing that annual EU-harmonized consumer-price inflation was 2.7% in November. The result matched the forecast in a Reuters poll. The figures were a preliminary estimate rather than final monthly data.",
+                "category": "economy",
+                "title": "Germany reports preliminary November harmonized inflation of 2.7%",
+                "event_date": "2026-11-30",
+                "candidate_id": "germany-november-preliminary-inflation",
+                "geography": "Germany",
+                "sources": [
+                  {
+                    "name": "Reuters via Yahoo Finance",
+                    "url": "https://finance.yahoo.com/economy/articles/german-inflation-slows-slightly-november-130555175.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Israeli Foreign Minister Gideon Saar said on November 30 that troops from Morocco and Uganda would participate in an international stabilization force in Gaza. Separately, a Board of Peace official told Reuters that formal contribution agreements had been reached with Morocco, Kosovo and Albania, while discussions with Uganda, Burundi, Kazakhstan and others continued. Deployment arrangements remained unfinished, and no entry of the force into Gaza was established.",
+                "category": "international",
+                "title": "Officials disclose prospective contributors to Gaza stabilization force",
+                "event_date": "2026-11-30",
+                "candidate_id": "gaza-stabilization-force-contributors",
+                "geography": "Gaza; Israel; Morocco; Uganda; Kosovo; Albania",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-30-2026-ab83ba3e35348124047ffadb20188ee3"
+                  },
+                  {
+                    "name": "Reuters via AOL",
+                    "url": "https://www.aol.com/articles/foreign-peacekeepers-expected-enter-gaza-114215000.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-11-30"
+          },
+          "metadata": {
+            "responseId": "resp_0c96bd4271be38a2006b0dad69094087d28196ffd0734aae96",
+            "requestId": "req_86d59ff6c1d74044804ad4ddbd0fc669",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 709,
+            "inputTokens": 48126,
+            "outputTokens": 1936,
+            "webSearchCalls": 5,
+            "stage": "discovery",
+            "targetDate": "2026-11-30",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 63841,
+            "attemptDurationMs": 63841,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-11-30T17:07:48.956Z",
+        "capturedAt": "2026-11-30T17:08:52.867Z"
       }
     ],
     "sift": null
