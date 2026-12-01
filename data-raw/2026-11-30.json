@@ -522,6 +522,40 @@
         "capturedAt": "2026-12-01T08:09:07.223Z"
       }
     ],
-    "sift": null
+    "sift": {
+      "inputFingerprint": "7c3f108a2fc6b56d64280c0bc705a63ddc02cb56315ad697a192b99b0db62bbd",
+      "priorStories": [
+        {
+          "headline": "Spain’s PP and Vox win parliamentary majority",
+          "body": "With almost all votes counted in Spain’s November 29 election, the Popular Party won 132 seats and Vox 52, EFE reported. Their combined 184 seats exceeded the 176 needed for a majority in the 350-seat Congress. Pedro Sánchez conceded defeat.\n\nThe result positioned PP leader Alberto Núñez Feijóo to seek a government with support from Vox. Overseas ballots were still pending, and neither a coalition agreement nor a new government had been announced.",
+          "sources": [
+            {
+              "name": "EFE",
+              "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/"
+            },
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/spain-election-latest-far-right-hoping-to-exploit-pms-snap-vote-gamble-as-spaniards-go-to-polls-13616562?postid=12944544"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "successfulBatches": 4,
+        "expectedBatches": 4,
+        "coveredThroughHour": 24,
+        "missingIntervals": []
+      },
+      "request": {
+        "fingerprint": "947741dd3742db2db1eaa80ae3275acf2f1a346f8f6e134e172b2d279e65272b",
+        "claimId": "89046691-ddb4-4118-9d81-877e09168fc9",
+        "status": "submitting",
+        "attempts": 1,
+        "startedAt": "2026-12-01T09:07:54.425Z",
+        "responseId": null
+      },
+      "result": null
+    }
   }
 }
