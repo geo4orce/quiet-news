@@ -550,10 +550,10 @@
       "request": {
         "fingerprint": "947741dd3742db2db1eaa80ae3275acf2f1a346f8f6e134e172b2d279e65272b",
         "claimId": "89046691-ddb4-4118-9d81-877e09168fc9",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-01T09:07:54.425Z",
-        "responseId": null
+        "responseId": "resp_085924bec6ca2f8d006b0e8e6f675487d2af86ce31a723e96f"
       },
       "result": null
     }
