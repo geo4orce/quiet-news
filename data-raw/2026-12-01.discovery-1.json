@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-01",
+  "batch": 1,
+  "captured_at": "2026-12-01T11:08:27.442Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Foreign Affairs Minister Anita Anand announced sanctions targeting 41 additional entities and one individual linked to Russian missile development and production, on the margins of the NATO foreign ministers’ meeting in Brussels on December 1. Canada’s sanctions register states that the measures entered into force on November 30; December 1 was the announcement date, not their effective date.",
+        "category": "International relations",
+        "title": "Canada announces sanctions targeting Russia’s missile supply chain",
+        "event_date": "2026-12-01",
+        "candidate_id": "canada-russia-missile-sanctions-announcement-2026-12-01",
+        "geography": "Canada; Russia; Belgium",
+        "sources": [
+          {
+            "name": "Global Affairs Canada",
+            "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html"
+          },
+          {
+            "name": "Global Affairs Canada sanctions register",
+            "url": "https://www.international.gc.ca/world-monde/issues_development-enjeux_developpement/response_conflict-reponse_conflits/crisis-crises/ukraine-sanctions.aspx?lang=eng"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Canada%2Bimposes%2Bsanctions%2Bon%2BRussias%2Bmissile%C2%A0programme/27416394.html"
+          }
+        ]
+      },
+      {
+        "summary": "Oxford University Press announced “slopaganda” as its 2026 Word of the Year on Tuesday. The term describes low-quality propaganda produced with generative artificial intelligence and distributed widely online. Oxford said its relative frequency of use increased 1,300% compared with the previous year. The selection followed analysis of language data, a public vote and a review of public commentary.",
+        "category": "Culture",
+        "title": "Oxford names ‘slopaganda’ its 2026 Word of the Year",
+        "event_date": "2026-12-01",
+        "candidate_id": "oxford-slopaganda-word-of-year-2026-12-01",
+        "geography": "United Kingdom",
+        "sources": [
+          {
+            "name": "Oxford University Press",
+            "url": "https://corp.oup.com/word-of-the-year/?os=w"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-01"
+  },
+  "metadata": {
+    "responseId": "resp_0aebc746f9aac974006b0eaa88c70087d280adb2f04d4b3a2b",
+    "requestId": "req_03f5ddb69eae4d37a7796e15399c9fbe",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 431,
+    "inputTokens": 38302,
+    "outputTokens": 948,
+    "webSearchCalls": 4,
+    "stage": "discovery",
+    "targetDate": "2026-12-01",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 38471,
+    "attemptDurationMs": 38471,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
