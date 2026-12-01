@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-01",
+  "batch": 3,
+  "captured_at": "2026-12-01T23:08:55.735Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "At their December 1 summit in Beijing, Kim Jong Un said developing relations with China was North Korea’s primary strategic task, according to a KCNA account reported by Reuters. KCNA said Xi Jinping called for stable bilateral relations to counter external uncertainty and reaffirmed support for Kim’s policies. Xinhua independently confirmed that the talks occurred. The reviewed accounts did not identify signed agreements.",
+        "category": "International relations",
+        "title": "Xi and Kim reaffirm strategic ties at Beijing summit",
+        "event_date": "2026-12-01",
+        "candidate_id": "xi-kim-beijing-talks-2026-12-01",
+        "geography": "China; North Korea",
+        "sources": [
+          {
+            "name": "Xinhua via China's State Council",
+            "url": "https://english.www.gov.cn/news/202612/01/content_WS6b0e8c0ac6d00ca5f9a0eadf.html"
+          },
+          {
+            "name": "AFP via Hürriyet Daily News",
+            "url": "https://www.hurriyetdailynews.com/xi-welcomes-north-koreas-kim-in-beijing-230032"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Kim%2Btells%2BChina%27s%2BXi%2BNorth%2BKorea%27s%2Bprimary%2Bstrategic%2Btask%2Bis%2Bboosting%2Btheir%2Bties%2C%2BKCNA%2Bsays/27422959.html"
+          }
+        ]
+      },
+      {
+        "summary": "Canada’s defense minister, David McGuinty, confirmed on December 1 that data had been stolen in a cyberattack on government networks. Officials were notifying affected people and had temporarily shut several websites, including a military recruitment site. Authorities had not identified the attackers, specified the stolen information or established how many people were affected. This was a new confirmation of data theft following the previous day’s disclosure of unauthorized network activity.",
+        "category": "Cybersecurity",
+        "title": "Canada confirms government data stolen in cyberattack",
+        "event_date": "2026-12-01",
+        "candidate_id": "canada-government-data-theft-confirmation-2026-12-01",
+        "geography": "Canada",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c"
+          }
+        ]
+      },
+      {
+        "summary": "Senate Democrats reelected Chuck Schumer as their leader on December 1, defeating Chris Van Hollen in a closed-door ballot. The vote was 38–12, according to three people familiar with the result cited by AP. The election designated Schumer to lead the incoming Democratic majority in the next Congress; it did not immediately change control of the current Senate.",
+        "category": "Politics",
+        "title": "Senate Democrats reelect Schumer to lead incoming majority",
+        "event_date": "2026-12-01",
+        "candidate_id": "senate-democrats-reelect-schumer-2026-12-01",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4"
+          }
+        ]
+      },
+      {
+        "summary": "Heavy rain caused flooding, debris flows and road closures across Southern California on December 1. Ventura County officials said a Lake Sherwood resident was missing after a debris flow struck a home; the search transitioned to recovery. Los Angeles County crews rescued five people and a dog from the Santa Clara River and two people after a tractor-trailer went off a freeway bridge. Evacuation orders covered some wildfire-scarred neighborhoods.",
+        "category": "Weather and disasters",
+        "title": "Southern California flooding prompts rescues and leaves one resident missing",
+        "event_date": "2026-12-01",
+        "candidate_id": "southern-california-flooding-rescues-2026-12-01",
+        "geography": "California, United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78"
+          }
+        ]
+      },
+      {
+        "summary": "The International Organization for Migration said on December 1 that it was ending assistance in Cameroon for third-country nationals deported there by the United States. It cited unmet conditions involving documentation, freedom of movement and assistance for which Cameroon was responsible. Its support had included food and medical care. The specific circumstances triggering the decision remained unclear, and Cameroon’s government did not immediately comment.",
+        "category": "Migration and human rights",
+        "title": "UN migration agency ends assistance for US deportees in Cameroon",
+        "event_date": "2026-12-01",
+        "candidate_id": "iom-ends-cameroon-deportee-assistance-2026-12-01",
+        "geography": "Cameroon; United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/UN%2Bagency%2Bstops%2Baid%2Bfor%2BTrump%2Badministration%2Bdeportees%2Bin%2BCameroon%2Bover%2Brights%2Bconcerns%2C%2Bstatement%2Bsays/27422783.html"
+          }
+        ]
+      },
+      {
+        "summary": "Parents filed a federal lawsuit in Texas on December 1 seeking an order requiring Google to remove Gemini from its school products or give parents control over enabling it. The complaint alleges that Google’s product policies push students toward AI tools and harm critical thinking; these are allegations, not court findings. The suit does not seek monetary damages. Google said it would review the claims and that schools and educators control classroom technology.",
+        "category": "Technology and education",
+        "title": "Parents sue Google over Gemini integration in school products",
+        "event_date": "2026-12-01",
+        "candidate_id": "parents-google-gemini-school-lawsuit-2026-12-01",
+        "geography": "United States; Texas",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Parents%2Bsue%2BGoogle%2Bto%2Bbar%2BGemini%2BAI%2Btools%2Bfrom%2Bclassrooms/27422823.html"
+          }
+        ]
+      },
+      {
+        "summary": "Ecuadorean diplomat María Fernanda Espinosa withdrew on December 1 from the contest to become the next UN secretary-general. In a statement, she said her decision was intended to facilitate consensus over a successor to António Guterres. Her announcement followed another informal Security Council poll on November 30; it did not constitute the selection of a successor.",
+        "category": "International institutions",
+        "title": "Espinosa withdraws from UN secretary-general contest",
+        "event_date": "2026-12-01",
+        "candidate_id": "espinosa-un-secretary-general-withdrawal-2026-12-01",
+        "geography": "United Nations; Ecuador",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Ecuador%27s%2BEspinosa%2Bquits%2Bcontest%2Bto%2Bbecome%2Bnext%2BUN%2Bchief/27422901.html"
+          }
+        ]
+      },
+      {
+        "summary": "Senator John Kennedy said on December 1 that Commerce Secretary Howard Lutnick was no longer willing to appear before the Senate Banking Committee about Nvidia and controls on advanced AI-chip exports to China. Committee Chairman Tim Scott had requested testimony for December 10. Kennedy said he would support a subpoena. Neither the Commerce Department nor Scott immediately responded to Reuters, so the reported refusal remained attributed to Kennedy.",
+        "category": "Government oversight",
+        "title": "Senator says Lutnick refuses requested testimony on Nvidia export oversight",
+        "event_date": "2026-12-01",
+        "candidate_id": "kennedy-lutnick-testimony-refusal-2026-12-01",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2BCommerce%2BSecretary%C2%A0Lutnick%2Brefuses%2Bto%2Btestify%2Bat%2BSenate%C2%A0committee%2C%2BRepublican%2Bsenator%2Bsays/27422982.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-01"
+  },
+  "metadata": {
+    "responseId": "resp_03c83267fa91a4f4006b0f5346c4b487d2a7fdbc0891a0d7a2",
+    "requestId": "req_1a22a0ed915e4f37b5d7042acdaa631a",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 756,
+    "inputTokens": 49787,
+    "outputTokens": 2827,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-01",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 69255,
+    "attemptDurationMs": 69255,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
