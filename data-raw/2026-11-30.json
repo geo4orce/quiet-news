@@ -550,12 +550,119 @@
       "request": {
         "fingerprint": "947741dd3742db2db1eaa80ae3275acf2f1a346f8f6e134e172b2d279e65272b",
         "claimId": "89046691-ddb4-4118-9d81-877e09168fc9",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-01T09:07:54.425Z",
         "responseId": "resp_085924bec6ca2f8d006b0e8e6f675487d2af86ce31a723e96f"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "duterte-icc-trial-opens",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "gaza-stabilization-force-contributors",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "germany-november-preliminary-inflation",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "gotham-film-awards-2026-winners",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "hamas-ceasefire-disarmament-statement",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "hong-kong-jimmy-lai-asset-hearing",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "india-parliament-expansion-bills",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "los-angeles-burn-scar-evacuation-orders",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "mexico-chiapas-earthquake-november-30",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "poland-president-vetoes-abortion-bills",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "rwanda-teganya-genocide-charges",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "spain-sanchez-resigns-socialist-leader",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "thailand-parliament-clean-air-bill",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-hasan-execution-stay",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "us-house-jfk-records-report",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-markets-november-final-session",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "vietnam-ho-chi-minh-book-sentences",
+              "code": "narrow_interest"
+            }
+          ],
+          "stories": [
+            {
+              "body": "The Democratic Republic of Congo’s suspension of cobalt exports took effect November 30 and will remain in place until further notice, according to a regulator’s notice reported by the Associated Press.\n\nThe suspension covers industrial, semi-industrial, small-scale and artisanal mining operations. Authorities described it as an effort to support global cobalt prices.",
+              "candidate_id": "congo-cobalt-export-suspension",
+              "headline": "Congo suspends cobalt exports until further notice",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/congo-minerals-cobalt-exports-8940b18155b090c03e74aefe30f0ecb5"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_085924bec6ca2f8d006b0e8e6f675487d2af86ce31a723e96f",
+          "requestId": "req_78491299ebc944f6bbf6fe87e27c93e7",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 865,
+          "inputTokens": 4453,
+          "outputTokens": 1572,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-11-30",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 44623,
+          "attemptDurationMs": 44623,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
