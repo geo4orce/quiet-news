@@ -119,10 +119,10 @@
         "request": {
           "fingerprint": "4f955699cfd454e376e064f80e592d07b5d390d335391b1b5be5e019f590ddec",
           "claimId": "95988214-7380-41d7-ac0c-4fdbb101b4ae",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-01T17:07:46.367Z",
-          "responseId": null
+          "responseId": "resp_02ef8bae4810d5bb006b0efee6f73487d2bd0efa013ba5a7da"
         },
         "result": null,
         "observedAt": "2026-12-01T17:07:46.324Z"
