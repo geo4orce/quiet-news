@@ -119,13 +119,97 @@
         "request": {
           "fingerprint": "4f955699cfd454e376e064f80e592d07b5d390d335391b1b5be5e019f590ddec",
           "claimId": "95988214-7380-41d7-ac0c-4fdbb101b4ae",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-01T17:07:46.367Z",
           "responseId": "resp_02ef8bae4810d5bb006b0efee6f73487d2bd0efa013ba5a7da"
         },
-        "result": null,
-        "observedAt": "2026-12-01T17:07:46.324Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Xi Jinping held talks with North Korean leader Kim Jong Un in Beijing on December 1, according to Chinese state news agency Xinhua. Chinese state media also reported a welcoming ceremony at the Great Hall of the People. Kim arrived in Beijing that day for a state visit; the sources reviewed did not announce substantive agreements from the talks.",
+                "category": "International relations",
+                "title": "Xi Jinping welcomes Kim Jong Un and holds talks in Beijing",
+                "event_date": "2026-12-01",
+                "candidate_id": "xi-kim-beijing-talks-2026-12-01",
+                "geography": "China; North Korea",
+                "sources": [
+                  {
+                    "name": "Xinhua via China's State Council",
+                    "url": "https://english.www.gov.cn/news/202612/01/content_WS6b0e8c0ac6d00ca5f9a0eadf.html"
+                  },
+                  {
+                    "name": "AFP via Hürriyet Daily News",
+                    "url": "https://www.hurriyetdailynews.com/xi-welcomes-north-koreas-kim-in-beijing-230032"
+                  }
+                ]
+              },
+              {
+                "summary": "Iran's Revolutionary Guards navy said three unnamed oil tankers struck naval mines while attempting to leave the Strait of Hormuz on December 1, causing explosions and fires. It provided no vessel identities, flags or casualty information. Reuters reported the statements but did not independently establish the incidents, noting that maritime security agencies' reports have not always corresponded with the Guards' accounts.",
+                "category": "International security",
+                "title": "Iran's Guards say three tankers struck mines near Strait of Hormuz",
+                "event_date": "2026-12-01",
+                "candidate_id": "iran-claims-three-tankers-mines-hormuz-2026-12-01",
+                "geography": "Strait of Hormuz; Iran; Oman",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Iran%2Bsays%2Bthree%2Btankers%2Bhit%2Bnaval%2Bmines%2Bnear%2Bthe%2BStrait%2Bof%2BHormuz/27417315.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The UN human rights office published a report on December 1 finding reasonable grounds to believe Israel committed war crimes in Lebanon and that specified conduct may amount to crimes against humanity. It also documented Hezbollah attacks on civilians in northern Israel that it characterized as war crimes. The assessment covers the conflict from March 2 to June 15 and subsequent Israeli attacks in southern Lebanon. Israel rejected the report as biased and its conclusions as false. The report is not a binding court judgment.",
+                "category": "Human rights",
+                "title": "UN publishes findings on alleged crimes by Israel and Hezbollah in Lebanon conflict",
+                "event_date": "2026-12-01",
+                "candidate_id": "un-lebanon-conflict-assessment-report-2026-12-01",
+                "geography": "Lebanon; Israel; Switzerland",
+                "sources": [
+                  {
+                    "name": "United Nations in Lebanon / UN Human Rights",
+                    "url": "https://lebanon.un.org/en/326881-lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against-humanity-israel%E2%80%99s"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Israel%2Bcommitted%2Bwar%2Bcrimes%2Bof%2Bmurder%2Band%2Bforcible%2Btransfer%2Bin%2BLebanon%2C%2BUN%2Binvestigation%2Bsays/27416544.html"
+                  },
+                  {
+                    "name": "Associated Press via Local 10",
+                    "url": "https://www.local10.com/news/2026/12/01/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-01"
+          },
+          "metadata": {
+            "responseId": "resp_02ef8bae4810d5bb006b0efee6f73487d2bd0efa013ba5a7da",
+            "requestId": "req_3039fb12ca14413faa87567740181c82",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 880,
+            "inputTokens": 55693,
+            "outputTokens": 1703,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-01",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 64518,
+            "attemptDurationMs": 64518,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-01T17:07:46.324Z",
+        "capturedAt": "2026-12-01T17:08:50.885Z"
       }
     ],
     "sift": null
