@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-11-30",
+  "batch": 4,
+  "captured_at": "2026-12-01T08:09:07.223Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "A federal judge in Kansas on November 30 stayed the December 3 execution of Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009. Judge Anthony Mattivi gave Hasan until June 1, 2027, to file a federal habeas petition. Under the order, a timely filing would keep the stay in place until final judgment on that petition. The Justice Department appealed. The ruling did not overturn Hasan’s conviction or death sentence.",
+        "category": "justice",
+        "title": "Federal judge stays Nidal Hasan’s execution; Justice Department appeals",
+        "event_date": "2026-11-30",
+        "candidate_id": "us-hasan-execution-stay",
+        "geography": "United States; Kansas; Texas",
+        "sources": [
+          {
+            "name": "U.S. District Court for the District of Kansas",
+            "url": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2026cv3460-23="
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-443201f980dbeb3b5a81c2230861853b"
+          }
+        ]
+      },
+      {
+        "summary": "Los Angeles authorities ordered evacuations covering roughly 215 properties in the Palisades, Hurst and Sunset fire areas ahead of an approaching storm. An evacuation order for Oak Ridge Mobile Home Park in Sylmar took effect at 6 p.m. Pacific on November 30. Specific homes in Altadena’s Eaton Fire burn area were also under evacuation orders because of debris-flow risks. The city activated its Emergency Operations Center.",
+        "category": "disaster",
+        "title": "Los Angeles burn-scar neighborhoods placed under evacuation orders",
+        "event_date": "2026-11-30",
+        "candidate_id": "los-angeles-burn-scar-evacuation-orders",
+        "geography": "United States; Los Angeles County, California",
+        "sources": [
+          {
+            "name": "NBC Los Angeles",
+            "url": "https://www.nbclosangeles.com/weather-news/storm-los-angeles-rain-wind-evacuations/3976398/"
+          }
+        ]
+      },
+      {
+        "summary": "The House Oversight Committee’s Task Force on the Declassification of Federal Secrets released a staff report on November 30 examining JFK assassination records. The report alleged that senior CIA officers misled earlier investigators about the agency’s knowledge of Lee Harvey Oswald and concluded that statutory disclosure requirements remained unmet. It expressly said the evidence did not establish that the CIA or officer George Joannides knew in advance of a plot to assassinate Kennedy.",
+        "category": "politics",
+        "title": "House task force releases report on JFK records and CIA disclosures",
+        "event_date": "2026-11-30",
+        "candidate_id": "us-house-jfk-records-report",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "House Committee on Oversight and Government Reform",
+            "url": "https://oversight.house.gov/release/task-force-on-the-declassification-of-federal-secrets-releases-report-on-status-of-jfk-assassination-files/"
+          },
+          {
+            "name": "House task force staff report",
+            "url": "https://oversight.house.gov/wp-content/uploads/2026/11/Task-Force-JFK-Report.pdf"
+          }
+        ]
+      },
+      {
+        "summary": "Olivia Wilde’s The Invite won best feature at the Gotham Film Awards in New York on November 30. John Malkovich, for Wild Horse Nine, and Julianne Moore, for The Debut, received lead-performance awards. Penélope Cruz and Tom Courtenay received supporting-performance awards. The directing prizes went to Andrey Zvyagintsev for Minotaur and Jane Schoenbrun for Teenage Sex and Death at Camp Miasma.",
+        "category": "culture",
+        "title": "The Invite wins best feature at Gotham Film Awards",
+        "event_date": "2026-11-30",
+        "candidate_id": "gotham-film-awards-2026-winners",
+        "geography": "United States; New York City",
+        "sources": [
+          {
+            "name": "TheWrap",
+            "url": "https://www.thewrap.com/industry-news/awards/gotham-awards-2026-complete-list-of-winners/"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-11-30"
+  },
+  "metadata": {
+    "responseId": "resp_0884fb2c744ba259006b0e8061e7fc87d2b6d1477b7071a951",
+    "requestId": "req_0582597214ff470592ab9c96315010ef",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1120,
+    "inputTokens": 76074,
+    "outputTokens": 1976,
+    "webSearchCalls": 9,
+    "stage": "discovery",
+    "targetDate": "2026-11-30",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 69740,
+    "attemptDurationMs": 69740,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
