@@ -592,10 +592,10 @@
       "request": {
         "fingerprint": "b1ef6a4550b13a7d919d1224345922f31ba1dc55e66a6200b320911f78bffdf3",
         "claimId": "dfdf6ecd-6895-40b8-ba8b-bad2d3ef0f84",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-02T09:07:51.509Z",
-        "responseId": null
+        "responseId": "resp_00092e767af5dd0e006b0fdfebdde487d2aab0c2285eb465b9"
       },
       "result": null
     }
