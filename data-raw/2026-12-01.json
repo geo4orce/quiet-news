@@ -386,6 +386,32 @@
         },
         "observedAt": "2026-12-01T23:07:46.431Z",
         "capturedAt": "2026-12-01T23:08:55.735Z"
+      },
+      {
+        "slot": 24,
+        "fromHour": 18,
+        "priorStories": [
+          {
+            "headline": "Congo suspends cobalt exports until further notice",
+            "body": "The Democratic Republic of Congo’s suspension of cobalt exports took effect November 30 and will remain in place until further notice, according to a regulator’s notice reported by the Associated Press.\n\nThe suspension covers industrial, semi-industrial, small-scale and artisanal mining operations. Authorities described it as an effort to support global cobalt prices.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/congo-minerals-cobalt-exports-8940b18155b090c03e74aefe30f0ecb5"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "c2606c93a3077024623ef186b5bc8d821bf65520230278e8db00d84f55aff65d",
+          "claimId": "8d452965-45c6-4873-a2cd-cae2b81b5a9d",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-02T08:07:44.724Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-02T08:07:44.634Z"
       }
     ],
     "sift": null
