@@ -405,13 +405,167 @@
         "request": {
           "fingerprint": "c2606c93a3077024623ef186b5bc8d821bf65520230278e8db00d84f55aff65d",
           "claimId": "8d452965-45c6-4873-a2cd-cae2b81b5a9d",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-02T08:07:44.724Z",
           "responseId": "resp_07694eb6f4b2efca006b0fd1d4ddb887d2a9341f509edf7c3c"
         },
-        "result": null,
-        "observedAt": "2026-12-02T08:07:44.634Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Canada confirmed government data theft on December 1 and disclosed the scope of a foreign ministry breach. Foreign Affairs Minister Anita Anand said about 125,000 documents in the online export permit system were affected and roughly 4,600 affected people and organizations had been notified. The ministry discovered that breach November 25. Defense Minister David McGuinty said several websites, including a military recruitment site, had been temporarily shut down; he did not say whether recruitment data was stolen. Authorities had not identified the attackers.",
+                "category": "Cybersecurity",
+                "title": "Canada confirms data theft and discloses scope of foreign ministry breach",
+                "event_date": "2026-12-01",
+                "candidate_id": "canada-government-data-theft-confirmation-2026-12-01",
+                "geography": "Canada",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c"
+                  }
+                ]
+              },
+              {
+                "summary": "The White House said December 1 that Commerce Secretary Howard Lutnick would agree to a rescheduled Senate Banking Committee hearing about Nvidia and advanced AI-chip export controls. Earlier that day, Senator John Kennedy said Lutnick was unwilling to appear, and Chairman Tim Scott threatened to compel testimony. The White House denied instructing Lutnick not to testify. Its statement did not establish a replacement hearing date or confirm that the previously requested December 10 appearance would proceed.",
+                "category": "Government oversight",
+                "title": "White House says Lutnick will agree to rescheduled Nvidia hearing",
+                "event_date": "2026-12-01",
+                "candidate_id": "kennedy-lutnick-testimony-refusal-2026-12-01",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/White%2BHouse%2Bsays%2BLutnick%2Bto%2Btestify%2Babout%2BNvidia%2Bexports%2Bbefore%2BSenate%2Bcommittee/27422982.html"
+                  },
+                  {
+                    "name": "Associated Press via Local 10",
+                    "url": "https://www.local10.com/tech/2026/12/01/white-house-says-lutnick-will-testify-before-congress-on-nvidia-after-gop-chair-threatens-subpoena/"
+                  }
+                ]
+              },
+              {
+                "summary": "Berkshire Hathaway announced on December 1 that its chairman emeritus, Warren Buffett, died peacefully that day at age 96. Buffett had retired as chief executive at the end of 2025 and became chairman emeritus in September 2026. The company's announcement included a tribute from chief executive Greg Abel.",
+                "category": "Business",
+                "title": "Berkshire Hathaway announces Warren Buffett's death at 96",
+                "event_date": "2026-12-01",
+                "candidate_id": "warren-buffett-death-2026-12-01",
+                "geography": "United States; Nebraska",
+                "sources": [
+                  {
+                    "name": "Berkshire Hathaway",
+                    "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Warren%2BBuffett%2C%2Binvesting%2Btitan%2Bwho%2Bappealed%2Bto%2Bthe%2Bmasses%2C%2Bdies%2Bat%2B96/27423062.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Orange County supervisors voted 3–2 on December 1 to remove John Wayne's name from the county airport and restore the name Orange County Airport. The decision followed renewed objections to the actor's racist comments in a 1971 interview. Reuters reported that the board did not discuss the future of the Wayne statue near baggage claim.",
+                "category": "Local government",
+                "title": "Orange County votes to remove John Wayne's name from airport",
+                "event_date": "2026-12-01",
+                "candidate_id": "orange-county-airport-renaming-vote-2026-12-01",
+                "geography": "California, United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/john-wayne-airport-name-change-orange-county-e5211b1c9104544dfee92d04ed56c875"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/John%2BWayne%27s%2Bname%2Bstripped%2Bfrom%2BCalifornia%2Bairport%2Bover%2Bracist%2Bremarks/27423213.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The US House voted 249–176 on December 1 to pass the Bipartisan American Affordability and Jobs Act, an energy permitting measure covering power plants, transmission lines, data centers and other major infrastructure. The Senate had passed the bill the previous month. President Donald Trump said he would sign it, but the reviewed report did not establish that signing had occurred.",
+                "category": "Energy and legislation",
+                "title": "House passes energy permitting bill previously approved by Senate",
+                "event_date": "2026-12-01",
+                "candidate_id": "us-house-energy-permitting-bill-passage-2026-12-01",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/US%2BHouse%2Bpasses%2Blandmark%2Benergy%2Bpermitting%2Bbill/27423012.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Fires damaged two South Texas mosques on December 1. Reuters reported that the Al Khair Islamic Society of RGV in Edinburg was destroyed and the Rio Grande Valley Islamic Center in Weslaco was severely damaged. The Council on American-Islamic Relations released security video showing an attempted break-in at the Weslaco mosque, offered a $10,000 reward and requested a hate-crime investigation. The reviewed report did not establish an official determination of motive or responsibility.",
+                "category": "Public safety",
+                "title": "Fires damage two South Texas mosques",
+                "event_date": "2026-12-01",
+                "candidate_id": "south-texas-mosque-fires-2026-12-01",
+                "geography": "Texas, United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Fires%2Bdamage%2Btwo%2Bmosques%2Bin%2BTexas%2C%2Bsparking%2Bcalls%2Bfor%2Binvestigation/27423276.html"
+                  }
+                ]
+              },
+              {
+                "summary": "A fire broke out Tuesday night, December 1, at a Bangui facility housing people deported from the United States, according to a witness and a lawyer interviewed by Reuters. The witness said at least five people were injured while escaping, including by jumping from windows; the lawyer confirmed that several clients were hospitalized. Local authorities could not immediately be reached. Reuters could not independently verify the date and location of videos supplied to it, and the cause was not established.",
+                "category": "Migration and public safety",
+                "title": "Witness and lawyer report injuries in fire at Bangui deportee facility",
+                "event_date": "2026-12-01",
+                "candidate_id": "bangui-us-deportee-facility-fire-2026-12-01",
+                "geography": "Central African Republic; United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Migrants%2Bat%2BAfrican%2Bfacility%2Bhousing%2BUS%2Bdeportees%2Binjured%2Bin%2Bfire%2C%2Bsay%2Bwitness%2C%2Blawyer/27423359.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Papua New Guinea's parliament voted against recognizing Bougainville's 2019 independence referendum result, with 81 lawmakers opposed and 25 in favor. The vote occurred December 2 locally and was reported by 9:15 p.m. December 1 in New York, within the target day. Prime Minister James Marape proposed 15 years of self-government, economic development and consultations before returning the issue to parliament. That proposal was not an approval of independence.",
+                "category": "Politics and self-determination",
+                "title": "Papua New Guinea parliament rejects Bougainville independence bid",
+                "event_date": "2026-12-01",
+                "candidate_id": "png-bougainville-independence-vote-2026-12-01",
+                "geography": "Papua New Guinea; Bougainville",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Papua%2BNew%2BGuinea%2Bparliament%2Bvotes%2Bagainst%2BBougainville%2Bregion%27s%2Bindependence%2Bbid/27423302.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-01"
+          },
+          "metadata": {
+            "responseId": "resp_07694eb6f4b2efca006b0fd1d4ddb887d2a9341f509edf7c3c",
+            "requestId": "req_000fc7cf67ab4f9aa9fae0fca806603f",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1642,
+            "inputTokens": 67440,
+            "outputTokens": 3856,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-01",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 100120,
+            "attemptDurationMs": 100120,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-02T08:07:44.634Z",
+        "capturedAt": "2026-12-02T08:09:24.844Z"
       }
     ],
     "sift": null
