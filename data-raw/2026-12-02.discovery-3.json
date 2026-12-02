@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-02",
+  "batch": 3,
+  "captured_at": "2026-12-02T23:09:06.916Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The Senate passed the Epstein Files Transparency Act II by unanimous consent on December 2, following the House's 419–4 approval on December 1, sending the bill to President Donald Trump. The measure would allow Epstein victims, state attorneys general and members of Congress to challenge Justice Department decisions withholding records. Whether Trump would sign it remained unclear in the reporting reviewed. The Justice Department said it had complied with the existing disclosure law and criticized the new legislation.",
+        "category": "government",
+        "title": "Senate sends new Epstein records disclosure bill to Trump",
+        "event_date": "2026-12-02",
+        "candidate_id": "senate-epstein-records-disclosure-bill-2026-12-02",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "U.S. Senate Daily Press Gallery",
+            "url": "https://www.dailypress.senate.gov/?gsid=53f7396f-374e-4256-9009-31af5ff719d2"
+          },
+          {
+            "name": "Associated Press via ABC News",
+            "url": "https://abcnews.com/amp/US/wireStory/senate-passes-bill-allowing-states-victims-sue-epstein-138605157"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Epstein%2Bbill%2Bheads%2Bto%2BTrump%27s%2Bdesk%2Bafter%2BUS%2BSenate%2Bpassage/27426163.html"
+          }
+        ]
+      },
+      {
+        "summary": "U.S. District Judge Stacey Neumann dismissed the Justice Department's lawsuit challenging Maine's refusal to exclude transgender girls from girls' school sports on December 2. She found that Title IX and its implementing regulations did not clearly and unambiguously notify Maine that accepting federal funding required such exclusions. The ruling addressed the federal government's case against Maine, not every legal question concerning transgender athletes. Justice Department official Stanley Woodward said the department was weighing appellate options.",
+        "category": "justice",
+        "title": "Federal judge dismisses Justice Department's transgender sports lawsuit against Maine",
+        "event_date": "2026-12-02",
+        "candidate_id": "maine-transgender-sports-federal-lawsuit-dismissed-2026-12-02",
+        "geography": "Maine, United States",
+        "sources": [
+          {
+            "name": "Reuters via AOL",
+            "url": "https://www.aol.com/articles/us-judge-rejects-trump-administrations-173207000.html"
+          },
+          {
+            "name": "Reuters via Maryland Daily Record",
+            "url": "https://thedailyrecord.com/2026/12/02/judge-dismisses-trump-lawsuit-transgender-athletes-maine/"
+          }
+        ]
+      },
+      {
+        "summary": "Transportation Secretary Sean Duffy told a Senate hearing on December 2 that his department planned to finalize rules by the end of December barring airlines from charging fees to seat families with young children together when adjacent seats are available. The department originally proposed the rules in August 2024 following a congressional directive. Duffy's statement described a planned final rule; it did not establish that a new requirement had been finalized or taken effect.",
+        "category": "transportation",
+        "title": "Duffy says department plans to finalize airline family-seating fee rules",
+        "event_date": "2026-12-02",
+        "candidate_id": "duffy-airline-family-seating-rule-plan-2026-12-02",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Trump%2Badministration%2Bto%2Bfinalize%2Brules%2Bon%2Bairline%2Bfamily%2Bseating%2Bfees/27427244.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-02"
+  },
+  "metadata": {
+    "responseId": "resp_0e2c0d0e85b631fd006b10a4c731c887d2ba70d1d92c01ddec",
+    "requestId": "req_3126ff9950854d85b834d9b068ab8425",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1175,
+    "inputTokens": 57290,
+    "outputTokens": 2067,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-02",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 79584,
+    "attemptDurationMs": 79584,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
