@@ -133,13 +133,101 @@
         "request": {
           "fingerprint": "0c1eb538111e091884d601db2a03ca7be5bfe8df342c00ea02b33884e39d0687",
           "claimId": "6995d1d0-7751-4050-a5a0-ffb247534908",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-02T17:08:09.423Z",
           "responseId": "resp_0bb8fe44d755dbe7006b105080068087d2a32c9af5d53b36d4"
         },
-        "result": null,
-        "observedAt": "2026-12-02T17:08:09.296Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "ADP's December 2 report estimated that U.S. private-sector employment increased by 76,000 jobs in November. It revised October's increase down from 86,000 to 67,000. Education and health services accounted for 40,000 additional jobs, while manufacturing and professional and business services each lost 5,000. ADP reported annual base-pay growth of 3.3%. These are ADP's private-payroll estimates, not the federal government's employment report.",
+                "category": "economy",
+                "title": "ADP reports 76,000 additional private-sector jobs in November",
+                "event_date": "2026-12-02",
+                "candidate_id": "adp-november-private-payroll-report-2026-12-02",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "ADP via PR Newswire",
+                    "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/US%2Bprivate%2Bpayrolls%2Bincrease%2Bmoderately%2Bin%2BNovember%2C%2BADP%2Bsays/27425232.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The United Arab Emirates announced on December 2 that it had withdrawn with immediate effect from the Sudan diplomatic Quad, whose other members are the United States, Saudi Arabia and Egypt. Its foreign ministry cited disagreement over the approach to ending Sudan's war, saying its preferred unconditional ceasefire and transition to an independent civilian-led government had not achieved full consensus. The ministry said the UAE would support peace efforts from outside the group and limit its engagement to humanitarian matters.",
+                "category": "world",
+                "title": "UAE withdraws from four-country Sudan diplomatic group",
+                "event_date": "2026-12-02",
+                "candidate_id": "uae-withdraws-sudan-quad-2026-12-02",
+                "geography": "United Arab Emirates; Sudan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/UAE%2Bwithdraws%2Bfrom%2BQuad%2Bgrouping%2Bset%2Bup%2Bto%2Bend%2Bwar%2Bin%2BSudan/27423588.html"
+                  },
+                  {
+                    "name": "The National",
+                    "url": "https://www.thenationalnews.com/news/2026/12/02/uae-withdraws-from-sudan-negotiating-quad/"
+                  }
+                ]
+              },
+              {
+                "summary": "At NATO foreign ministers' talks in Brussels on December 2, Polish Foreign Minister Radosław Sikorski urged allies to consider intercepting Russian missiles and drones before they reach NATO territory and requested additional air-defence equipment. U.S. Secretary of State Marco Rubio said he saw no controversy in Poland intercepting Russian missiles over Ukraine provided it coordinated with Kyiv. NATO Secretary General Mark Rutte said allies remained divided; the statements did not constitute an alliance decision authorizing interceptions.",
+                "category": "world",
+                "title": "Poland presses NATO on missile interceptions; Rubio voices openness",
+                "event_date": "2026-12-02",
+                "candidate_id": "poland-nato-missile-interception-proposal-2026-12-02",
+                "geography": "Belgium; Poland; Ukraine",
+                "sources": [
+                  {
+                    "name": "Polskie Radio",
+                    "url": "https://www.polskieradio.pl/395/7784/Artykul/3759463%2Cpolands-sikorski-urges-nato-to-stop-threats-before-they-strike"
+                  },
+                  {
+                    "name": "AeroTime",
+                    "url": "https://www.aerotime.aero/articles/rubio-poland-shoot-down-russian-missiles-ukraine"
+                  },
+                  {
+                    "name": "Euronews",
+                    "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-02"
+          },
+          "metadata": {
+            "responseId": "resp_0bb8fe44d755dbe7006b105080068087d2a32c9af5d53b36d4",
+            "requestId": "req_7c4670c7b41840809a9369fc9989fb53",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 853,
+            "inputTokens": 47200,
+            "outputTokens": 1718,
+            "webSearchCalls": 5,
+            "stage": "discovery",
+            "targetDate": "2026-12-02",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 62854,
+            "attemptDurationMs": 62854,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-02T17:08:09.296Z",
+        "capturedAt": "2026-12-02T17:09:12.278Z"
       }
     ],
     "sift": null
