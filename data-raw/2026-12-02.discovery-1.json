@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-02",
+  "batch": 1,
+  "captured_at": "2026-12-02T11:08:45.127Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Major League Baseball's lockout of its players began at 12:01 a.m. Eastern on December 2 after the collective bargaining agreement expired without a replacement. The stoppage freezes major-league trades and free-agent signings. Owners are seeking a salary cap-and-floor system, which they say would improve competitive balance; the players' union opposes a cap. No cancellation of 2027 regular-season games had been announced in the reporting reviewed.",
+        "category": "sports",
+        "title": "MLB lockout begins after collective bargaining agreement expires",
+        "event_date": "2026-12-02",
+        "candidate_id": "mlb-player-lockout-begins-2026-12-02",
+        "geography": "United States and Canada",
+        "sources": [
+          {
+            "name": "Associated Press via WUNC",
+            "url": "https://www.wunc.org/2026-12-02/mlb-locks-out-its-players-in-salary-cap-fight-that-risks-2027-season"
+          },
+          {
+            "name": "Yahoo Sports",
+            "url": "https://sports.yahoo.com/mlb/live/mlb-lockout-news-live-updates-free-agency-best-available-181745136.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-02"
+  },
+  "metadata": {
+    "responseId": "resp_0dc198a8a1f0f92f006b0ffc0b625c87d28154e708f9d6c721",
+    "requestId": "req_078ec12cd8954561b05e19a97601d1e6",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 717,
+    "inputTokens": 55186,
+    "outputTokens": 979,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-02",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 53781,
+    "attemptDurationMs": 53781,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
