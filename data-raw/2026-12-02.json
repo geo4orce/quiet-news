@@ -393,13 +393,93 @@
         "request": {
           "fingerprint": "9483fa43d3a37e46d73fa633ed191ee16cddf633de4f0abc755e97fda2d9f82d",
           "claimId": "7d89c530-77aa-4017-aae9-cf9e9087e672",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-03T08:07:56.782Z",
           "responseId": "resp_0c590cc455bb36f3006b112361ef8c87d2b7f34bb4fb4c32fe"
         },
-        "result": null,
-        "observedAt": "2026-12-03T08:07:56.653Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The Tenth Circuit Court of Appeals vacated a stay of Nidal Hasan's execution on December 2, finding that the district court committed legal error in granting time for a federal habeas challenge. The Army announced that it had rescheduled the execution by firing squad for December 5 at 1 p.m. Central, citing court proceedings and travel arrangements for survivors and family witnesses. Hasan's lawyers submitted an application dated December 2 asking the Supreme Court to restore the stay. These developments did not establish that the execution had occurred.",
+                "category": "justice",
+                "title": "Appeals court lifts Hasan execution stay; lawyers seek Supreme Court intervention",
+                "event_date": "2026-12-02",
+                "candidate_id": "hasan-execution-stay-vacated-supreme-court-2026-12-02",
+                "geography": "United States; Kansas; Texas",
+                "sources": [
+                  {
+                    "name": "Tenth Circuit Court of Appeals via San Antonio Report",
+                    "url": "https://sanantonioreport.org/wp-content/uploads/2026/12/07917654177.pdf"
+                  },
+                  {
+                    "name": "Supreme Court filing by Hasan's lawyers",
+                    "url": "https://www.supremecourt.gov/DocketPDF/26/26A785/434434/20261202232715993_2026.12.02%20Hasan%20Supreme%20Court%20Stay%20App.pdf"
+                  },
+                  {
+                    "name": "CNN via KESQ",
+                    "url": "https://kesq.com/news/national-world/cnn-national/2026/12/02/fort-hood-shooter-nidal-hasans-execution-can-proceed-judges-rule-as-government-wins-appeal/"
+                  }
+                ]
+              },
+              {
+                "summary": "The Supreme Court heard oral arguments on December 2 in Khaya v. Cook County and the consolidated Grant v. Higgins case, challenging restrictions on AR-15-style semiautomatic rifles in Cook County, Illinois, and Connecticut. The challengers argued that commonly owned rifles receive Second Amendment protection; the governments defended their restrictions. The federal government participated in support of the challengers. The proceeding was an oral argument, not a ruling invalidating or upholding the bans.",
+                "category": "justice",
+                "title": "Supreme Court hears challenges to semiautomatic rifle bans",
+                "event_date": "2026-12-02",
+                "candidate_id": "supreme-court-rifle-ban-arguments-2026-12-02",
+                "geography": "United States; Connecticut; Cook County, Illinois",
+                "sources": [
+                  {
+                    "name": "Supreme Court official oral argument transcript",
+                    "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf"
+                  }
+                ]
+              },
+              {
+                "summary": "Russian strikes across Ukraine on December 2 killed at least 21 people, according to Ukrainian authorities cited by Reuters. A strike on Kharkiv's bus station killed six and wounded at least 13. Ukraine's emergency service reported 10 deaths in Kyiv, while the mayor reported nine deaths and 59 injuries. Five deaths were reported in the Zaporizhzhia region and one in Poltava. The German embassy and National Opera building in Kyiv were damaged. The casualty figures remained provisional, with differing Kyiv counts.",
+                "category": "world",
+                "title": "Russian strikes kill civilians across Ukraine and damage German embassy",
+                "event_date": "2026-12-02",
+                "candidate_id": "russian-strikes-ukraine-german-embassy-2026-12-02",
+                "geography": "Ukraine",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Russian%2Bstrike%2Bkills%2Bsix%2Bat%2BKharkiv%2Bbus%2Bstation,%2BZelenskiy%2Bdemands%2Bsanctions/27423805.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-02"
+          },
+          "metadata": {
+            "responseId": "resp_0c590cc455bb36f3006b112361ef8c87d2b7f34bb4fb4c32fe",
+            "requestId": "req_5ed98254380c450e84abdc826c248202",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1061,
+            "inputTokens": 58257,
+            "outputTokens": 1872,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-02",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 81149,
+            "attemptDurationMs": 81149,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-03T08:07:56.653Z",
+        "capturedAt": "2026-12-03T08:09:17.932Z"
       }
     ],
     "sift": null
