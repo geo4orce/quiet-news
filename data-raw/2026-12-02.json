@@ -524,12 +524,87 @@
       "request": {
         "fingerprint": "46efc49a8227a080ae948ebb5b8f05f0a7b9892e50047d4af7160c00bee999d9",
         "claimId": "66677fe9-aa39-4786-885f-7dd077cfb9e3",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-03T09:07:55.987Z",
         "responseId": "resp_01fe5aa7da2a8777006b1131708a5c87d2b2c281ba38180068"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "adp-november-private-payroll-report-2026-12-02",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "duffy-airline-family-seating-rule-plan-2026-12-02",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "hasan-execution-stay-vacated-supreme-court-2026-12-02",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "maine-transgender-sports-federal-lawsuit-dismissed-2026-12-02",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "mlb-player-lockout-begins-2026-12-02",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "poland-nato-missile-interception-proposal-2026-12-02",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "senate-epstein-records-disclosure-bill-2026-12-02",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "supreme-court-rifle-ban-arguments-2026-12-02",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "uae-withdraws-sudan-quad-2026-12-02",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": [
+            {
+              "body": "A Russian strike on Kharkiv’s bus station killed six people and wounded at least 13 on December 2, according to Ukrainian authorities cited by Reuters. Five more deaths were reported in the Zaporizhzhia region and one in Poltava.\n\nIn Kyiv, the mayor reported nine deaths and 59 injuries, while Ukraine’s emergency service reported 10 deaths. The German embassy and National Opera building in the capital were damaged. Reuters reported at least 21 deaths nationwide; the casualty figures remained provisional.",
+              "candidate_id": "russian-strikes-ukraine-german-embassy-2026-12-02",
+              "headline": "Russian strikes kill at least 21 across Ukraine",
+              "sources": [
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://new.streetinsider.com/Reuters/Russian%2Bstrike%2Bkills%2Bsix%2Bat%2BKharkiv%2Bbus%2Bstation,%2BZelenskiy%2Bdemands%2Bsanctions/27423805.html"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_01fe5aa7da2a8777006b1131708a5c87d2b2c281ba38180068",
+          "requestId": "req_7b00004bbda64b96897c8f1b8382a2a5",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 1381,
+          "inputTokens": 3927,
+          "outputTokens": 1998,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-02",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 54554,
+          "attemptDurationMs": 54554,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
