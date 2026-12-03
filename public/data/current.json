@@ -1,33 +1,15 @@
 {
-  "edition_date": "2026-12-01",
-  "published_at": "2026-12-02T09:09:45.156Z",
-  "expires_at": "2026-12-03T10:00:00.000Z",
+  "edition_date": "2026-12-02",
+  "published_at": "2026-12-03T09:08:53.180Z",
+  "expires_at": "2026-12-04T10:00:00.000Z",
   "stories": [
     {
-      "headline": "UN finds evidence of war crimes in Lebanon",
-      "body": "The UN human rights office said it found reasonable grounds to believe Israel committed war crimes in Lebanon, with specified conduct potentially amounting to crimes against humanity. It also documented Hezbollah attacks on civilians in northern Israel that it characterized as war crimes.\n\nPublished December 1, the assessment covers the conflict from March 2 through June 15 and subsequent Israeli attacks in southern Lebanon. Israel rejected the report as biased and its conclusions as false. The report is not a binding court judgment.",
+      "headline": "Russian strikes kill at least 21 across Ukraine",
+      "body": "A Russian strike on Kharkiv’s bus station killed six people and wounded at least 13 on December 2, according to Ukrainian authorities cited by Reuters. Five more deaths were reported in the Zaporizhzhia region and one in Poltava.\n\nIn Kyiv, the mayor reported nine deaths and 59 injuries, while Ukraine’s emergency service reported 10 deaths. The German embassy and National Opera building in the capital were damaged. Reuters reported at least 21 deaths nationwide; the casualty figures remained provisional.",
       "sources": [
         {
-          "name": "United Nations in Lebanon / UN Human Rights",
-          "url": "https://lebanon.un.org/en/326881-lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against-humanity-israel%E2%80%99s"
-        },
-        {
           "name": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Israel%2Bcommitted%2Bwar%2Bcrimes%2Bof%2Bmurder%2Band%2Bforcible%2Btransfer%2Bin%2BLebanon%2C%2BUN%2Binvestigation%2Bsays/27416544.html"
-        }
-      ]
-    },
-    {
-      "headline": "Warren Buffett dies at 96",
-      "body": "Berkshire Hathaway said its chairman emeritus, Warren Buffett, died peacefully on December 1 at age 96.\n\nBuffett had retired as chief executive at the end of 2025 and became chairman emeritus in September 2026. Greg Abel was already serving as chief executive and issued a tribute in the company’s announcement.",
-      "sources": [
-        {
-          "name": "Berkshire Hathaway",
-          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
-        },
-        {
-          "name": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Warren%2BBuffett%2C%2Binvesting%2Btitan%2Bwho%2Bappealed%2Bto%2Bthe%2Bmasses%2C%2Bdies%2Bat%2B96/27423062.html"
+          "url": "https://new.streetinsider.com/Reuters/Russian%2Bstrike%2Bkills%2Bsix%2Bat%2BKharkiv%2Bbus%2Bstation,%2BZelenskiy%2Bdemands%2Bsanctions/27423805.html"
         }
       ]
     }
