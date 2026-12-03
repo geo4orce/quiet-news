@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-03",
+  "batch": 3,
+  "captured_at": "2026-12-03T23:08:57.772Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act on December 3. The law overhauls federal infrastructure permitting, including a two-year target for major environmental reviews, coordinated agency approvals, transmission provisions and requirements for large data centers to bear more grid-upgrade costs. Environmental and tribal groups opposed provisions limiting review and legal challenges.",
+        "category": "Policy",
+        "title": "Trump signs energy and infrastructure permitting overhaul",
+        "event_date": "2026-12-03",
+        "candidate_id": "us-energy-infrastructure-permitting-law-signed",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Trump%2Bsigns%2Benergy%2Band%2Binfrastructure%2Bpermitting%2Bbill%2Binto%2Blaw/27434043.html"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/03/trump-signs-energy-bill-fossil-fuels-renewables-climate"
+          }
+        ]
+      },
+      {
+        "summary": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee on December 3. Senators from both parties questioned him about suspected diversion of Nvidia chips to China and his relationship with a woman whom U.S. officials accused of links to Chinese intelligence. Lawmakers challenged Huang's credibility; the hearing did not itself establish the allegations as proven findings.",
+        "category": "Technology",
+        "title": "Senators question Nvidia CEO over China chip diversion and security concerns",
+        "event_date": "2026-12-03",
+        "candidate_id": "nvidia-huang-senate-banking-hearing",
+        "geography": "United States; China",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2Bsenators%2Btake%2Bshots%2Bat%2BNvidia%2BCEO%2BHuang/27434564.html"
+          }
+        ]
+      },
+      {
+        "summary": "The Liberty Justice Center filed a proposed class action against the U.S. government on December 3 on behalf of FFF Associates and 3V Sigma USA, seeking access to as much as $31 billion in refunds for expired Section 122 tariffs. A May trade-court ruling had found those tariffs unlawful but limited refunds to three plaintiffs; the administration appealed. The new suit seeks refunds for other importers if that appeal fails, not an immediate refund award.",
+        "category": "Law",
+        "title": "Importers sue for access to refunds of expired U.S. global tariffs",
+        "event_date": "2026-12-03",
+        "candidate_id": "us-section-122-tariff-refund-class-action",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Lawsuit%2Bseeks%2B$31%2Bbillion%2Bin%2Brefunds%2Bfrom%2BUS%2Bfor%2Bexpired%2Bglobal%2Btariffs/27433657.html"
+          }
+        ]
+      },
+      {
+        "summary": "Mexican prosecutors announced on December 3 that authorities had arrested four mayors and nine other current and former local officials in Operation Swarm in the State of Mexico. Those detained included Valle de Bravo Mayor Michelle Núñez. Prosecutors said the investigation concerned suspected extortion, kidnapping, abuse of authority and protection of organized crime groups. The allegations had not been established by convictions.",
+        "category": "Law",
+        "title": "Mexico announces arrests of four mayors in organized-crime investigation",
+        "event_date": "2026-12-03",
+        "candidate_id": "mexico-operation-swarm-four-mayors-arrests",
+        "geography": "Mexico",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Mexico%2Barrests%2Bfour%2Bmayors%2Bas%2Bcartel%2Bprobe%2Bextends%2Bto%2Bwealthy%2Bresort%2Btown/27433521.html"
+          }
+        ]
+      },
+      {
+        "summary": "President Luiz Inácio Lula da Silva signed an airline-support executive order on December 3, according to Brazil's government. It includes up to 3 billion reais in government-backed working-capital financing through Banco do Brasil, maintains a 3% withholding tax on overseas aircraft and engine leases through 2027, and postpones air-navigation fee payments. Loan terms remained for the National Monetary Council to define. The order takes immediate effect but requires congressional approval within 120 days to remain in force.",
+        "category": "Economy",
+        "title": "Brazil signs airline aid package with up to 3 billion reais in financing",
+        "event_date": "2026-12-03",
+        "candidate_id": "brazil-airline-support-executive-order",
+        "geography": "Brazil",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Brazil%2Bunveils%2Bairline%2Baid%2Bpackage%2Bwith%2Bup%2Bto%2B$540%2Bmillion%2Bin%2Bfinancing/27435891.html"
+          }
+        ]
+      },
+      {
+        "summary": "El Salvador President Nayib Bukele said on December 3 that Haitian security forces and Salvadoran troops had secured a power facility and coast guard headquarters in Carrefour, near Port-au-Prince. The sea-launched operation began December 2, when Haitian police confirmed transporting Salvadoran soldiers to the Admiral Killick base. Bukele said forces encountered gunfire but provided no casualty count. The December 3 development was his announcement of the operation's reported results.",
+        "category": "Security",
+        "title": "Bukele reports Haitian and Salvadoran forces secured facilities in Carrefour",
+        "event_date": "2026-12-03",
+        "candidate_id": "haiti-carrefour-operation-results-announcement",
+        "geography": "Haiti; El Salvador",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Haiti%2Band%2BEl%2BSalvador%2Bforces%2Bsecure%2Bbase%C2%A0near%2BPort-au-Prince%C2%A0in%2Bwin%2Bagainst%2Bgangs/27434061.html"
+          }
+        ]
+      },
+      {
+        "summary": "Guatemala's culture ministry announced on December 3 that archaeologists had found two royal tombs intact for more than 1,500 years and a pit containing remains of at least 90 people at two Maya sites in Petén. The Holmul Archaeological Project made the finds during excavations between August 2025 and February 2026. December 3 was the ministry's announcement date, not the date of discovery.",
+        "category": "Culture",
+        "title": "Guatemala announces royal tombs and human remains found at Maya sites",
+        "event_date": "2026-12-03",
+        "candidate_id": "guatemala-maya-tombs-discovery-announcement",
+        "geography": "Guatemala",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Archaeologists%2Bfind%2Btwo%2Broyal%2Btombs%2Bat%2BMaya%2Bsites%2Bin%2BGuatemala/27434174.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-03"
+  },
+  "metadata": {
+    "responseId": "resp_06cb31cd635841a5006b11f648e6f487d2b73b40896aceea74",
+    "requestId": "req_9a66fd6ed2134fcb89c68efedc12630d",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 849,
+    "inputTokens": 54280,
+    "outputTokens": 2617,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-03",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 68944,
+    "attemptDurationMs": 68945,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
