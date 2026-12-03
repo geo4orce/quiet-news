@@ -393,10 +393,10 @@
         "request": {
           "fingerprint": "9483fa43d3a37e46d73fa633ed191ee16cddf633de4f0abc755e97fda2d9f82d",
           "claimId": "7d89c530-77aa-4017-aae9-cf9e9087e672",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-03T08:07:56.782Z",
-          "responseId": null
+          "responseId": "resp_0c590cc455bb36f3006b112361ef8c87d2b7f34bb4fb4c32fe"
         },
         "result": null,
         "observedAt": "2026-12-03T08:07:56.653Z"
