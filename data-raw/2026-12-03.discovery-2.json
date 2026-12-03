@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-03",
+  "batch": 2,
+  "captured_at": "2026-12-03T17:09:07.533Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Russia summoned the British and French envoys on December 3 over a purported transcript of a call between British Prime Minister Andy Burnham and French President Emmanuel Macron concerning Ukraine. London and Paris said the transcript was fake; the Kremlin maintained it was genuine. Reuters could not verify its authenticity or provenance.",
+        "category": "Diplomacy",
+        "title": "Russia summons British and French envoys over disputed call transcript",
+        "event_date": "2026-12-03",
+        "candidate_id": "russia-uk-france-disputed-transcript-envoys",
+        "geography": "Russia; United Kingdom; France",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Russia%2Bsummons%2BUK%2Band%2BFrench%2Bambassadors%2Bover%2Balleged%C2%A0Burnham-Macron%2Bcall/27433282.html"
+          }
+        ]
+      },
+      {
+        "summary": "Jared Kushner filed a defamation lawsuit on December 3 against Simon & Schuster and journalist Matthew Cole over a book about his Middle East relationships. Kushner alleges the book falsely accused him of receiving foreign payments. The filing does not establish that the disputed allegations are false.",
+        "category": "Law",
+        "title": "Kushner sues publisher and journalist over Middle East book",
+        "event_date": "2026-12-03",
+        "candidate_id": "kushner-simon-schuster-cole-defamation-lawsuit",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Jared%2BKushner%2Bsues%2BSimon%2B&%2BSchuster,%2Bjournalist%2Bover%2Bbook%2Babout%2BMiddle%2BEast%2Bties/27433267.html"
+          }
+        ]
+      },
+      {
+        "summary": "France's anti-terrorism prosecutor's office announced an investigation into former Bashar al-Assad adviser Bassam Hassan over alleged complicity in war crimes and crimes against humanity. Hassan remained in French custody after extradition from Lebanon earlier in the week. His arrest concerned his alleged role in chemical weapons attacks near Damascus in August 2013.",
+        "category": "Law",
+        "title": "French prosecutors announce war-crimes investigation into former Assad adviser",
+        "event_date": "2026-12-03",
+        "candidate_id": "france-bassam-hassan-war-crimes-investigation",
+        "geography": "France; Syria; Lebanon",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/France%2Bopens%2Binvestigation%2Binto%2Bformer%2BAssad%2Badviser%2BHassan%2Bover%2Bwar%2Bcrimes/27433220.html"
+          }
+        ]
+      },
+      {
+        "summary": "Eight Palestine Action activists were found guilty at London's Old Bailey on December 3 of a range of offences, including criminal damage, burglary and violent disorder, over a June 2024 break-in at Instro Precision in Sandwich, England. Prosecutors said the attack caused more than £1 million in damage and targeted the company's links to Israeli defence firm Elbit Systems.",
+        "category": "Law",
+        "title": "Eight Palestine Action activists convicted over defence-company break-in",
+        "event_date": "2026-12-03",
+        "candidate_id": "palestine-action-instro-precision-verdicts",
+        "geography": "United Kingdom",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Palestine%2BAction%2Bactivists%2Bguilty%2Bover%2Battack%2Bon%2BUK%2Bdefence%2Bcompany/27433041.html"
+          }
+        ]
+      },
+      {
+        "summary": "The United Nations said on December 3 that recovery and reconstruction after Venezuela's June earthquakes would cost an estimated $21.95 billion. National institutions prepared the assessment with support from international organizations. Housing accounted for approximately $17 billion. The UN described the estimate as a technical benchmark, not approved budgets or financing commitments.",
+        "category": "Disasters",
+        "title": "UN reports $21.95 billion estimate for Venezuela earthquake recovery",
+        "event_date": "2026-12-03",
+        "candidate_id": "venezuela-earthquake-recovery-cost-assessment",
+        "geography": "Venezuela",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Venezuela%2Bputs%2Bquake%2Brecovery%2Bbill%2Bat%2B$21.95%2Bbillion,%2BUN%2Bsays/27432964.html"
+          }
+        ]
+      },
+      {
+        "summary": "At a December 3 news conference, International Stabilization Force commander Maj. Gen. Jasper Jeffers outlined plans for an initial deployment of approximately 500 personnel to Israeli-controlled Rafah in Gaza within 60 days. He cited agreements with Morocco, Kosovo and Albania and said troops would operate defensively. This was an announcement of deployment plans, not confirmation that troops had entered Gaza.",
+        "category": "Security",
+        "title": "Gaza stabilization-force commander outlines initial deployment plans",
+        "event_date": "2026-12-03",
+        "candidate_id": "gaza-stabilization-force-initial-deployment-announcement",
+        "geography": "Israel; Palestinian territories",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US-backed%2Bpeacekeeping%2Bforce%2Bto%2Benter%2BGaza%2Bwithin%2B60%2Bdays,%2Bcommander%2Bsays/27432853.html"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d"
+          }
+        ]
+      },
+      {
+        "summary": "The U.S. Census Bureau reported on December 3 that factory orders increased 1.0% in October, following an upwardly revised 2.0% increase in September. Orders were 7.7% higher than a year earlier. Machinery orders rose 1.8%, including a 20.5% increase for mining, oil-field and gas-field machinery.",
+        "category": "Economy",
+        "title": "U.S. October factory orders rise 1.0%",
+        "event_date": "2026-12-03",
+        "candidate_id": "us-october-factory-orders-december-release",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2Bfactory%2Borders%2Bbeat%2Bexpectations%2Bin%2BOctober%2Bon%2Bstrong%2Bdemand%2Bfor%2Bmachinery/27432832.html"
+          }
+        ]
+      },
+      {
+        "summary": "The International Union for Conservation of Nature announced on December 3 that it was moving the sei whale from endangered to vulnerable on its threatened-species list. It estimated approximately 45,000 mature individuals, compared with about 15,000 in the mid-1970s, and attributed the recovery to sustained protections and restrictions on whaling.",
+        "category": "Environment",
+        "title": "IUCN moves sei whale from endangered to vulnerable",
+        "event_date": "2026-12-03",
+        "candidate_id": "iucn-sei-whale-vulnerable-status-update",
+        "geography": "Global",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Sei%2Bwhale%2Bpopulation%2Btriples%2Bafter%2Bprotections,%2Bscientists%2Bsay/27432810.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-03"
+  },
+  "metadata": {
+    "responseId": "resp_059a99090cc317f4006b11a1ec9e6887d299c3c41e9565a77b",
+    "requestId": "req_86cc6b6c99bb4e10a1ac9eb54fa1cea4",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 948,
+    "inputTokens": 55660,
+    "outputTokens": 2839,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-03",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 75587,
+    "attemptDurationMs": 75587,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
