@@ -59,6 +59,32 @@
         },
         "observedAt": "2026-12-03T11:07:52.644Z",
         "capturedAt": "2026-12-03T11:08:26.381Z"
+      },
+      {
+        "slot": 12,
+        "fromHour": 6,
+        "priorStories": [
+          {
+            "headline": "Russian strikes kill at least 21 across Ukraine",
+            "body": "A Russian strike on Kharkiv’s bus station killed six people and wounded at least 13 on December 2, according to Ukrainian authorities cited by Reuters. Five more deaths were reported in the Zaporizhzhia region and one in Poltava.\n\nIn Kyiv, the mayor reported nine deaths and 59 injuries, while Ukraine’s emergency service reported 10 deaths. The German embassy and National Opera building in the capital were damaged. Reuters reported at least 21 deaths nationwide; the casualty figures remained provisional.",
+            "sources": [
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://new.streetinsider.com/Reuters/Russian%2Bstrike%2Bkills%2Bsix%2Bat%2BKharkiv%2Bbus%2Bstation,%2BZelenskiy%2Bdemands%2Bsanctions/27423805.html"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "50add38de57c45f808d989cb9b236436b2cb5cb7707d8b6bb87b3ee32ccce102",
+          "claimId": "353d10bd-a82b-4056-bd26-cc48998611da",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-03T17:07:51.945Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-03T17:07:51.874Z"
       }
     ],
     "sift": null
