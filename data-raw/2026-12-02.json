@@ -356,6 +356,50 @@
         },
         "observedAt": "2026-12-02T23:07:47.262Z",
         "capturedAt": "2026-12-02T23:09:06.916Z"
+      },
+      {
+        "slot": 24,
+        "fromHour": 18,
+        "priorStories": [
+          {
+            "headline": "UN finds evidence of war crimes in Lebanon",
+            "body": "The UN human rights office said it found reasonable grounds to believe Israel committed war crimes in Lebanon, with specified conduct potentially amounting to crimes against humanity. It also documented Hezbollah attacks on civilians in northern Israel that it characterized as war crimes.\n\nPublished December 1, the assessment covers the conflict from March 2 through June 15 and subsequent Israeli attacks in southern Lebanon. Israel rejected the report as biased and its conclusions as false. The report is not a binding court judgment.",
+            "sources": [
+              {
+                "name": "United Nations in Lebanon / UN Human Rights",
+                "url": "https://lebanon.un.org/en/326881-lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against-humanity-israel%E2%80%99s"
+              },
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/Israel%2Bcommitted%2Bwar%2Bcrimes%2Bof%2Bmurder%2Band%2Bforcible%2Btransfer%2Bin%2BLebanon%2C%2BUN%2Binvestigation%2Bsays/27416544.html"
+              }
+            ]
+          },
+          {
+            "headline": "Warren Buffett dies at 96",
+            "body": "Berkshire Hathaway said its chairman emeritus, Warren Buffett, died peacefully on December 1 at age 96.\n\nBuffett had retired as chief executive at the end of 2025 and became chairman emeritus in September 2026. Greg Abel was already serving as chief executive and issued a tribute in the company’s announcement.",
+            "sources": [
+              {
+                "name": "Berkshire Hathaway",
+                "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+              },
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/Warren%2BBuffett%2C%2Binvesting%2Btitan%2Bwho%2Bappealed%2Bto%2Bthe%2Bmasses%2C%2Bdies%2Bat%2B96/27423062.html"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "9483fa43d3a37e46d73fa633ed191ee16cddf633de4f0abc755e97fda2d9f82d",
+          "claimId": "7d89c530-77aa-4017-aae9-cf9e9087e672",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-03T08:07:56.782Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-03T08:07:56.653Z"
       }
     ],
     "sift": null
