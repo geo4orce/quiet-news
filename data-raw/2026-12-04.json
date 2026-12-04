@@ -165,13 +165,89 @@
         "request": {
           "fingerprint": "3c239d947a9456e9e56a33ad9905d456a5840a0b182cb420102ae6b508ea2189",
           "claimId": "b49566dd-1f01-40a6-9992-738a7b84fabd",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-04T17:07:50.284Z",
           "responseId": "resp_0826ea750dd2805b006b12f36ac0e887d2aa3908bc5606c081"
         },
-        "result": null,
-        "observedAt": "2026-12-04T17:07:50.243Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The Bureau of Labor Statistics released its November employment report at 8:30 a.m. Eastern on December 4. It estimated that nonfarm payroll employment declined by 6,000, describing employment as essentially unchanged, while the unemployment rate was 4.0%. Labor-force participation was 61.8%. The number working part time for economic reasons fell by 384,000 to 4.5 million. These are estimates for November released on the target day, not employment changes occurring on December 4.",
+                "category": "economy",
+                "title": "US November employment report estimates 6,000 fewer payroll jobs and 4.0% unemployment",
+                "event_date": "2026-12-04",
+                "candidate_id": "us-november-2026-employment-report",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "US Bureau of Labor Statistics",
+                    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+                  }
+                ]
+              },
+              {
+                "summary": "Talks at the International Maritime Organization ended on December 4 without agreement on proposed global shipping-emissions regulations, including a mandatory emissions charge. A decision on adoption or an alternative proposal was postponed until the organization meets again in 2027. European and Pacific island governments supported retaining a mandatory charge, while the United States and Saudi Arabia opposed it. The proposed rules were not adopted and have not taken effect.",
+                "category": "climate",
+                "title": "IMO talks end without agreement on global shipping-emissions charge",
+                "event_date": "2026-12-04",
+                "candidate_id": "imo-shipping-emissions-decision-delayed",
+                "geography": "Global; London, United Kingdom",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/UN%2Bshipping%2Bagency%2Btalks%2Bend%2Bwithout%2Bcarbon%2Bprice%2Bdeal/27437056.html"
+                  },
+                  {
+                    "name": "Associated Press via ABC News",
+                    "url": "https://abcnews.com/amp/Business/wireStory/countries-delay-decision-global-fee-shipping-emissions-138666331"
+                  }
+                ]
+              },
+              {
+                "summary": "Protesters gathered outside mosques across Lebanon on December 4 in nationwide demonstrations called by Hezbollah against the government's handling of its weapons transfers. Reuters reported large crowds in Beirut and southern cities, with security forces deployed near government buildings and entrances to the capital. The demonstrations were the fourth consecutive day of protests following the December 1 referral to court of 13 people accused of smuggling explosives for Hezbollah. Friday's gatherings were a new development; the court referral occurred earlier in the week.",
+                "category": "politics",
+                "title": "Hezbollah supporters hold nationwide protests against Lebanese government",
+                "event_date": "2026-12-04",
+                "candidate_id": "lebanon-hezbollah-nationwide-friday-protests",
+                "geography": "Lebanon",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Anti-government%2Bprotesters%2Bgather%2Bacross%2BLebanon%2Bin%C2%A0day%2Bof%2Brage%2Bcalled%2Bby%2BHezbollah/27437234.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-04"
+          },
+          "metadata": {
+            "responseId": "resp_0826ea750dd2805b006b12f36ac0e887d2aa3908bc5606c081",
+            "requestId": "req_11527cbd2fa34d41a48d1628d5281502",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 512,
+            "inputTokens": 48621,
+            "outputTokens": 1204,
+            "webSearchCalls": 5,
+            "stage": "discovery",
+            "targetDate": "2026-12-04",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 49096,
+            "attemptDurationMs": 49096,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-04T17:07:50.243Z",
+        "capturedAt": "2026-12-04T17:08:39.380Z"
       }
     ],
     "sift": null
