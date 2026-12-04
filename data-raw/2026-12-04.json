@@ -27,13 +27,121 @@
         "request": {
           "fingerprint": "c4cddd17d7fea4eaad2a6b4f479c9ab1203c93b6ea2b6e893619bdbda204a7ae",
           "claimId": "ca1b6b15-fd22-4f35-b64b-67d3ec8e6353",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-04T11:07:55.987Z",
           "responseId": "resp_0a98bcd61b05cea8006b129f10dde087d2809615455c960048"
         },
-        "result": null,
-        "observedAt": "2026-12-04T11:07:55.912Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The Seoul High Court reduced former South Korean President Yoon Suk Yeol's sentence in the North Korea drone-operation case from 30 years to 23 years on December 4, Reuters reported, citing Yonhap. The court treated abuse of power and aiding the enemy as one offence for sentencing. Former Defence Minister Kim Yong-hyun also received 23 years, while former counterintelligence chief Yeo In-hyung received 10 years. Yoon has denied that the drone mission was connected to his December 2024 martial-law declaration. This ruling concerns a separate case from his insurrection conviction.",
+                "category": "justice",
+                "title": "South Korean appeals court reduces Yoon's drone-case sentence to 23 years",
+                "event_date": "2026-12-04",
+                "candidate_id": "south-korea-yoon-drone-case-appeal",
+                "geography": "South Korea",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/South%2BKorea%2Bcourt%2Breduces%2BYoon%27s%2Bjail%2Bsentence%2Bin%2BNorth%2BKorea%2Bdrone%2Bcase%2Bto%2B23%2Byears%2C%2BYonhap%2Breports/27436457.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Indonesian national police spokesperson Johnny Eddizon Isir said on December 4 that unrest since Tuesday had killed 62 people, injured 69 and prompted the evacuation of at least 11,111 residents. Police said about 1,900 additional personnel had been deployed to Papua. Reuters could not independently verify the police account. Human-rights groups called for restraint and an independent investigation. These are newly announced cumulative figures, not a count of deaths occurring on December 4.",
+                "category": "public-safety",
+                "title": "Indonesian police report 62 deaths and more than 11,000 evacuations in Papua unrest",
+                "event_date": "2026-12-04",
+                "candidate_id": "indonesia-papua-police-casualty-update",
+                "geography": "Indonesia",
+                "sources": [
+                  {
+                    "name": "Reuters via ARN News Centre",
+                    "url": "https://www.arnnewscentre.ae/en/news/international/at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/"
+                  }
+                ]
+              },
+              {
+                "summary": "Kioxia Holdings said its board decided on December 4 to establish a share-repurchase facility covering up to 400 million shares, equivalent to 25% of outstanding shares excluding treasury stock, for a maximum of 2.2 trillion yen. The company said it intended to use all or part of the acquired treasury shares in connection with a proposed American depositary share offering described in a same-day notice about confidential submission of a draft Form F-1 registration statement. The authorization does not mean the purchases or proposed US listing have been completed.",
+                "category": "business",
+                "title": "Kioxia authorizes share repurchases of up to 2.2 trillion yen",
+                "event_date": "2026-12-04",
+                "candidate_id": "kioxia-buyback-us-listing-plan",
+                "geography": "Japan; United States",
+                "sources": [
+                  {
+                    "name": "Kioxia Holdings stock-exchange disclosure via Kabutan",
+                    "url": "https://tdnet-pdf.kabutan.jp/20261204/140120261204592016.pdf"
+                  },
+                  {
+                    "name": "SBS",
+                    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008878381"
+                  }
+                ]
+              },
+              {
+                "summary": "The OECD released an outlook on December 4 raising its global growth forecasts to 3.2% for 2026 and 3.3% for 2027, compared with September projections of 2.9% and 3.0%. It attributed the revisions to stronger third-quarter activity, government support and AI-related investment and trade. The organisation warned that depleted household savings, lower energy stockpiles, strained public finances and a possible correction in AI-linked financial markets remained risks. These figures are the OECD's forecasts, not observed annual growth outcomes.",
+                "category": "economy",
+                "title": "OECD raises global growth forecasts while warning of depleted economic buffers",
+                "event_date": "2026-12-04",
+                "candidate_id": "oecd-december-economic-outlook",
+                "geography": "Global",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/OECD%2Blifts%2Bglobal%2Bgrowth%2Bforecasts%2Bas%2Beconomy%2Bweathers%2Benergy%2Bshock/27436704.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Russian authorities reported on December 4 that five people had died in an incident at the Sarov nuclear research centre. The centre said the incident occurred during scheduled work on Thursday evening, December 3, at a non-nuclear production site. Authorities said the incident was contained, radiation levels were normal and there was no threat to the public or facilities holding fissile material. The December 4 development is the casualty announcement; the underlying incident occurred the preceding day.",
+                "category": "public-safety",
+                "title": "Russia reports five deaths following Thursday incident at Sarov research centre",
+                "event_date": "2026-12-04",
+                "candidate_id": "sarov-research-centre-deaths-announced",
+                "geography": "Sarov, Nizhny Novgorod region, Russia",
+                "sources": [
+                  {
+                    "name": "CNN via ABC17 News",
+                    "url": "https://abc17news.com/news/national-world/cnn-world/2026/12/04/five-killed-in-incident-at-russian-nuclear-research-facility-authorities-say/"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Russian%2Bnuclear%2Bresearch%2Bcentre%2Breports%2Bserious%2Bincident%2C%2Bbut%2Bsays%2Bthere%2Bis%2Bno%2Brisk%2Bto%2Bthe%2Bpublic/27436476.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-04"
+          },
+          "metadata": {
+            "responseId": "resp_0a98bcd61b05cea8006b129f10dde087d2809615455c960048",
+            "requestId": "req_284eda3ed03c45e9a656b02e38307ecb",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 714,
+            "inputTokens": 55252,
+            "outputTokens": 2192,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-04",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 65109,
+            "attemptDurationMs": 65109,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-04T11:07:55.912Z",
+        "capturedAt": "2026-12-04T11:09:01.097Z"
       }
     ],
     "sift": null
