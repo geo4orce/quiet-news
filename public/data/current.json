@@ -1,15 +1,19 @@
 {
-  "edition_date": "2026-12-02",
-  "published_at": "2026-12-03T09:08:53.180Z",
-  "expires_at": "2026-12-04T10:00:00.000Z",
+  "edition_date": "2026-12-03",
+  "published_at": "2026-12-04T09:08:45.761Z",
+  "expires_at": "2026-12-05T10:00:00.000Z",
   "stories": [
     {
-      "headline": "Russian strikes kill at least 21 across Ukraine",
-      "body": "A Russian strike on Kharkiv’s bus station killed six people and wounded at least 13 on December 2, according to Ukrainian authorities cited by Reuters. Five more deaths were reported in the Zaporizhzhia region and one in Poltava.\n\nIn Kyiv, the mayor reported nine deaths and 59 injuries, while Ukraine’s emergency service reported 10 deaths. The German embassy and National Opera building in the capital were damaged. Reuters reported at least 21 deaths nationwide; the casualty figures remained provisional.",
+      "headline": "Trump signs energy and infrastructure permitting overhaul",
+      "body": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act on December 3, overhauling federal permitting for energy and infrastructure projects.\n\nThe law includes a two-year target for major environmental reviews, coordinated agency approvals and requirements for large data centers to bear more grid-upgrade costs. Environmental and tribal groups opposed provisions limiting review and legal challenges.",
       "sources": [
         {
           "name": "Reuters via StreetInsider",
-          "url": "https://new.streetinsider.com/Reuters/Russian%2Bstrike%2Bkills%2Bsix%2Bat%2BKharkiv%2Bbus%2Bstation,%2BZelenskiy%2Bdemands%2Bsanctions/27423805.html"
+          "url": "https://new.streetinsider.com/Reuters/Trump%2Bsigns%2Benergy%2Band%2Binfrastructure%2Bpermitting%2Bbill%2Binto%2Blaw/27434043.html"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/03/trump-signs-energy-bill-fossil-fuels-renewables-climate"
         }
       ]
     }
