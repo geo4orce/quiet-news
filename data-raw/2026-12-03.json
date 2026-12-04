@@ -621,10 +621,10 @@
       "request": {
         "fingerprint": "8823c7b1ab3be3193f51fd17eedfdcdb71a31f1db81bb164f8f13b5ad11b0e68",
         "claimId": "b9160067-99db-430d-bad0-55102da610d3",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-04T09:07:49.845Z",
-        "responseId": null
+        "responseId": "resp_08179ba0b591871c006b1282e9b1a887d29f23a97e088729c4"
       },
       "result": null
     }
