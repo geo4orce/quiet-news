@@ -408,10 +408,10 @@
         "request": {
           "fingerprint": "a480ad7364ea69c9eb9e21e7f90ae6a40aa7c36867b8630fd3bfc58f03e866e9",
           "claimId": "d89b638e-4f86-43d8-8df3-9f9b1f1849ca",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-04T08:07:51.765Z",
-          "responseId": null
+          "responseId": "resp_0295c07ec2ffb348006b1274dc5cec87d2926b806896e2f69d"
         },
         "result": null,
         "observedAt": "2026-12-04T08:07:51.662Z"
