@@ -408,13 +408,193 @@
         "request": {
           "fingerprint": "a480ad7364ea69c9eb9e21e7f90ae6a40aa7c36867b8630fd3bfc58f03e866e9",
           "claimId": "d89b638e-4f86-43d8-8df3-9f9b1f1849ca",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-04T08:07:51.765Z",
           "responseId": "resp_0295c07ec2ffb348006b1274dc5cec87d2926b806896e2f69d"
         },
-        "result": null,
-        "observedAt": "2026-12-04T08:07:51.662Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "California Attorney General Rob Bonta filed a brief on December 3 concluding that the death penalty, as currently administered, violates the state constitution because of the risk of arbitrary and racially discriminatory sentencing. He sided with challengers in a pending case. The filing does not itself invalidate California's capital-punishment laws; the attorney general said prosecutors could no longer seek death sentences under current laws if the California Supreme Court ultimately adopts his position.",
+                "category": "Law",
+                "title": "California attorney general stops defending current death-penalty system",
+                "event_date": "2026-12-03",
+                "candidate_id": "california-bonta-death-penalty-court-filing",
+                "geography": "United States; California",
+                "sources": [
+                  {
+                    "name": "California Department of Justice",
+                    "url": "https://oag.ca.gov/news/press-releases/court-filing-attorney-general-bonta-concludes-current-administration-death"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/California%2Battorney%2Bgeneral%2Bsays%2Bhe%2Bwill%2Bno%2Blonger%2Bdefend%2Bthe%2Bdeath%2Bpenalty/27436083.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The White House said administration officials met on December 3 with SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic to establish implementation milestones for their voluntary AI accord. Companies agreed to form internal safety teams and hire external auditors by December 31, with minimum internal-control standards and intended independent board-committee reviews by January 31, 2027. These were commitments, not completed safeguards or binding regulatory requirements. Participants reiterated the government's assessment that recent cryptography discoveries did not present an immediate, widespread threat.",
+                "category": "Technology",
+                "title": "White House and six AI companies agree on voluntary safety milestones",
+                "event_date": "2026-12-03",
+                "candidate_id": "us-ai-accord-implementation-milestones",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/US%2Badministration%2Bofficials%2Bmet%2Bwith%2Bsigners%2Bof%2BAI%2Baccord%2Bon%2BThursday/27436364.html"
+                  },
+                  {
+                    "name": "Bloomberg via Yahoo Finance",
+                    "url": "https://ca.finance.yahoo.com/news/trump-ai-task-force-sets-023139828.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Nasdaq announced on December 3 that Anthropic would join the Nasdaq-100 index effective December 21. The announcement followed the AI company's November public-market debut. Index membership had not yet taken effect.",
+                "category": "Economy",
+                "title": "Nasdaq announces December 21 addition of Anthropic to Nasdaq-100",
+                "event_date": "2026-12-03",
+                "candidate_id": "anthropic-nasdaq-100-addition-announced",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via Investing.com",
+                    "url": "https://www.investing.com/news/stock-market-news/anthropic-secures-nasdaq-100-spot-after-volatile-postipo-ride-5065933"
+                  }
+                ]
+              },
+              {
+                "summary": "Woolworths disclosed unauthorized access to a database holding records for approximately 14 million Australian customers on December 4 in Australia, during the December 3 New York evening. The company said accessed information included names, birth dates, addresses, contact details and Everyday Rewards identifiers. It was still assessing how many customers were affected. Credit-card information, bank details and passwords were not affected, according to Woolworths, which restricted access to its rewards application and website.",
+                "category": "Technology",
+                "title": "Woolworths discloses breach of Australian customer database",
+                "event_date": "2026-12-03",
+                "candidate_id": "woolworths-australian-customer-database-breach-disclosure",
+                "geography": "Australia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Woolworths%2Bsays%2B14%2Bmillion%2BAustralian%2Bcustomers%27%2Bdata%2Bexposed%2Bin%2Bcyber%2Bbreach/27436383.html"
+                  },
+                  {
+                    "name": "ABC News Australia",
+                    "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+                  }
+                ]
+              },
+              {
+                "summary": "Australia's Federal Court found Woolworths misled shoppers through its Prices Dropped promotions in a ruling delivered December 4 in Melbourne, during the December 3 New York evening. The court found misleading representations for the 12 sample products considered at trial because their advertised higher prices had not applied for a reasonable period before the purported discounts. Penalties remained to be determined. Woolworths said it was reviewing the judgment.",
+                "category": "Law",
+                "title": "Australian court finds Woolworths discount promotions misleading",
+                "event_date": "2026-12-03",
+                "candidate_id": "woolworths-prices-dropped-misleading-discounts-ruling",
+                "geography": "Australia",
+                "sources": [
+                  {
+                    "name": "ABC News Australia",
+                    "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Australian%2Bsupermarket%2BWoolworths%2Bmisled%2Bconsumers%2Bover%2Bdiscounts%2C%2Bcourt%2Bfinds/27436186.html"
+                  }
+                ]
+              },
+              {
+                "summary": "India's central bank raised its benchmark repo rate by 50 basis points to 6% on December 4 in India, before midnight December 3 in New York. Reuters reported that the decision followed inflation rising above the tolerance band. Approximately 90% of economists in its 61-person poll had expected a smaller, 25-basis-point increase.",
+                "category": "Economy",
+                "title": "India raises benchmark interest rate by 50 basis points to 6%",
+                "event_date": "2026-12-03",
+                "candidate_id": "india-repo-rate-increase-six-percent",
+                "geography": "India",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/India%2Braises%2Bpolicy%2Brate%2Bby%2Ba%2Bsurprise%2B50%2Bbps%2Bas%2Binflation%2Brisks%2Bgrow/27436390.html"
+                  }
+                ]
+              },
+              {
+                "summary": "A Hong Kong jury found Abby Choi's former husband Alex Kwong, his father Kwong Kau and his brother Anthony Kwong guilty of her murder on December 4 locally, before midnight December 3 in New York. Choi was killed in February 2023. The defendants had pleaded not guilty to murder. Sentencing remained pending in the reporting reviewed.",
+                "category": "Law",
+                "title": "Hong Kong jury convicts three men of murdering Abby Choi",
+                "event_date": "2026-12-03",
+                "candidate_id": "hong-kong-abby-choi-murder-verdict",
+                "geography": "Hong Kong; China",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Hong%2BKong%2Bcourt%2Bfinds%2Bthree%2Bguilty%2Bof%2Bmodel%27s%2Bgruesome%2Bmurder/27436394.html"
+                  },
+                  {
+                    "name": "Reuters via Internazionale",
+                    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/hong-kong-court-finds-three-guilty-of-model-s-gruesome-murder"
+                  }
+                ]
+              },
+              {
+                "summary": "South Korean lawmaker Yu Yong-weon disclosed a military intelligence assessment on December 4 locally, during the December 3 New York evening, that the exterior of North Korea's first nuclear-powered submarine had entered its final construction stage. The assessment did not establish whether a functioning reactor had been installed or when the submarine would enter service. South Korean and U.S. authorities were monitoring the program, including possible Russian assistance.",
+                "category": "Security",
+                "title": "South Korean assessment reports progress on North Korean nuclear submarine",
+                "event_date": "2026-12-03",
+                "candidate_id": "north-korea-nuclear-submarine-seoul-assessment",
+                "geography": "North Korea; South Korea",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/North%2BKoreas%2Bfirst%2Bnuclear-powered%2Bsubmarine%2Bin%2Bfinal%2Bconstruction%2Bstage%2C%2BSeoul%2Bsays/27436366.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Former Syrian general and Assad adviser Bassam al-Hassan was charged in France on December 3 with complicity in crimes against humanity and war crimes concerning 2013 chemical weapons attacks, AFP reported, citing a judicial source. He was placed in detention after extradition from Lebanon on December 2. The charges are allegations, not findings of guilt. AFP reported that the underlying French investigation began in 2021.",
+                "category": "Law",
+                "title": "France charges former Assad adviser over Syrian chemical weapons attacks",
+                "event_date": "2026-12-03",
+                "candidate_id": "france-bassam-hassan-war-crimes-investigation",
+                "geography": "France; Syria; Lebanon",
+                "sources": [
+                  {
+                    "name": "AFP via The Times of Israel",
+                    "url": "https://www.timesofisrael.com/france-charges-syrian-ex-general-over-chemical-weapons-attacks-judicial-source/amp/"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/France%2Bopens%2Binvestigation%2Binto%2Bformer%2BAssad%2Badviser%2BHassan%2Bover%2Bwar%2Bcrimes/27433220.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-03"
+          },
+          "metadata": {
+            "responseId": "resp_0295c07ec2ffb348006b1274dc5cec87d2926b806896e2f69d",
+            "requestId": "req_5ea4c9c160424365b358ae081f3a51b1",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1640,
+            "inputTokens": 92231,
+            "outputTokens": 4006,
+            "webSearchCalls": 11,
+            "stage": "discovery",
+            "targetDate": "2026-12-03",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 116181,
+            "attemptDurationMs": 116181,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-04T08:07:51.662Z",
+        "capturedAt": "2026-12-04T08:09:47.947Z"
       }
     ],
     "sift": null
