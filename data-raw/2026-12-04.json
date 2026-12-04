@@ -271,13 +271,191 @@
         "request": {
           "fingerprint": "ebb025689a3c505cf0b3fdbc98ce7f797107e82b255ec2b932646ef0146bdfbf",
           "claimId": "9e06ec88-2432-4d5c-99a7-48c8ac1efda3",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-04T23:07:47.214Z",
           "responseId": "resp_0f47289840796e68006b1347c7b2c087d29217cfae2a16b031"
         },
-        "result": null,
-        "observedAt": "2026-12-04T23:07:47.131Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "TSMC CEO C.C. Wei announced an additional $100 billion in planned US investment on December 4 during a groundbreaking ceremony for the fifth phase of the company's Phoenix campus. Reuters reported that the announcement was on top of $265 billion previously planned. The announcement is an investment commitment, not confirmation that the spending or facilities have been completed.",
+                "category": "business",
+                "title": "TSMC announces another $100 billion in planned US investment",
+                "event_date": "2026-12-04",
+                "candidate_id": "tsmc-additional-us-investment-announcement",
+                "geography": "Phoenix, Arizona, United States; Taiwan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/TSMC%2Bto%2Binvest%2Badditional%2B%24100%2Bbillion%2Bin%2BUS/27439265.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Russian ballistic missiles struck Kyiv on the evening of December 4, killing two people, the city's military administration said. It reported at least 11 wounded; Mayor Vitali Klitschko reported 12 wounded, including two 16-year-old boys, with two people in serious condition. Officials said residents could be trapped under rubble at two locations east of the Dnipro River. These were preliminary casualty figures.",
+                "category": "conflict",
+                "title": "Kyiv officials report two killed in Friday evening ballistic-missile attack",
+                "event_date": "2026-12-04",
+                "candidate_id": "kyiv-evening-ballistic-missile-attack",
+                "geography": "Kyiv, Ukraine",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Russian%2Bmissile%2Battack%2Bkills%2Btwo%2C%2Binjures%2Bat%2Bleast%2B11%2Bin%2BKyiv%2C%2Bofficials%2Bsay/27439176.html"
+                  }
+                ]
+              },
+              {
+                "summary": "At least 23 migrants from sub-Saharan African countries died when their boat sank off Tunisia on December 4, according to Mostafa Abdelkebir, head of the Tunisian Observatory for Human Rights. He said four children were among the recovered bodies. Fifteen people were rescued and searches continued for possible missing passengers. Radio Monastir reported that the boat had departed from Maloulch near Mahdia.",
+                "category": "public-safety",
+                "title": "Rights group reports at least 23 deaths in migrant boat sinking off Tunisia",
+                "event_date": "2026-12-04",
+                "candidate_id": "tunisia-migrant-boat-sinking",
+                "geography": "Coast of Tunisia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/At%2Bleast%2B23%2BAfrican%2Bmigrants%2Bdie%2Bafter%2Bboat%2Bsinks%2Boff%2BTunisia/27439117.html"
+                  }
+                ]
+              },
+              {
+                "summary": "New York health officials announced on December 4 that an unvaccinated child in Seneca County had died with measles, marking the state's second measles-associated death of the year. Reuters reported that the child died earlier in the week. The December 4 development is the public announcement, not the date of death. County officials declined to release further patient details.",
+                "category": "health",
+                "title": "New York announces second measles-associated death of the year",
+                "event_date": "2026-12-04",
+                "candidate_id": "new-york-second-measles-death-announced",
+                "geography": "Seneca County, New York, United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/New%2BYork%2Bstate%2Breports%2Bsecond%2Bmeasles-related%2Bdeath/27438828.html"
+                  },
+                  {
+                    "name": "ABC News",
+                    "url": "https://abcnews.com/Health/new-york-records-2nd-measles-death-unvaccinated-child/story?id=138660997"
+                  }
+                ]
+              },
+              {
+                "summary": "The World Economic Forum's trustees voted unanimously on December 4 to offer its chair position to European Central Bank President Christine Lagarde. The forum proposed a start in the second half of March, with the precise date undecided and subject to relevant ECB procedures. Reuters reported that Lagarde intended to accept subject to approval by the ECB's Ethics Committee and Governing Council. Larry Fink and André Hoffmann will continue as co-chairs during the transition.",
+                "category": "business",
+                "title": "World Economic Forum trustees offer chair position to Christine Lagarde",
+                "event_date": "2026-12-04",
+                "candidate_id": "wef-lagarde-chair-offer",
+                "geography": "Switzerland; European Union",
+                "sources": [
+                  {
+                    "name": "World Economic Forum",
+                    "url": "https://www.weforum.org/media/christine-lagarde-wef-chair-world-economic-forum"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Christine%2BLagarde%2Bpicked%2Bto%2Bhead%2BWorld%2BEconomic%2BForum%2C%2Bhost%2Bof%2BDavos%2Bsummit/27438729.html"
+                  }
+                ]
+              },
+              {
+                "summary": "US District Judge Theodore Chuang sentenced former national security adviser John Bolton to six months in federal prison on December 4 for illegally retaining national defense information after sending classified material to relatives. Prosecutors had requested five years; Bolton sought probation. Bolton acknowledged mishandling the information. The sentencing took place in Greenbelt, Maryland.",
+                "category": "justice",
+                "title": "John Bolton sentenced to six months in classified-information case",
+                "event_date": "2026-12-04",
+                "candidate_id": "john-bolton-classified-information-sentence",
+                "geography": "Greenbelt, Maryland, United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
+                  }
+                ]
+              },
+              {
+                "summary": "The US Supreme Court refused on December 4 to halt the execution of former Army Maj. Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009. The brief order gave no reasoning and recorded no dissents. His execution was scheduled for December 5. The ruling allowed the scheduled execution to proceed; it did not establish that an execution had occurred.",
+                "category": "justice",
+                "title": "Supreme Court declines to halt Nidal Hasan's scheduled execution",
+                "event_date": "2026-12-04",
+                "candidate_id": "supreme-court-hasan-execution-stay-denied",
+                "geography": "United States; Fort Hood, Texas",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-supreme-court-5ff014580e581425749a95ec80ebd4a5"
+                  }
+                ]
+              },
+              {
+                "summary": "Roche said on December 4 that it had activated response procedures following a possible cyberattack. A group calling itself Inception claimed the preceding day to have stolen 169 GB of information related to the company. Reuters could not independently verify the claimed nature or volume of stolen data. The new development is Roche's confirmation of its response, not verification of the alleged theft.",
+                "category": "technology",
+                "title": "Roche confirms response procedures following possible cyberattack",
+                "event_date": "2026-12-04",
+                "candidate_id": "roche-possible-cyberattack-response",
+                "geography": "Switzerland",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Roche%2Bactivates%2Bsecurity%2Bmeasures%2Bafter%2Bpossible%2Bcyber%2Battack/27439322.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Balochistan Chief Minister Sarfraz Bugti said militants attacked a camp at Barrick Mining's Reko Diq project and took several hostages, including foreign nationals. Barrick confirmed the attack, and Bugti said security forces had launched a rescue operation. The announcement was made on December 5 in Pakistan, while it was still December 4 in New York, and was reported before the coverage cutoff. No hostage count, nationalities or casualty figures were specified.",
+                "category": "public-safety",
+                "title": "Pakistan announces hostage-taking at Barrick's Reko Diq mining project",
+                "event_date": "2026-12-04",
+                "candidate_id": "pakistan-reko-diq-hostage-taking-announced",
+                "geography": "Chagai district, Balochistan, Pakistan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Militants%2Btake%2Bhostages%2Bat%2BBarrick%2Bmining%2Bproject%2Bin%2BPakistan/27439677.html"
+                  }
+                ]
+              },
+              {
+                "summary": "A presidential pardon for jazz singer Billie Holiday's 1947 narcotics-possession conviction was made public on December 4, Reuters reported, citing the Justice Department's Office of the Pardon Attorney. President Donald Trump granted the pardon on December 2. The target-day development is disclosure of the posthumous pardon, not its signing.",
+                "category": "justice",
+                "title": "Billie Holiday's posthumous presidential pardon made public",
+                "event_date": "2026-12-04",
+                "candidate_id": "billie-holiday-pardon-disclosed",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Trump%2Bpardons%2BBillie%2BHoliday%2Bnearly%2B80%2Byears%2Bafter%2Bher%2Bdrug%2Bconviction/27439391.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-04"
+          },
+          "metadata": {
+            "responseId": "resp_0f47289840796e68006b1347c7b2c087d29217cfae2a16b031",
+            "requestId": "req_a892123bdb4c475ebe66b274e308e99d",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 930,
+            "inputTokens": 57586,
+            "outputTokens": 3372,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-04",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 79804,
+            "attemptDurationMs": 79804,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-04T23:07:47.131Z",
+        "capturedAt": "2026-12-04T23:09:07.019Z"
       }
     ],
     "sift": null
