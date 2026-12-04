@@ -621,12 +621,143 @@
       "request": {
         "fingerprint": "8823c7b1ab3be3193f51fd17eedfdcdb71a31f1db81bb164f8f13b5ad11b0e68",
         "claimId": "b9160067-99db-430d-bad0-55102da610d3",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-04T09:07:49.845Z",
         "responseId": "resp_08179ba0b591871c006b1282e9b1a887d29f23a97e088729c4"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "anthropic-nasdaq-100-addition-announced",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "brazil-airline-support-executive-order",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "california-bonta-death-penalty-court-filing",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "france-bassam-hassan-war-crimes-investigation",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "gaza-stabilization-force-initial-deployment-announcement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "guatemala-maya-tombs-discovery-announcement",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "haiti-carrefour-operation-results-announcement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "hong-kong-abby-choi-murder-verdict",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "india-repo-rate-increase-six-percent",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "iucn-sei-whale-vulnerable-status-update",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "kushner-simon-schuster-cole-defamation-lawsuit",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "mexico-operation-swarm-four-mayors-arrests",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "north-korea-nuclear-submarine-seoul-assessment",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "nvidia-huang-senate-banking-hearing",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "palestine-action-instro-precision-verdicts",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "russia-uk-france-disputed-transcript-envoys",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "us-ai-accord-implementation-milestones",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-october-factory-orders-december-release",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-section-122-tariff-refund-class-action",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "venezuela-earthquake-recovery-cost-assessment",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "woolworths-australian-customer-database-breach-disclosure",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "woolworths-prices-dropped-misleading-discounts-ruling",
+              "code": "narrow_interest"
+            }
+          ],
+          "stories": [
+            {
+              "body": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act on December 3, overhauling federal permitting for energy and infrastructure projects.\n\nThe law includes a two-year target for major environmental reviews, coordinated agency approvals and requirements for large data centers to bear more grid-upgrade costs. Environmental and tribal groups opposed provisions limiting review and legal challenges.",
+              "candidate_id": "us-energy-infrastructure-permitting-law-signed",
+              "headline": "Trump signs energy and infrastructure permitting overhaul",
+              "sources": [
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://new.streetinsider.com/Reuters/Trump%2Bsigns%2Benergy%2Band%2Binfrastructure%2Bpermitting%2Bbill%2Binto%2Blaw/27434043.html"
+                },
+                {
+                  "name": "Axios",
+                  "url": "https://www.axios.com/2026/12/03/trump-signs-energy-bill-fossil-fuels-renewables-climate"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_08179ba0b591871c006b1282e9b1a887d29f23a97e088729c4",
+          "requestId": "req_42dd5b361de44b2784958ffadcd1f119",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 1538,
+          "inputTokens": 6077,
+          "outputTokens": 2502,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-03",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 53782,
+          "attemptDurationMs": 53782,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
