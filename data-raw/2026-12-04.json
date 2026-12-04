@@ -142,6 +142,36 @@
         },
         "observedAt": "2026-12-04T11:07:55.912Z",
         "capturedAt": "2026-12-04T11:09:01.097Z"
+      },
+      {
+        "slot": 12,
+        "fromHour": 6,
+        "priorStories": [
+          {
+            "headline": "Trump signs energy and infrastructure permitting overhaul",
+            "body": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act on December 3, overhauling federal permitting for energy and infrastructure projects.\n\nThe law includes a two-year target for major environmental reviews, coordinated agency approvals and requirements for large data centers to bear more grid-upgrade costs. Environmental and tribal groups opposed provisions limiting review and legal challenges.",
+            "sources": [
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://new.streetinsider.com/Reuters/Trump%2Bsigns%2Benergy%2Band%2Binfrastructure%2Bpermitting%2Bbill%2Binto%2Blaw/27434043.html"
+              },
+              {
+                "name": "Axios",
+                "url": "https://www.axios.com/2026/12/03/trump-signs-energy-bill-fossil-fuels-renewables-climate"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "3c239d947a9456e9e56a33ad9905d456a5840a0b182cb420102ae6b508ea2189",
+          "claimId": "b49566dd-1f01-40a6-9992-738a7b84fabd",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-04T17:07:50.284Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-04T17:07:50.243Z"
       }
     ],
     "sift": null
