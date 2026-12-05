@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-05",
+  "batch": 1,
+  "captured_at": "2026-12-05T11:08:29.954Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Voting began on December 5 in Gambia’s presidential election. President Adama Barrow, seeking a third term, faces six challengers. About 1.15 million people are registered to vote, using marbles dropped into candidate-specific metal drums. The election has no presidential runoff; the candidate receiving the most votes wins.",
+        "category": "elections",
+        "title": "Voting begins in Gambia’s presidential election",
+        "event_date": "2026-12-05",
+        "candidate_id": "gambia-presidential-voting-2026-12-05",
+        "geography": "Gambia",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
+          },
+          {
+            "name": "Punch / AFP",
+            "url": "https://punchng.com/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term/"
+          }
+        ]
+      },
+      {
+        "summary": "A preliminary magnitude 6.1 earthquake struck the southern East Pacific Rise at 05:49 UTC on December 5, or 12:49 a.m. in New York. Reporting citing USGS placed its depth at 10 kilometers. The preliminary magnitude and location remain subject to revision.",
+        "category": "earthquakes",
+        "title": "Magnitude 6.1 earthquake recorded in southern East Pacific Rise",
+        "event_date": "2026-12-05",
+        "candidate_id": "southern-east-pacific-rise-quake-2026-12-05",
+        "geography": "Southern Pacific Ocean",
+        "sources": [
+          {
+            "name": "US Geological Survey",
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
+          },
+          {
+            "name": "Around Prague",
+            "url": "https://aroundprague.cz/en/news/world/earthquake-today-magnitude-6-1-quake-hits-southern-east-pacific-rise-no-tsunami"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-05"
+  },
+  "metadata": {
+    "responseId": "resp_02402a2dde912370006b13f081b45c87d2aa4b51e83bf2eda0",
+    "requestId": "req_4372bdb7ba1040fa9ca2c1996323cc1d",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 873,
+    "inputTokens": 50727,
+    "outputTokens": 1287,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-05",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 48152,
+    "attemptDurationMs": 48152,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
