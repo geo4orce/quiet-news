@@ -1,19 +1,25 @@
 {
-  "edition_date": "2026-12-03",
-  "published_at": "2026-12-04T09:08:45.761Z",
-  "expires_at": "2026-12-05T10:00:00.000Z",
+  "edition_date": "2026-12-04",
+  "published_at": "2026-12-05T09:08:49.748Z",
+  "expires_at": "2026-12-06T10:00:00.000Z",
   "stories": [
     {
-      "headline": "Trump signs energy and infrastructure permitting overhaul",
-      "body": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act on December 3, overhauling federal permitting for energy and infrastructure projects.\n\nThe law includes a two-year target for major environmental reviews, coordinated agency approvals and requirements for large data centers to bear more grid-upgrade costs. Environmental and tribal groups opposed provisions limiting review and legal challenges.",
+      "headline": "U.S. payrolls essentially unchanged in November",
+      "body": "U.S. nonfarm payroll employment fell by an estimated 6,000 in November, a change the Bureau of Labor Statistics described as essentially unchanged. The unemployment rate was 4.0%.\n\nThe December 4 report put labor-force participation at 61.8%. The number of people working part time for economic reasons fell by 384,000 to 4.5 million.",
       "sources": [
         {
-          "name": "Reuters via StreetInsider",
-          "url": "https://new.streetinsider.com/Reuters/Trump%2Bsigns%2Benergy%2Band%2Binfrastructure%2Bpermitting%2Bbill%2Binto%2Blaw/27434043.html"
-        },
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        }
+      ]
+    },
+    {
+      "headline": "John Bolton sentenced to six months in prison",
+      "body": "Former national security adviser John Bolton received a six-month federal prison sentence on December 4 for illegally retaining national defense information after sending classified material to relatives.\n\nBolton acknowledged mishandling the information. Prosecutors had requested five years in prison, while Bolton sought probation. U.S. District Judge Theodore Chuang imposed the sentence in Greenbelt, Maryland.",
+      "sources": [
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/03/trump-signs-energy-bill-fossil-fuels-renewables-climate"
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
         }
       ]
     }
