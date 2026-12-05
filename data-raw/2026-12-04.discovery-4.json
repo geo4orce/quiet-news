@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-04",
+  "batch": 4,
+  "captured_at": "2026-12-05T08:09:01.526Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "TSMC clarified on December 4 that its planned Arizona investment remained $265 billion, not $365 billion. At that day's Phoenix groundbreaking, chairman C.C. Wei described $100 billion as additional investment, and President Donald Trump said this raised the total to $365 billion. TSMC subsequently told Reuters that the $100 billion had already been disclosed during its July earnings call and was included in the $265 billion total. A White House official continued to assert the higher figure.",
+        "category": "business",
+        "title": "TSMC clarifies Arizona investment remains $265 billion after groundbreaking remarks",
+        "event_date": "2026-12-04",
+        "candidate_id": "tsmc-additional-us-investment-announcement",
+        "geography": "Phoenix, Arizona, United States; Taiwan",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/TSMC%2Bsays%2Bit%2Bhas%2Bnot%2Bincreased%2Binvestment%2Bin%2BArizona%2Bfactory/27440818.html"
+          }
+        ]
+      },
+      {
+        "summary": "President Donald Trump announced on December 4 that US ambassador to the United Nations Michael Waltz would become White House press secretary on January 1, 2027. Trump made the announcement in a social-media post while returning from Arizona and California. He said a replacement at the United Nations would be announced later. This was an appointment announcement, not the start of Waltz's service as press secretary.",
+        "category": "politics",
+        "title": "Trump names Michael Waltz as next White House press secretary",
+        "event_date": "2026-12-04",
+        "candidate_id": "trump-waltz-press-secretary-announcement",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Trump%2Bappoints%2BMichael%2BWaltz%2Bas%2BWhite%2BHouse%2Bpress%2Bsecretary/27440895.html"
+          }
+        ]
+      },
+      {
+        "summary": "New Zealand's Electoral Commission announced that a judicial recount confirmed Labour's victory in Wairarapa. Reuters reported the announcement before midnight December 4 in New York, while it was December 5 in New Zealand. The result left National, ACT and New Zealand First one seat short of a parliamentary majority; a separate Hamilton East recount remained unresolved at the time of the report. The commission said the return of the election writ would await the Hamilton East decision.",
+        "category": "politics",
+        "title": "Wairarapa recount confirms Labour victory as New Zealand coalition talks continue",
+        "event_date": "2026-12-04",
+        "candidate_id": "new-zealand-wairarapa-recount-result",
+        "geography": "Wairarapa, New Zealand",
+        "sources": [
+          {
+            "name": "Elections New Zealand",
+            "url": "https://elections.nz/media-and-news/2026/wairarapa-recount-complete"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Recount%2Bconfirms%2BLabour%2Bas%2Bwinner%2Bin%2Btightly%2Bcontested%2BNZ%2Belectorate/27440896.html"
+          }
+        ]
+      },
+      {
+        "summary": "A truck fire in Jikeng tunnel on the Shenyang-Haikou Expressway in Fujian killed 26 people, Chinese state broadcaster CCTV reported. The fire began late December 4 local time; the death toll was reported December 5 in China while it was still December 4 in New York. CCTV said a tire fire ignited the cargo and that the driver detached the tractor unit and left, with the burning trailer blocking a bus behind it. Most victims were on the bus. Authorities detained the driver and said the fire was extinguished.",
+        "category": "public-safety",
+        "title": "Chinese state media report 26 deaths in Fujian highway tunnel fire",
+        "event_date": "2026-12-04",
+        "candidate_id": "fujian-jikeng-tunnel-fire",
+        "geography": "Fuding, Fujian, China",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Truck%2Bfire%2Bin%2BChina%2Bkills%2B26%2Bin%2BFujian%2Bhighway%2Btunnel%2C%2BCCTV%2Breports/27440868.html"
+          }
+        ]
+      },
+      {
+        "summary": "US Central Command said an Air Force F-16 pilot was rescued after an emergency ejection near Oman's coast on December 4 and remained in good condition. The military said the cause was under investigation. President Donald Trump said the aircraft might have been hit or suffered a mechanical problem. Iranian authorities and media offered conflicting explanations, including US friendly fire and an Iranian interception; neither explanation was established by the US military account.",
+        "category": "conflict",
+        "title": "US military reports F-16 pilot rescued after emergency ejection near Oman",
+        "event_date": "2026-12-04",
+        "candidate_id": "us-f16-pilot-rescued-near-oman",
+        "geography": "Coast of Oman; Strait of Hormuz",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2BF-16%2Bpilot%2Bin%2Bgood%2Bcondition%2Bafter%2Bfighter%2Bdowned%2Bnear%2BIran%2C%2BUS%2Bmilitary%2Bsays/27440360.html"
+          }
+        ]
+      },
+      {
+        "summary": "An Immigration and Customs Enforcement agent shot and wounded a man in San Antonio on December 4. Police Chief Jesus Salame said the man was shot in the back during a pursuit and was in critical condition. ICE said he was shot in the shoulder after a physical altercation with an agent and described his condition as stable. The hospital later confirmed he was undergoing surgery without providing a condition report. Homeland Security Investigations and San Antonio police were conducting parallel investigations.",
+        "category": "public-safety",
+        "title": "ICE agent wounds man in San Antonio; police and agency accounts differ",
+        "event_date": "2026-12-04",
+        "candidate_id": "san-antonio-ice-agent-shooting",
+        "geography": "San Antonio, Texas, United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/ICE%2Bagent%2Bshoots%2Bman%2Bin%2BTexas%2C%2Bleaving%2Bhim%2Bhospitalized/27440449.html"
+          }
+        ]
+      },
+      {
+        "summary": "The Saudi-led coalition said it intercepted and destroyed a ballistic missile launched by Yemen's Houthis toward the Riyadh region early December 5 local time, while it was December 4 in New York. Saudi civil defence issued a danger alert and subsequently said the danger had passed. The report did not specify casualties or damage.",
+        "category": "conflict",
+        "title": "Saudi-led coalition reports interception of Houthi missile toward Riyadh region",
+        "event_date": "2026-12-04",
+        "candidate_id": "saudi-riyadh-houthi-missile-interception",
+        "geography": "Riyadh region, Saudi Arabia; Yemen",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Saudi%2BArabia%2Bsays%2Bit%2Bdestroyed%2Bballistic%2Bmissile%2Blaunched%2Bby%2BYemen%27s%2BHouthis%2Btowards%2BRiyadh%2Bregion/27440346.html"
+          }
+        ]
+      },
+      {
+        "summary": "President Donald Trump signed executive orders on December 4 renaming San Bernardino National Forest after actor John Wayne and directing the Interior Department to rename Santiago Peak after him. Trump signed the orders at the Reagan National Defense Forum in Simi Valley. The action followed Orange County supervisors' December 1 vote to remove Wayne's name from the county airport. The forest order and mountain-renaming directive were new target-day actions; the county airport vote occurred earlier.",
+        "category": "politics",
+        "title": "Trump signs orders naming California national forest and directing peak renaming after John Wayne",
+        "event_date": "2026-12-04",
+        "candidate_id": "trump-john-wayne-forest-peak-orders",
+        "geography": "California, United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Trump%2Bsigns%2Borders%2Brenaming%2BCalifornia%2Bforest%2C%2Bpeak%2Bafter%2BJohn%2BWayne%2Bairport%2Bdispute/27440797.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-04"
+  },
+  "metadata": {
+    "responseId": "resp_0c71651f39f904be006b13c65c4acc87d2951bd9aec5019583",
+    "requestId": "req_ef45fef8f9bf451dad4652821706b1f5",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 845,
+    "inputTokens": 64941,
+    "outputTokens": 2992,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-04",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 69480,
+    "attemptDurationMs": 69480,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
