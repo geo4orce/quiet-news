@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-05",
+  "batch": 2,
+  "captured_at": "2026-12-05T17:08:36.226Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "In a December 5 update, Balochistan Chief Minister Sarfraz Bugti said security forces had brought more than 950 people to safety following an attack and hostage-taking at Barrick Mining’s Reko Diq project in Chagai district. He reported four civilians and one security-force member killed, with about two dozen people, including foreigners, still held. The rescue operation remained ongoing. Barrick confirmed the attack and said it was coordinating with local authorities. The Balochistan Liberation Front claimed responsibility.",
+        "category": "security",
+        "title": "Pakistan reports five dead and continuing hostage crisis at Reko Diq",
+        "event_date": "2026-12-05",
+        "candidate_id": "pakistan-reko-diq-hostage-update-2026-12-05",
+        "geography": "Chagai district, Balochistan, Pakistan",
+        "sources": [
+          {
+            "name": "Reuters / El País",
+            "url": "https://elpais.com/internacional/2026-12-05/un-grupo-insurgente-baluchi-mata-a-cinco-personas-y-toma-decenas-de-rehenes-en-una-mina-en-pakistan.html"
+          },
+          {
+            "name": "HUM News English",
+            "url": "https://www.humenglish.com/news/1000230/one-security-personnel-martyred-four-civilians-dead-as-over-950-secured-at-reko-diq"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-05"
+  },
+  "metadata": {
+    "responseId": "resp_0da2d4c904efb70c006b1444ed024c87d287b7dcb8b524e5f5",
+    "requestId": "req_b0b89ff644d54aff9a7599306d27a964",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 733,
+    "inputTokens": 47678,
+    "outputTokens": 1043,
+    "webSearchCalls": 5,
+    "stage": "discovery",
+    "targetDate": "2026-12-05",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 43031,
+    "attemptDurationMs": 43031,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
