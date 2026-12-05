@@ -479,10 +479,10 @@
         "request": {
           "fingerprint": "b5977b297fcf506abaf617bfa47d25bcf9ef7cd2c29904d9f8438eaf8509f6ce",
           "claimId": "8f7ec3e8-a05a-45e1-84c8-be0ddd803118",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-05T08:07:52.046Z",
-          "responseId": null
+          "responseId": "resp_0c71651f39f904be006b13c65c4acc87d2951bd9aec5019583"
         },
         "result": null,
         "observedAt": "2026-12-05T08:07:51.929Z"
