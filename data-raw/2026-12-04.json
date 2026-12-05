@@ -662,10 +662,10 @@
       "request": {
         "fingerprint": "8b42ffdd61d57c1179fe3536ae4207a879bfc87b8cc17530d8aebfebdeece074",
         "claimId": "6684a0d5-42da-410d-b965-4297c1937c29",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-05T09:07:44.751Z",
-        "responseId": null
+        "responseId": "resp_0a771560447162fb006b13d4644b7c87d299196791e8ffcc8e"
       },
       "result": null
     }
