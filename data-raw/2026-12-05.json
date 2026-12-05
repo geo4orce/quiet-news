@@ -190,6 +190,42 @@
         },
         "observedAt": "2026-12-05T17:07:53.154Z",
         "capturedAt": "2026-12-05T17:08:36.226Z"
+      },
+      {
+        "slot": 18,
+        "fromHour": 12,
+        "priorStories": [
+          {
+            "headline": "U.S. payrolls essentially unchanged in November",
+            "body": "U.S. nonfarm payroll employment fell by an estimated 6,000 in November, a change the Bureau of Labor Statistics described as essentially unchanged. The unemployment rate was 4.0%.\n\nThe December 4 report put labor-force participation at 61.8%. The number of people working part time for economic reasons fell by 384,000 to 4.5 million.",
+            "sources": [
+              {
+                "name": "US Bureau of Labor Statistics",
+                "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+              }
+            ]
+          },
+          {
+            "headline": "John Bolton sentenced to six months in prison",
+            "body": "Former national security adviser John Bolton received a six-month federal prison sentence on December 4 for illegally retaining national defense information after sending classified material to relatives.\n\nBolton acknowledged mishandling the information. Prosecutors had requested five years in prison, while Bolton sought probation. U.S. District Judge Theodore Chuang imposed the sentence in Greenbelt, Maryland.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "800087524a91bdc7adca67e22c992b5fbe2c8229019875c93fabab9ea5894fba",
+          "claimId": "7a193af4-ff02-406e-b379-fd247412036e",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-05T23:07:46.638Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-05T23:07:46.568Z"
       }
     ],
     "sift": null
