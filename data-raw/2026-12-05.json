@@ -219,13 +219,119 @@
         "request": {
           "fingerprint": "800087524a91bdc7adca67e22c992b5fbe2c8229019875c93fabab9ea5894fba",
           "claimId": "7a193af4-ff02-406e-b379-fd247412036e",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-05T23:07:46.638Z",
           "responseId": "resp_06964703826eedbb006b14994718a087d2affcfb23c1c080a8"
         },
-        "result": null,
-        "observedAt": "2026-12-05T23:07:46.568Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Polling stations began closing at 5 p.m. GMT on December 5 in Gambia’s presidential election, and counting began where voting had finished. African Press Agency reported that voting was extended at some stations because of queues and discrepancies involving voter cards. President Adama Barrow sought a third term against six challengers. No national result was reported in the cited coverage.",
+                "category": "elections",
+                "title": "Counting begins in Gambia as some polling stations extend voting",
+                "event_date": "2026-12-05",
+                "candidate_id": "gambia-presidential-voting-2026-12-05",
+                "geography": "Gambia",
+                "sources": [
+                  {
+                    "name": "African Press Agency",
+                    "url": "https://apanews.net/polls-close-in-the-gambia-voting-extended-at-some-stations/"
+                  },
+                  {
+                    "name": "AFP / Citizen Digital",
+                    "url": "https://citizen.digital/article/gambians-await-vote-results-as-incumbent-barrow-seeks-third-presidential-term-n395138"
+                  }
+                ]
+              },
+              {
+                "summary": "Pakistan’s government announced on December 5 that the hostage rescue operation at the Reko Diq mining camp had concluded. It said attackers killed three foreign employees and five Pakistanis, and that a soldier died in the initial firefight, bringing civilian and security-force deaths to nine. Authorities said all seven attackers were killed and more than 1,000 employees were evacuated. These figures supersede the earlier account of five deaths and an ongoing hostage crisis. Barrick confirmed the attack.",
+                "category": "security",
+                "title": "Pakistan says Reko Diq siege ends with nine civilian and security-force deaths",
+                "event_date": "2026-12-05",
+                "candidate_id": "pakistan-reko-diq-hostage-update-2026-12-05",
+                "geography": "Chagai district, Balochistan, Pakistan",
+                "sources": [
+                  {
+                    "name": "Arab News",
+                    "url": "https://www.arabnews.pk/pakistan/pakistan-in-contact-with-foreign-governments-as-reko-diq-hostage-crisis-continues-3009089"
+                  },
+                  {
+                    "name": "The Express Tribune",
+                    "url": "https://tribune.com.pk/story/2644027/terrorists-attack-reko-diq-camp-in-chagai-take-foreign-nationals-citizens-hostage-cm-bugti"
+                  },
+                  {
+                    "name": "HUM News English",
+                    "url": "https://www.humenglish.com/news/1000230/reko-diq-hostage-rescue-operation-successfully-concludes-with-all-seven-terrorists-eliminated"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.S. Army executed Nidal Hasan by firing squad at Fort Hood, Texas, on December 5. The Army said he was pronounced dead at 1:17 p.m. CST. Hasan was convicted of killing 13 people in the 2009 Fort Hood shooting. It was the first U.S. military execution since 1961.",
+                "category": "justice",
+                "title": "U.S. Army executes Fort Hood gunman Nidal Hasan",
+                "event_date": "2026-12-05",
+                "candidate_id": "us-army-nidal-hasan-execution-2026-12-05",
+                "geography": "Fort Hood, Texas, United States",
+                "sources": [
+                  {
+                    "name": "United States Army",
+                    "url": "https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/cdbac6156f4415d0d4fbfe3cdb00ad65"
+                  }
+                ]
+              },
+              {
+                "summary": "An IAEA-brokered local ceasefire allowed repairs on December 5 to the external power supply serving the Russian-occupied Zaporizhzhia nuclear plant. The IAEA said the plant had relied on emergency diesel generators since losing external electricity on November 25. Later reporting cited Ukraine’s nuclear operator Energoatom as saying external power had been restored on December 5 and plant systems were being switched back to the grid.",
+                "category": "nuclear-safety",
+                "title": "Local ceasefire permits Zaporizhzhia power repairs; Energoatom reports reconnection",
+                "event_date": "2026-12-05",
+                "candidate_id": "zaporizhzhia-power-repairs-reconnection-2026-12-05",
+                "geography": "Zaporizhzhia region, Ukraine",
+                "sources": [
+                  {
+                    "name": "AFP / Arab News",
+                    "url": "https://www.arabnews.com/world/local-ukraine-truce-to-fix-nuclear-plant-power-line-begins-iaea-3015333"
+                  },
+                  {
+                    "name": "UA4 News",
+                    "url": "https://ua4.news/en/news/2026/12/zaporizhzhia-nuclear-plant-external-power-restored-energoatom/"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-05"
+          },
+          "metadata": {
+            "responseId": "resp_06964703826eedbb006b14994718a087d2affcfb23c1c080a8",
+            "requestId": "req_e0c6ac3cb8aa45d293f842d24a51d890",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1266,
+            "inputTokens": 56969,
+            "outputTokens": 2444,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-05",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 79940,
+            "attemptDurationMs": 79940,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-05T23:07:46.568Z",
+        "capturedAt": "2026-12-05T23:09:06.578Z"
       }
     ],
     "sift": null
