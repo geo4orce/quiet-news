@@ -1,25 +1,33 @@
 {
-  "edition_date": "2026-12-04",
-  "published_at": "2026-12-05T09:08:49.748Z",
-  "expires_at": "2026-12-06T10:00:00.000Z",
+  "edition_date": "2026-12-05",
+  "published_at": "2026-12-06T09:08:22.634Z",
+  "expires_at": "2026-12-07T10:00:00.000Z",
   "stories": [
     {
-      "headline": "U.S. payrolls essentially unchanged in November",
-      "body": "U.S. nonfarm payroll employment fell by an estimated 6,000 in November, a change the Bureau of Labor Statistics described as essentially unchanged. The unemployment rate was 4.0%.\n\nThe December 4 report put labor-force participation at 61.8%. The number of people working part time for economic reasons fell by 384,000 to 4.5 million.",
+      "headline": "Army executes Fort Hood gunman Nidal Hasan",
+      "body": "The U.S. Army carried out its first execution since 1961 on December 5, putting Nidal Hasan to death by firing squad at Fort Hood, Texas.\n\nHasan was convicted of killing 13 people in the 2009 Fort Hood shooting. The Army said he was pronounced dead at 1:17 p.m. Central time.",
       "sources": [
         {
-          "name": "US Bureau of Labor Statistics",
-          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+          "name": "United States Army",
+          "url": "https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/cdbac6156f4415d0d4fbfe3cdb00ad65"
         }
       ]
     },
     {
-      "headline": "John Bolton sentenced to six months in prison",
-      "body": "Former national security adviser John Bolton received a six-month federal prison sentence on December 4 for illegally retaining national defense information after sending classified material to relatives.\n\nBolton acknowledged mishandling the information. Prosecutors had requested five years in prison, while Bolton sought probation. U.S. District Judge Theodore Chuang imposed the sentence in Greenbelt, Maryland.",
+      "headline": "Zaporizhzhia nuclear plant regains power, operator says",
+      "body": "Ukraine’s nuclear operator, Energoatom, said external power was restored to the Russian-occupied Zaporizhzhia nuclear plant on December 5 and that plant systems were being switched back to the grid.\n\nThe plant had relied on emergency diesel generators since losing external electricity on November 25, according to the International Atomic Energy Agency. An IAEA-brokered local ceasefire allowed repairs to its external power supply.",
       "sources": [
         {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
+          "name": "AFP / Arab News",
+          "url": "https://www.arabnews.com/world/local-ukraine-truce-to-fix-nuclear-plant-power-line-begins-iaea-3015333"
+        },
+        {
+          "name": "UA4 News",
+          "url": "https://ua4.news/en/news/2026/12/zaporizhzhia-nuclear-plant-external-power-restored-energoatom/"
         }
       ]
     }
