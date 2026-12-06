@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-05",
+  "batch": 4,
+  "captured_at": "2026-12-06T08:09:05.202Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Defense Secretary Pete Hegseth urged Congress on December 5 at the Reagan National Defense Forum in Simi Valley, California, to approve the administration’s $1.5 trillion military budget request. He said the funding was needed for munitions, drones, shipbuilding and artificial intelligence. The request remained pending before Congress; his speech did not enact additional spending.",
+        "category": "defense-policy",
+        "title": "Hegseth urges Congress to approve $1.5 trillion military budget request",
+        "event_date": "2026-12-05",
+        "candidate_id": "hegseth-defense-budget-request-2026-12-05",
+        "geography": "Simi Valley, California, United States",
+        "sources": [
+          {
+            "name": "Reuters / South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile"
+          }
+        ]
+      },
+      {
+        "summary": "The National Reconnaissance Office said SpaceX successfully launched the NROL-132 mission aboard a Falcon 9 from Vandenberg Space Force Base on December 5 at 4 p.m. Eastern time. It was the 16th mission supporting the agency’s proliferated satellite architecture and the third NRO mission procured through the National Security Space Launch Phase 3 Lane 1 service.",
+        "category": "space",
+        "title": "SpaceX launches NROL-132 reconnaissance mission from California",
+        "event_date": "2026-12-05",
+        "candidate_id": "nrol-132-launch-2026-12-05",
+        "geography": "Vandenberg Space Force Base, California, United States",
+        "sources": [
+          {
+            "name": "National Reconnaissance Office / Public Technologies",
+            "url": "https://www.publicnow.com/view/A23B559C288ABF5914F91AAFB6F5FE6DA0895A27"
+          }
+        ]
+      },
+      {
+        "summary": "Pakistan’s government said on December 5 that the Reko Diq hostage rescue operation had ended. Authorities reported that attackers killed three foreign employees and five Pakistanis, while a soldier died in the initial firefight. All seven attackers were killed and more than 1,000 employees evacuated, the government said. Pakistan’s foreign ministry identified the foreign victims as one Australian and two South Africans; South Africa also confirmed its nationals’ deaths. The nine civilian and security-force deaths supersede earlier casualty accounts.",
+        "category": "security",
+        "title": "Pakistan says Reko Diq siege ends; foreign victims identified",
+        "event_date": "2026-12-05",
+        "candidate_id": "pakistan-reko-diq-hostage-update-2026-12-05",
+        "geography": "Chagai district, Balochistan, Pakistan",
+        "sources": [
+          {
+            "name": "Arab News",
+            "url": "https://www.arabnews.pk/pakistan/pakistan-in-contact-with-foreign-governments-as-reko-diq-hostage-crisis-continues-3009089"
+          },
+          {
+            "name": "HUM News English",
+            "url": "https://www.humenglish.com/news/1000230/reko-diq-hostage-rescue-operation-successfully-concludes-with-all-seven-terrorists-eliminated"
+          },
+          {
+            "name": "AFP / Gulf Times",
+            "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/06/main-20261206-1-1796506874.pdf?ts=1796506874#page=11"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-05"
+  },
+  "metadata": {
+    "responseId": "resp_0e2f392b5933e344006b1517e467cc87d2a2ce7d06732313d7",
+    "requestId": "req_c36841f08f7740d29ba575be1607e9be",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1326,
+    "inputTokens": 59233,
+    "outputTokens": 2055,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-05",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 66895,
+    "attemptDurationMs": 66895,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
