@@ -484,10 +484,10 @@
       "request": {
         "fingerprint": "666891a148ac1bdbcdcbdf787b818a55a89cd5ae920d6541dfcc2a81f3230d56",
         "claimId": "2009d21f-ec21-49cf-bbad-d7d34adfb720",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-06T09:07:41.629Z",
-        "responseId": null
+        "responseId": "resp_0e0ffe7c815b9bee006b1525e1e0d487d28fed6741c379bb3d"
       },
       "result": null
     }
