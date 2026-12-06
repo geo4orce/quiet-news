@@ -361,10 +361,10 @@
         "request": {
           "fingerprint": "f4c79c9c90539ef9ad0f176381425c3c91b22ddab4e4144efcb30d7840b37670",
           "claimId": "679ec654-37a5-468d-b4c6-a9e8a686a1a0",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-06T08:07:58.306Z",
-          "responseId": null
+          "responseId": "resp_0e2f392b5933e344006b1517e467cc87d2a2ce7d06732313d7"
         },
         "result": null,
         "observedAt": "2026-12-06T08:07:58.161Z"
