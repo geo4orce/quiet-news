@@ -41,13 +41,93 @@
         "request": {
           "fingerprint": "6dc8ae6ede280dc0c97a3d1b1a0530aed61e27f81c88c2cfeabead1d630ffdf9",
           "claimId": "cf41ce51-72b4-4928-acf0-b03a7a6d7f3c",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-06T11:07:54.187Z",
           "responseId": "resp_0a75b090a1827f5a006b15420f23e887d283b7fb08b75e9673"
         },
-        "result": null,
-        "observedAt": "2026-12-06T11:07:54.142Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Senator Chuck Schumer said he would not seek reelection in 2028 in a New York Times interview published early December 6. His office confirmed the decision to the Associated Press. Schumer had been elected Senate Democratic leader for the next Congress on December 1.",
+                "category": "politics",
+                "title": "Schumer says he will not seek reelection in 2028",
+                "event_date": "2026-12-06",
+                "candidate_id": "schumer-2028-reelection-decision",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201"
+                  },
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Senator%2BChuck%C2%A0Schumer%2Bto%2Bretire%2Bin%2B2028%2C%2BNYT%2Breports/27441067.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Lebanese President Joseph Aoun called on December 6 for parties to halt actions that could escalate tensions after Hezbollah supporters confronted security forces overnight in Beirut and on the airport road, according to the presidency. The demonstrations began after authorities referred an explosives-smuggling case involving 13 defendants to the Judicial Council. Prime Minister Nawaf Salam said on December 5 that at least 80 soldiers and security personnel had been injured since the protests began.",
+                "category": "politics",
+                "title": "Lebanon's president calls for de-escalation after protests",
+                "event_date": "2026-12-06",
+                "candidate_id": "lebanon-aoun-deescalation-appeal",
+                "geography": "Lebanon",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Lebanons%2BAoun%2Burges%2Bde-escalation%2Bafter%2Bdays%2Bof%2Bprotests%2Bby%2BHezbollah%2Bsupporters/27441064.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The Israeli military said on December 6 that an overnight Gaza strike killed Nafez Sbeih, whom it identified as the head of Hamas's military wing. Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz also announced the operation. Hamas had not publicly confirmed his death when Reuters reported the announcement, and Reuters could not immediately reach the group for comment.",
+                "category": "conflict",
+                "title": "Israel says Gaza strike killed Hamas military-wing chief",
+                "event_date": "2026-12-06",
+                "candidate_id": "israel-announces-sbeih-killing",
+                "geography": "Israel; Gaza Strip",
+                "sources": [
+                  {
+                    "name": "Reuters / Business Recorder",
+                    "url": "https://www.brecorder.com/news/4162722"
+                  },
+                  {
+                    "name": "Arab News",
+                    "url": "https://www.arabnews.com/middle-east/netanyahu-katz-announce-strike-on-senior-hamas-commander-in-gaza-3015408"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-06"
+          },
+          "metadata": {
+            "responseId": "resp_0a75b090a1827f5a006b15420f23e887d283b7fb08b75e9673",
+            "requestId": "req_84280d4dec9e4f3bbb6e5b72198f9513",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 486,
+            "inputTokens": 53629,
+            "outputTokens": 1149,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-06",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 45523,
+            "attemptDurationMs": 45523,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-06T11:07:54.142Z",
+        "capturedAt": "2026-12-06T11:08:39.711Z"
       }
     ],
     "sift": null
