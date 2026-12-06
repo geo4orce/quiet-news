@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-06",
+  "batch": 3,
+  "captured_at": "2026-12-06T23:09:08.219Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Gadi Eisenkot informed President Isaac Herzog on December 6 that he had assembled a prospective government to submit to Israel's parliament for approval. His announcement followed coalition negotiations ahead of the expiry of his mandate. Parliamentary approval and the transfer of power remained pending; Benjamin Netanyahu had not been replaced as prime minister.",
+        "category": "politics",
+        "title": "Eisenkot tells Herzog he has assembled government for parliamentary approval",
+        "event_date": "2026-12-06",
+        "candidate_id": "israel-eisenkot-government-notification",
+        "geography": "Israel",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
+          },
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+          }
+        ]
+      },
+      {
+        "summary": "Results announced by Gambia's Independent Electoral Commission on December 6 gave President Adama Barrow a third term following the December 5 presidential election. Barrow received about 39% of the vote, while main opposition candidate Ousainou Darboe received about 34%, the Associated Press reported. Turnout was approximately 69%.",
+        "category": "politics",
+        "title": "Gambia announces election results giving Barrow a third term",
+        "event_date": "2026-12-06",
+        "candidate_id": "gambia-barrow-third-term-results",
+        "geography": "The Gambia",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
+          }
+        ]
+      },
+      {
+        "summary": "A tornado struck Siloam Springs, Arkansas, shortly after midnight local time on December 6, damaging homes and businesses and disrupting electricity. Governor Sarah Huckabee Sanders declared a state of emergency that day. CNN, citing local reporting attributed to police, reported multiple injuries and no deaths as of 7:15 a.m. Central time. The school district subsequently announced closures through Wednesday because of power outages and continuing damage assessments.",
+        "category": "disaster",
+        "title": "Arkansas declares emergency after tornado damages Siloam Springs",
+        "event_date": "2026-12-06",
+        "candidate_id": "arkansas-siloam-springs-tornado-emergency",
+        "geography": "Siloam Springs, Arkansas, United States",
+        "sources": [
+          {
+            "name": "CNN / KESQ",
+            "url": "https://kesq.com/cnn-weather-environment/2026/12/06/arkansas-governor-declares-state-of-emergency-after-tornado-tears-through-siloam-springs/"
+          }
+        ]
+      },
+      {
+        "summary": "U.S. Central Command said on December 6 that a military aircraft had disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman using precision munitions. The command said the vessel had repeatedly attempted to evade U.S. forces after leaving an Iranian port and was trying to breach the blockade of Iranian ports. It reported no crew injuries. The Associated Press account establishes the announcement date but does not specify when the strike occurred.",
+        "category": "conflict",
+        "title": "U.S. military reports disabling tanker it says tried to breach Iran blockade",
+        "event_date": "2026-12-06",
+        "candidate_id": "us-reports-fogas-tanker-disabled",
+        "geography": "Gulf of Oman; Iran; United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50"
+          }
+        ]
+      },
+      {
+        "summary": "Hamas's military wing confirmed on December 6 that its chief, Nafez Sbeih, and three other commanders had been killed in an overnight Israeli airstrike in Gaza City. Palestinian health officials said six people, including two children, were killed and 12 injured. Residents said the strike hit an apartment building. Hamas's statement said Sbeih had participated in planning the October 2023 attack on southern Israel. Israel said it had taken measures to minimize civilian harm.",
+        "category": "conflict",
+        "title": "Hamas confirms military chief and three commanders killed in Gaza strike",
+        "event_date": "2026-12-06",
+        "candidate_id": "israel-announces-sbeih-killing",
+        "geography": "Israel; Gaza Strip",
+        "sources": [
+          {
+            "name": "Reuters / CNA",
+            "url": "https://www.channelnewsasia.com/world/israel-hamas-chief-killed-gaza-strike-6607651"
+          },
+          {
+            "name": "Reuters / StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Israeli%2Bmilitary%2Bkills%2Bchief%2Bof%2BHamas%2Barmed%2Bwing%2Bin%2BGaza%2Bstrike/27441061.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-06"
+  },
+  "metadata": {
+    "responseId": "resp_08f436c03ea49260006b15ead2ab4487d2979ca06f655c548e",
+    "requestId": "req_eb5e302b32114f22b61e6cb5ff3490f3",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 914,
+    "inputTokens": 57126,
+    "outputTokens": 2152,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-06",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 70124,
+    "attemptDurationMs": 70124,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
