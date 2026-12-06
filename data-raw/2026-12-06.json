@@ -165,13 +165,143 @@
         "request": {
           "fingerprint": "34fd7b7a6a9d8ad1ec6271d53225963a709929975160d30d62109cd0c0670e4a",
           "claimId": "9add15bb-5072-4f37-8716-01f5400d76db",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-06T17:07:53.972Z",
           "responseId": "resp_0918d364403633b7006b15966eb0f887d2a58e08de9c0656a4"
         },
-        "result": null,
-        "observedAt": "2026-12-06T17:07:53.923Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Hamas spokesperson Bassem Naim confirmed on December 6 that Nafez Sbeih had died in an overnight Israeli strike on Gaza City. Israel identified Sbeih as the head of Hamas's military wing. Gaza's Health Ministry said six people, including two children, were killed and 12 were injured. Residents and witnesses said the strike hit an apartment building. The confirmation supersedes earlier reporting that Hamas had not commented.",
+                "category": "conflict",
+                "title": "Hamas confirms Sbeih's death in Israeli Gaza strike",
+                "event_date": "2026-12-06",
+                "candidate_id": "israel-announces-sbeih-killing",
+                "geography": "Israel; Gaza Strip",
+                "sources": [
+                  {
+                    "name": "Reuters / AnewZ",
+                    "url": "https://anewz.tv/region/middle-east/27795/israel-claims-deadly-attack-on-gaza-killing-hamas-chief/news"
+                  },
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Israeli%2Bmilitary%2Bkills%2Bchief%2Bof%2BHamas%2Barmed%2Bwing%2Bin%2BGaza%2Bstrike/27441061.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Lebanese President Joseph Aoun called on December 6 for parties to halt actions that could escalate tensions after Hezbollah supporters confronted security forces overnight in Beirut and on the airport road, according to the presidency. Demonstrations began after authorities referred an explosives-smuggling case involving 13 defendants to the Judicial Council. Prime Minister Nawaf Salam said on December 5 that at least 80 soldiers and security personnel had been injured since the protests began. The existing ledger's attribution of Salam's statement to December 5 remains supported by Reuters, which described it as occurring Saturday.",
+                "category": "politics",
+                "title": "Lebanon's president calls for de-escalation after protests",
+                "event_date": "2026-12-06",
+                "candidate_id": "lebanon-aoun-deescalation-appeal",
+                "geography": "Lebanon",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Lebanons%2BAoun%2Burges%2Bde-escalation%2Bafter%2Bdays%2Bof%2Bprotests%2Bby%2BHezbollah%2Bsupporters/27441064.html"
+                  },
+                  {
+                    "name": "AFP / Arab News Pakistan",
+                    "url": "https://www.arabnews.pk/middle-east/lebanons-aoun-warns-against-escalation-after-pro-hezbollah-protests-3009144"
+                  }
+                ]
+              },
+              {
+                "summary": "Senator Chuck Schumer publicly announced in a December 6 speech that he would not seek Senate reelection in 2028, following an interview published by The New York Times earlier that day. Schumer had secured reelection as Senate Democratic leader the preceding week despite a challenge from Senator Chris Van Hollen.",
+                "category": "politics",
+                "title": "Schumer publicly confirms he will not seek reelection in 2028",
+                "event_date": "2026-12-06",
+                "candidate_id": "schumer-2028-reelection-decision",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "NPR / KUNR",
+                    "url": "https://www.kunr.org/npr-news/2026-12-06/democratic-leader-chuck-schumer-to-retire-at-the-end-of-2028"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201"
+                  }
+                ]
+              },
+              {
+                "summary": "Nepali authorities exhumed and handed over the remains of 10 victims of the August 26 floods to relatives on December 6 following DNA identification, AFP reported. The handover near Kathmandu followed the first confirmed genetic matches in the identification effort. Many recovered victims had been buried temporarily pending identification.",
+                "category": "disaster",
+                "title": "Nepal returns flood victims' remains after DNA identification",
+                "event_date": "2026-12-06",
+                "candidate_id": "nepal-flood-victims-dna-handover",
+                "geography": "Kathmandu, Nepal",
+                "sources": [
+                  {
+                    "name": "AFP",
+                    "url": "https://www.afp.com/en/grieving-nepal-families-receive-first-flood-victims-after-dna-tests"
+                  },
+                  {
+                    "name": "The Kathmandu Post",
+                    "url": "https://kathmandupost.com/national/2026/12/06/they-found-their-loved-ones-remains-now-families-wonder-where-to-perform-the-last-rites"
+                  }
+                ]
+              },
+              {
+                "summary": "Families of people aboard missing Malaysia Airlines flight MH370 said on December 6 that Ocean Infinity's search was resuming that day, AFP reported. Their posted notification specified December 6 as the scheduled restart date. Neither Ocean Infinity nor the Malaysian government responded to AFP's requests for comment, so the operational restart was not independently confirmed in that report.",
+                "category": "transport",
+                "title": "MH370 families report search resuming December 6",
+                "event_date": "2026-12-06",
+                "candidate_id": "mh370-families-report-search-resumption",
+                "geography": "Malaysia; southern Indian Ocean",
+                "sources": [
+                  {
+                    "name": "AFP / RTHK",
+                    "url": "https://news.rthk.hk/rthk/en/component/k2/1880493-20261206.htm?spTabChangeable=0"
+                  }
+                ]
+              },
+              {
+                "summary": "Italian Prime Minister Giorgia Meloni and French National Rally leader Marine Le Pen met in Rome on December 6. Le Pen posted a video of their meeting on X. The Associated Press also reported that Le Pen met Italian Deputy Prime Minister Matteo Salvini during the visit.",
+                "category": "politics",
+                "title": "Meloni and Le Pen meet in Rome",
+                "event_date": "2026-12-06",
+                "candidate_id": "meloni-le-pen-rome-meeting",
+                "geography": "Italy; France",
+                "sources": [
+                  {
+                    "name": "Associated Press / AOL",
+                    "url": "https://www.aol.com/articles/le-pen-meets-meloni-rome-153116000.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-06"
+          },
+          "metadata": {
+            "responseId": "resp_0918d364403633b7006b15966eb0f887d2a58e08de9c0656a4",
+            "requestId": "req_28813d2d61f74c5cb840fb7540a4b647",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 745,
+            "inputTokens": 47659,
+            "outputTokens": 2300,
+            "webSearchCalls": 5,
+            "stage": "discovery",
+            "targetDate": "2026-12-06",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 59635,
+            "attemptDurationMs": 59635,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-06T17:07:53.923Z",
+        "capturedAt": "2026-12-06T17:08:53.608Z"
       }
     ],
     "sift": null
