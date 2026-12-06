@@ -302,6 +302,50 @@
         },
         "observedAt": "2026-12-06T17:07:53.923Z",
         "capturedAt": "2026-12-06T17:08:53.608Z"
+      },
+      {
+        "slot": 18,
+        "fromHour": 12,
+        "priorStories": [
+          {
+            "headline": "Army executes Fort Hood gunman Nidal Hasan",
+            "body": "The U.S. Army carried out its first execution since 1961 on December 5, putting Nidal Hasan to death by firing squad at Fort Hood, Texas.\n\nHasan was convicted of killing 13 people in the 2009 Fort Hood shooting. The Army said he was pronounced dead at 1:17 p.m. Central time.",
+            "sources": [
+              {
+                "name": "United States Army",
+                "url": "https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/cdbac6156f4415d0d4fbfe3cdb00ad65"
+              }
+            ]
+          },
+          {
+            "headline": "Zaporizhzhia nuclear plant regains power, operator says",
+            "body": "Ukraine’s nuclear operator, Energoatom, said external power was restored to the Russian-occupied Zaporizhzhia nuclear plant on December 5 and that plant systems were being switched back to the grid.\n\nThe plant had relied on emergency diesel generators since losing external electricity on November 25, according to the International Atomic Energy Agency. An IAEA-brokered local ceasefire allowed repairs to its external power supply.",
+            "sources": [
+              {
+                "name": "AFP / Arab News",
+                "url": "https://www.arabnews.com/world/local-ukraine-truce-to-fix-nuclear-plant-power-line-begins-iaea-3015333"
+              },
+              {
+                "name": "UA4 News",
+                "url": "https://ua4.news/en/news/2026/12/zaporizhzhia-nuclear-plant-external-power-restored-energoatom/"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "60b8f8dada1baf41a33fae7dbea0a4d86420c6869bbf5955a02eb87c96325a4a",
+          "claimId": "a6921d01-293a-4d8f-937d-1e1e3d4170ba",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-06T23:07:58.095Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-06T23:07:57.997Z"
       }
     ],
     "sift": null
