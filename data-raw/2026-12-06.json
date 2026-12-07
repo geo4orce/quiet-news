@@ -654,10 +654,10 @@
       "request": {
         "fingerprint": "96828c651d6a5e5f2726808651330249ad8c5c1b990f3038742beee27b089b18",
         "claimId": "58063bc4-ee6d-4ca7-8525-265dae5983f6",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-07T09:07:44.952Z",
-        "responseId": null
+        "responseId": "resp_078dd985caf7412f006b167765268c87d2af19cdc3e073d5ca"
       },
       "result": null
     }
