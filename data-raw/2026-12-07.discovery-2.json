@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-07",
+  "batch": 2,
+  "captured_at": "2026-12-07T17:08:34.808Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "LG Energy Solution said 10 of its 15 global production facilities had resumed production after system inspections as of 10 p.m. in Seoul on December 7 (13:00 UTC), Bloomberg reported. Seven facilities had restarted earlier that day. The company halted worldwide operations after detecting a cyberattack early December 6 and shutting down networks to prevent further damage. Remaining facilities were to restart in phases after safety checks. The company was still investigating the impact with authorities.",
+        "category": "business-technology",
+        "title": "LG Energy Solution increases factory restarts to 10 after cyberattack",
+        "event_date": "2026-12-07",
+        "candidate_id": "lg-energy-solution-seven-facilities-restart",
+        "geography": "South Korea; global",
+        "sources": [
+          {
+            "name": "Bloomberg / Transport Topics",
+            "url": "https://www.ttnews.com/articles/lg-energy-cyberattack"
+          },
+          {
+            "name": "Reuters / StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/LG%2BEnergy%2BSolution%2Bsays%2Bit%2Bresumes%2Boperations%2Bat%2Bseven%2Bplants%2Bafter%2Bcyberattack/27441281.html"
+          }
+        ]
+      },
+      {
+        "summary": "Eli Lilly announced December 7 that investigational retatrutide produced greater weight loss than Zepbound in its randomized, double-blind Phase 3 TRIUMPH-5 trial involving 863 adults with obesity. The company reported average weight reductions at 80 weeks of 25.7% versus 20.3%, using an analysis estimating outcomes had participants remained on treatment without prohibited weight-management treatments. Discontinuations because of adverse events were 7.9% versus 3.9%. These were company-reported topline results; detailed publication remained pending. Retatrutide remained unapproved.",
+        "category": "health-science",
+        "title": "Lilly reports retatrutide outperformed Zepbound in head-to-head obesity trial",
+        "event_date": "2026-12-07",
+        "candidate_id": "lilly-retatrutide-triumph-5-topline-results",
+        "geography": "United States; Argentina; Germany; Poland",
+        "sources": [
+          {
+            "name": "Eli Lilly and Company",
+            "url": "https://investor.lilly.com/node/55396/pdf"
+          }
+        ]
+      },
+      {
+        "summary": "China's Communist Party Central Committee announced December 7 that Zhang Guoqing had been appointed concurrently as a member, Standing Committee member and secretary of the Shanghai Municipal Party Committee, according to a Xinhua announcement carried by China's State Council website.",
+        "category": "politics",
+        "title": "Zhang Guoqing appointed Shanghai Communist Party chief",
+        "event_date": "2026-12-07",
+        "candidate_id": "zhang-guoqing-appointed-shanghai-party-chief",
+        "geography": "China",
+        "sources": [
+          {
+            "name": "Xinhua / State Council of China",
+            "url": "https://english.www.gov.cn/news/202612/07/content_WS6b169a95c6d00ca5f9a0ec90.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-07"
+  },
+  "metadata": {
+    "responseId": "resp_0f2d13c82cba1102006b16e7e664ac87d297337830ece0e195",
+    "requestId": "req_f7cd62fd2bd9431882d70e33d7451935",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 563,
+    "inputTokens": 47599,
+    "outputTokens": 1333,
+    "webSearchCalls": 5,
+    "stage": "discovery",
+    "targetDate": "2026-12-07",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 49222,
+    "attemptDurationMs": 49222,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
