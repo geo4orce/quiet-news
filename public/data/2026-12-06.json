@@ -1,0 +1,39 @@
+{
+  "edition_date": "2026-12-06",
+  "published_at": "2026-12-07T09:08:36.242Z",
+  "expires_at": "2026-12-08T10:00:00.000Z",
+  "stories": [
+    {
+      "headline": "Hamas military chief killed in Gaza airstrike",
+      "body": "Hamas’s military wing confirmed December 6 that its chief, Nafez Sbeih, and three other commanders had been killed in an overnight Israeli airstrike in Gaza City. Hamas said Sbeih had participated in planning the October 2023 attack on southern Israel.\n\nPalestinian health officials said six people, including two children, were killed and 12 injured. Residents said the strike hit an apartment building. Israel said it had taken measures to minimize civilian harm.",
+      "sources": [
+        {
+          "name": "Reuters / CNA",
+          "url": "https://www.channelnewsasia.com/world/israel-hamas-chief-killed-gaza-strike-6607651"
+        },
+        {
+          "name": "Reuters / StreetInsider",
+          "url": "https://new.streetinsider.com/Reuters/Israeli%2Bmilitary%2Bkills%2Bchief%2Bof%2BHamas%2Barmed%2Bwing%2Bin%2BGaza%2Bstrike/27441061.html"
+        }
+      ]
+    },
+    {
+      "headline": "U.S. exchanges begin expanded overnight stock trading",
+      "body": "U.S. stock exchanges began expanded overnight trading at 9 p.m. Eastern on December 6. The BBC reported that trading was underway on five exchanges, including Nasdaq.\n\nNasdaq’s new schedule provides trading 23 hours a day, five days a week, with a daily pause from 8 to 9 p.m. Eastern. Its regular 9:30 a.m.–4 p.m. Eastern session remains unchanged.",
+      "sources": [
+        {
+          "name": "Nasdaq Trader",
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+        },
+        {
+          "name": "Nasdaq",
+          "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers"
+        },
+        {
+          "name": "BBC News excerpt / Biztoc",
+          "url": "https://biztoc.com/x/6570393cda052462"
+        }
+      ]
+    }
+  ]
+}
