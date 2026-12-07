@@ -491,10 +491,10 @@
         "request": {
           "fingerprint": "70537feccd670b268d30248e95091f918b5afd2ccf75702af79669123cc6f1f7",
           "claimId": "1c45cdd5-584b-4bb6-92a8-37cf5d9d7e54",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-07T08:07:50.364Z",
-          "responseId": null
+          "responseId": "resp_0781a3bc4bb5889c006b16695ad03887d2b03ae280a9c22fc7"
         },
         "result": null,
         "observedAt": "2026-12-07T08:07:50.285Z"
