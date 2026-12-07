@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-06",
+  "batch": 4,
+  "captured_at": "2026-12-07T08:10:06.851Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The National Weather Service's preliminary survey issued December 6 rated the Siloam Springs tornado EF3 and recorded 36 injuries and no fatalities. The tornado traveled 5.4 miles from northeastern Oklahoma into Arkansas between 12:25 and 12:32 a.m. Central time, damaging homes, businesses and power infrastructure. Governor Sarah Huckabee Sanders declared a state of emergency. The school district announced closures through Wednesday because of outages and damage assessments.",
+        "category": "disaster",
+        "title": "Siloam Springs tornado preliminarily rated EF3; 36 injuries recorded",
+        "event_date": "2026-12-06",
+        "candidate_id": "arkansas-siloam-springs-tornado-emergency",
+        "geography": "Northeastern Oklahoma; Siloam Springs, Arkansas, United States",
+        "sources": [
+          {
+            "name": "National Weather Service Tulsa",
+            "url": "https://marine.weather.gov/product.php?format=TXT&glossary=0&issuedby=TSA&product=PNS&site=SJU&version=1"
+          },
+          {
+            "name": "CNN / KESQ",
+            "url": "https://kesq.com/cnn-weather-environment/2026/12/06/arkansas-governor-declares-state-of-emergency-after-tornado-tears-through-siloam-springs/"
+          }
+        ]
+      },
+      {
+        "summary": "U.S. Central Command said December 6 that its preliminary assessment attributed the December 4 loss of an F-16 near the Strait of Hormuz to targeting by another American aircraft. The pilot ejected and remained in good condition. The command said a full investigation was continuing and that the incident followed Iranian drone and missile threats against shipping and U.S. forces.",
+        "category": "conflict",
+        "title": "U.S. military attributes December 4 F-16 loss to another American aircraft",
+        "event_date": "2026-12-06",
+        "candidate_id": "centcom-f16-loss-preliminary-friendly-fire-finding",
+        "geography": "Strait of Hormuz; United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c"
+          }
+        ]
+      },
+      {
+        "summary": "Thousands demonstrated in Mexico City and dozens of other Mexican cities on December 6 against electoral rules they said favored the governing Morena party. Protesters demanded an independent National Electoral Institute and changes to criteria allocating 200 proportional-representation seats in the lower house. President Claudia Sheinbaum rejected allegations of favoritism, saying the rules followed existing law and had been used in previous elections.",
+        "category": "politics",
+        "title": "Thousands march across Mexico over electoral rules and watchdog independence",
+        "event_date": "2026-12-06",
+        "candidate_id": "mexico-electoral-rules-independence-protests",
+        "geography": "Mexico",
+        "sources": [
+          {
+            "name": "Reuters / Internazionale",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/thousands-flood-mexico-streets-in-protest-over-election-rules"
+          }
+        ]
+      },
+      {
+        "summary": "A majority of Brazil's Supreme Court voted to uphold a sentencing law after Justice Flavio Dino joined five other justices on December 6, Reuters reported. The law changes sentence calculations for attempted violent abolition of democratic rule and coup offenses and could reduce former president Jair Bolsonaro's prison term. No recalculated sentence was established in the report; application to individual cases remained a separate judicial question.",
+        "category": "justice",
+        "title": "Brazil Supreme Court reaches majority supporting sentencing law affecting Bolsonaro",
+        "event_date": "2026-12-06",
+        "candidate_id": "brazil-supreme-court-sentencing-law-majority",
+        "geography": "Brazil",
+        "sources": [
+          {
+            "name": "Reuters / StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Majority%2Bof%2BBrazils%2Btop%2Bcourt%2Bbacks%2Blaw%2Bthat%2Bcould%2Breduce%2Bex-president%2BBolsonaros%2Bprison%2Bterm/27441089.html"
+          }
+        ]
+      },
+      {
+        "summary": "U.S. equity exchanges began expanded overnight trading at 9 p.m. Eastern time on December 6, corresponding to December 7 in Asia. Nasdaq's effective schedule provides trading 23 hours a day, five days a week, with a daily pause from 8 to 9 p.m. Eastern. Its regular 9:30 a.m.–4 p.m. session remains unchanged. BBC reporting after the opening described trading as underway on five exchanges, including Nasdaq.",
+        "category": "economy",
+        "title": "U.S. exchanges begin expanded overnight stock trading",
+        "event_date": "2026-12-06",
+        "candidate_id": "us-exchanges-launch-23-hour-trading",
+        "geography": "United States; global financial markets",
+        "sources": [
+          {
+            "name": "Nasdaq Trader",
+            "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+          },
+          {
+            "name": "Nasdaq",
+            "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers"
+          },
+          {
+            "name": "BBC News excerpt / Biztoc",
+            "url": "https://biztoc.com/x/6570393cda052462"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-06"
+  },
+  "metadata": {
+    "responseId": "resp_0781a3bc4bb5889c006b16695ad03887d2b03ae280a9c22fc7",
+    "requestId": "req_4f87863d6d1d4f63901ce31c9469dff7",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1500,
+    "inputTokens": 83234,
+    "outputTokens": 2816,
+    "webSearchCalls": 9,
+    "stage": "discovery",
+    "targetDate": "2026-12-06",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 136486,
+    "attemptDurationMs": 136486,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
