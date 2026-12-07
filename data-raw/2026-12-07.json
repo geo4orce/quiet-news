@@ -279,13 +279,131 @@
         "request": {
           "fingerprint": "83ca2b4ab5f6d2c34937d8f95521c5fe6d1d6da9cc3da741cf661722d413f6bd",
           "claimId": "b2783c0e-35cb-4f93-9af6-08cb660ab6e8",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-07T23:07:46.601Z",
           "responseId": "resp_04c893517f59fa11006b173c470c4c87d2b4240f12ef8dd984"
         },
-        "result": null,
-        "observedAt": "2026-12-07T23:07:46.517Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The British government announced December 7 that platforms covered by its under-16 social-media ban would have to enforce age checks beginning May 26, 2027. Ofcom is to publish the definitive list of services earlier that month. The government said Discord and Pinterest were likely to be included alongside major social-media platforms, while educational, health and primarily music-listening services would remain accessible. The restrictions were not yet in effect.",
+                "category": "technology-policy",
+                "title": "Britain announces May 2027 start date for under-16 social-media restrictions",
+                "event_date": "2026-12-07",
+                "candidate_id": "uk-under-16-social-media-ban-start-date",
+                "geography": "United Kingdom",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Britain%27s%2Bsweeping%2Bsocial%2Bmedia%2Bban%2Bfor%2Bunder-16s%2Bto%2Bbegin%2Bin%2BMay%2B2027/27446387.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Pennsylvania's health department reported December 7 that the state's measles case count had reached 1,820, an increase of 16 from its previous update, Reuters reported. State data listed 383 measles-related hospitalizations and nine measles-related deaths during 2026. These were cumulative figures, not cases, admissions or deaths all occurring December 7.",
+                "category": "health",
+                "title": "Pennsylvania reports measles case count of 1,820",
+                "event_date": "2026-12-07",
+                "candidate_id": "pennsylvania-measles-december-7-update",
+                "geography": "Pennsylvania, United States",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Pennsylvania%2Breports%2B1%2C820%2Bmeasles%2Bcases%2Bas%2Boutbreak%2Bspreads/27444741.html"
+                  }
+                ]
+              },
+              {
+                "summary": "A declaration reaffirming respect for international humanitarian law was adopted at the High-Level Conference on Humanity in War in Jordan on December 7. The ICRC said it was issued on behalf of the 133 states participating in the Global Initiative to Galvanize Political Commitment to International Humanitarian Law. The declaration reaffirmed existing obligations and political commitments rather than establishing a new treaty.",
+                "category": "international-diplomacy",
+                "title": "Jordan conference adopts declaration reaffirming rules of war",
+                "event_date": "2026-12-07",
+                "candidate_id": "jordan-humanity-in-war-declaration",
+                "geography": "Jordan; international",
+                "sources": [
+                  {
+                    "name": "International Committee of the Red Cross",
+                    "url": "https://www.icrc.org/en/statement/declaration-preserving-humanity-in-war"
+                  },
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/More%2Bthan%2B100%2Bstates%2Bsign%2Bdeclaration%2Bto%2Buphold%2Brules%2Bof%2Bwar%2Bamid%2Brising%2Bglobal%2Bviolations/27444593.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Iran's Revolutionary Guards navy said December 7 that three oil tankers had struck naval mines and caught fire in the Strait of Hormuz during the preceding hour while using what it called unauthorized channels, according to Iranian state media cited by Reuters. Earlier that day, Iran's navy separately reported another tanker fire following a mine strike in the eastern strait. Reuters said it could not immediately verify the reports.",
+                "category": "conflict-security",
+                "title": "Iran reports four tanker mine strikes in Strait of Hormuz; reports unverified",
+                "event_date": "2026-12-07",
+                "candidate_id": "iran-reports-hormuz-tanker-mine-strikes",
+                "geography": "Strait of Hormuz",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Iran%2Bsays%2Bfour%2Boil%2Btankers%2Bhit%2Bmines%2C%2Bcaught%2Bfire%2Bin%2BStrait%2Bof%2BHormuz/27444376.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Nvidia, Microsoft, OpenAI and Notion announced an initiative through a letter posted December 7 to support standards for sharing data and context between artificial-intelligence agents, Reuters reported. The group invited other companies to participate and committed to supporting new and existing standards. The letter said some information, including conversation histories, memories and personalization, could reasonably remain private within individual platforms.",
+                "category": "business-technology",
+                "title": "Nvidia, Microsoft, OpenAI and Notion announce AI-agent interoperability initiative",
+                "event_date": "2026-12-07",
+                "candidate_id": "ai-agent-context-interoperability-consortium",
+                "geography": "United States; international",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Nvidia%2C%2BOpenAI%2C%2BMicrosoft%2Bto%2Bform%2Bconsortium%2Bto%2Bmake%2BAI%2Bagents%2Binteroperable/27444163.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Nestlé said December 7 that it was investigating indications of a cybersecurity incident and had hired external experts to determine its nature and scope. The company said operations had not been affected and were continuing normally. The investigation remained ongoing; the statement did not establish that a cyberattack or data theft had been confirmed.",
+                "category": "business-technology",
+                "title": "Nestlé investigates possible cybersecurity incident, reports no operational disruption",
+                "event_date": "2026-12-07",
+                "candidate_id": "nestle-investigates-possible-cybersecurity-incident",
+                "geography": "Switzerland; global",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Nestle%2Bprobes%2Bpossible%2Bcyberattack%2C%2Bsays%2Boperations%2Bunaffected/27444686.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-07"
+          },
+          "metadata": {
+            "responseId": "resp_04c893517f59fa11006b173c470c4c87d2b4240f12ef8dd984",
+            "requestId": "req_a3f3e9f39ff74a19bdbe49727589041d",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 684,
+            "inputTokens": 54418,
+            "outputTokens": 2206,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-07",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 64559,
+            "attemptDurationMs": 64559,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-07T23:07:46.517Z",
+        "capturedAt": "2026-12-07T23:08:51.160Z"
       }
     ],
     "sift": null
