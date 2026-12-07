@@ -654,12 +654,122 @@
       "request": {
         "fingerprint": "96828c651d6a5e5f2726808651330249ad8c5c1b990f3038742beee27b089b18",
         "claimId": "58063bc4-ee6d-4ca7-8525-265dae5983f6",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-07T09:07:44.952Z",
         "responseId": "resp_078dd985caf7412f006b167765268c87d2af19cdc3e073d5ca"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "arkansas-siloam-springs-tornado-emergency",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "brazil-supreme-court-sentencing-law-majority",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "centcom-f16-loss-preliminary-friendly-fire-finding",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "gambia-barrow-third-term-results",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "israel-eisenkot-government-notification",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "lebanon-aoun-deescalation-appeal",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "meloni-le-pen-rome-meeting",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "mexico-electoral-rules-independence-protests",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "mh370-families-report-search-resumption",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "nepal-flood-victims-dna-handover",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "schumer-2028-reelection-decision",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-reports-fogas-tanker-disabled",
+              "code": "incremental_update"
+            }
+          ],
+          "stories": [
+            {
+              "body": "Hamas’s military wing confirmed December 6 that its chief, Nafez Sbeih, and three other commanders had been killed in an overnight Israeli airstrike in Gaza City. Hamas said Sbeih had participated in planning the October 2023 attack on southern Israel.\n\nPalestinian health officials said six people, including two children, were killed and 12 injured. Residents said the strike hit an apartment building. Israel said it had taken measures to minimize civilian harm.",
+              "candidate_id": "israel-announces-sbeih-killing",
+              "headline": "Hamas military chief killed in Gaza airstrike",
+              "sources": [
+                {
+                  "name": "Reuters / CNA",
+                  "url": "https://www.channelnewsasia.com/world/israel-hamas-chief-killed-gaza-strike-6607651"
+                },
+                {
+                  "name": "Reuters / StreetInsider",
+                  "url": "https://new.streetinsider.com/Reuters/Israeli%2Bmilitary%2Bkills%2Bchief%2Bof%2BHamas%2Barmed%2Bwing%2Bin%2BGaza%2Bstrike/27441061.html"
+                }
+              ]
+            },
+            {
+              "body": "U.S. stock exchanges began expanded overnight trading at 9 p.m. Eastern on December 6. The BBC reported that trading was underway on five exchanges, including Nasdaq.\n\nNasdaq’s new schedule provides trading 23 hours a day, five days a week, with a daily pause from 8 to 9 p.m. Eastern. Its regular 9:30 a.m.–4 p.m. Eastern session remains unchanged.",
+              "candidate_id": "us-exchanges-launch-23-hour-trading",
+              "headline": "U.S. exchanges begin expanded overnight stock trading",
+              "sources": [
+                {
+                  "name": "Nasdaq Trader",
+                  "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+                },
+                {
+                  "name": "Nasdaq",
+                  "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers"
+                },
+                {
+                  "name": "BBC News excerpt / Biztoc",
+                  "url": "https://biztoc.com/x/6570393cda052462"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_078dd985caf7412f006b167765268c87d2af19cdc3e073d5ca",
+          "requestId": "req_3a026d9534c246288e6e939297ec7019",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 1385,
+          "inputTokens": 4147,
+          "outputTokens": 2295,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-06",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 49037,
+          "attemptDurationMs": 49037,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
