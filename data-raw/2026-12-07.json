@@ -45,13 +45,75 @@
         "request": {
           "fingerprint": "e67d343c9ee5f903a484ec3073e46d21eb109d59c5b2aaea491c013c3e075026",
           "claimId": "0235ccc8-d93a-40a1-91dc-abd959432dba",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-07T11:07:54.182Z",
           "responseId": "resp_0f8669dc4c62595d006b16938edc0887d2a7b7b4a90cb76f59"
         },
-        "result": null,
-        "observedAt": "2026-12-07T11:07:54.094Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "LG Energy Solution said December 7 that seven of its 15 global production facilities had completed system inspections and resumed production as of 3 p.m. in South Korea (06:00 UTC). The company had halted production worldwide after detecting a cyberattack early December 6 and disconnecting networks to contain potential damage. Remaining facilities were awaiting safety checks, and the company had not confirmed when full production would resume. The circumstances and extent of damage remained under investigation.",
+                "category": "business-technology",
+                "title": "LG Energy Solution resumes production at seven facilities after cyberattack",
+                "event_date": "2026-12-07",
+                "candidate_id": "lg-energy-solution-seven-facilities-restart",
+                "geography": "South Korea; global",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/LG%2BEnergy%2BSolution%2Bsays%2Bit%2Bresumes%2Boperations%2Bat%2Bseven%2Bplants%2Bafter%2Bcyberattack/27441281.html"
+                  },
+                  {
+                    "name": "Korea JoongAng Daily",
+                    "url": "https://www.koreajoongangdaily.com/business/lg-energy-solution-restarts-seven-plants-after-cyberattack-halts-global-production/13010308"
+                  }
+                ]
+              },
+              {
+                "summary": "A December 7 Politburo readout carried by Xinhua outlined China's economic priorities for 2027, including industrial modernization and a more proactive and effective fiscal policy, Reuters reported. The leadership also called for expanding domestic demand, prioritizing employment, and stabilizing property and capital markets. These were policy commitments; the readout did not establish that specific new fiscal measures had taken effect.",
+                "category": "economy-policy",
+                "title": "China's Politburo outlines industrial modernization and fiscal priorities",
+                "event_date": "2026-12-07",
+                "candidate_id": "china-politburo-2027-economic-priorities",
+                "geography": "China",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/China%2Bpledges%2Bto%2Bmodernise%2Bfactories%2Bas%2BUS%2Btrade%2Btruce%2Bnears%2Bexpiry/27441308.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-07"
+          },
+          "metadata": {
+            "responseId": "resp_0f8669dc4c62595d006b16938edc0887d2a7b7b4a90cb76f59",
+            "requestId": "req_a6aceb0dbf984c6692fba9b25a167837",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 834,
+            "inputTokens": 54119,
+            "outputTokens": 1335,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-07",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 49954,
+            "attemptDurationMs": 49954,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-07T11:07:54.094Z",
+        "capturedAt": "2026-12-07T11:08:44.136Z"
       }
     ],
     "sift": null
