@@ -445,13 +445,57 @@
         "request": {
           "fingerprint": "d9ea99625be9d48da8c189a3e1032d509d5c12d8ae25c4dab97e08a05482cec6",
           "claimId": "ecca0a00-f865-4cc7-878b-07f3f0ff7c12",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-08T08:07:42.735Z",
           "responseId": "resp_0dd219930c0cf313006b17bad3024087d2afe20c032bb12fd2"
         },
-        "result": null,
-        "observedAt": "2026-12-08T08:07:42.666Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Reuters reported December 7 that it had reviewed an unsigned draft memorandum from Defense Secretary Pete Hegseth that would suspend all US support activities for Ukraine and begin redeploying US forces from Europe if a federal government shutdown occurred. A Pentagon official provided the document to Reuters. The draft cited insufficient funding and military priorities. The report did not establish that the memorandum had been signed or that either measure had begun.",
+                "category": "defense-policy",
+                "title": "Unsigned Pentagon draft would halt Ukraine support and begin European troop redeployment during shutdown",
+                "event_date": "2026-12-07",
+                "candidate_id": "pentagon-draft-shutdown-ukraine-support-europe-troops",
+                "geography": "United States; Ukraine; Europe",
+                "sources": [
+                  {
+                    "name": "Reuters / StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Pentagon%2Breadies%2BUkraine%2Baid%2Bhalt%2C%2BEuropean%2Btroop%2Bdrawdown%2Bif%2Bno%2Bbudget%2Bdeal%2Bin%2BCongress%2C%2Bmemo%2Bsays/27446667.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-07"
+          },
+          "metadata": {
+            "responseId": "resp_0dd219930c0cf313006b17bad3024087d2afe20c032bb12fd2",
+            "requestId": "req_3bab7a7e02ee4e4a8a145cc58bf25b5d",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1275,
+            "inputTokens": 65930,
+            "outputTokens": 1555,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-07",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 59011,
+            "attemptDurationMs": 59011,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-08T08:07:42.666Z",
+        "capturedAt": "2026-12-08T08:08:41.747Z"
       }
     ],
     "sift": null
