@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-08",
+  "batch": 1,
+  "captured_at": "2026-12-08T11:08:32.991Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Destatis released provisional figures on December 8 showing German industrial production fell 2.8% in October from September after seasonal and calendar adjustment and 2.4% from a year earlier after calendar adjustment. Automotive production fell 12.3% month on month. September's overall monthly increase was revised from 0.7% to 1.2%.",
+        "category": "economy",
+        "title": "German industrial production fell 2.8% in October, provisional data show",
+        "event_date": "2026-12-08",
+        "candidate_id": "germany-october-industrial-production-release",
+        "geography": "Germany",
+        "sources": [
+          {
+            "name": "Federal Statistical Office of Germany (Destatis)",
+            "url": "https://www.destatis.de/EN/Press/2026/12/PE26_426_421.html"
+          }
+        ]
+      },
+      {
+        "summary": "The European Commission designated Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act on December 8, giving the companies six months to comply. The Commission cited their position as important gateways for businesses and customers and barriers to switching providers. Amazon said it intended to appeal; Microsoft criticised the exclusion of Google Cloud from the designations.",
+        "category": "technology",
+        "title": "EU designates AWS and Microsoft Azure as Digital Markets Act gatekeepers",
+        "event_date": "2026-12-08",
+        "candidate_id": "eu-aws-azure-dma-gatekeeper-designations",
+        "geography": "European Union",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Amazon,%2BMicrosoft%2Bordered%2Bto%2Bcomply%2Bwith%C2%A0EU%E2%80%99s%2BBig%2BTech%2Bgatekeeper%2Brules/27446988.html"
+          }
+        ]
+      },
+      {
+        "summary": "Australia Post said on December 8 that a cybersecurity incident exposed personal information belonging to about five million customers. The company said the exposed data did not include banking or credit-card details, tax file numbers, passports or driver's licences. The report did not establish when the underlying intrusion occurred.",
+        "category": "cybersecurity",
+        "title": "Australia Post discloses incident exposing about five million customers' information",
+        "event_date": "2026-12-08",
+        "candidate_id": "australia-post-customer-data-incident-disclosure",
+        "geography": "Australia",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Australia%2BPost%2Bsays%2Bhack%2Bexposes%2Bdata%2Bof%2B5%2Bmillion%2Bcustomers/27447204.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-08"
+  },
+  "metadata": {
+    "responseId": "resp_07271a0e52a02843006b17e5039ecc87d2a78aecc2691ebf55",
+    "requestId": "req_dffe328e87e6431092aa3f7b0e3cb327",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 745,
+    "inputTokens": 54765,
+    "outputTokens": 1425,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-08",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 49936,
+    "attemptDurationMs": 49936,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
