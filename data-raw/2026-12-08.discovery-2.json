@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-08",
+  "batch": 2,
+  "captured_at": "2026-12-08T17:09:15.120Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Australia Post disclosed on December 8 that a cybersecurity incident exposed personal information belonging to about five million customers and 335,000 current and former team members. The company said banking and credit-card details and identification documents were not involved, and that the incident was contained without affecting operations. It said the incident was identified on December 4; that does not establish when the intrusion began.",
+        "category": "cybersecurity",
+        "title": "Australia Post disclosure includes data of 335,000 current and former staff",
+        "event_date": "2026-12-08",
+        "candidate_id": "australia-post-customer-data-incident-disclosure",
+        "geography": "Australia",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Australia%2BPost%2Bsays%2Bhack%2Bexposes%2Bdata%2Bof%2B5%2Bmillion%2Bcustomers/27447204.html"
+          },
+          {
+            "name": "Australian Financial Review",
+            "url": "https://www.afr.com/politics/federal/australia-news-live-updates-tesla-and-spacex-abandon-merger-20261208-p61kjv?post=p5bksu"
+          }
+        ]
+      },
+      {
+        "summary": "The European Commission designated Amazon for AWS and Microsoft for Azure as Digital Markets Act gatekeepers on December 8, giving them six months to comply. Its primary-source announcement confirmed findings from investigations opened in November 2025, including durable market positions and technical barriers to switching providers. Amazon said it would challenge the decision in court; Microsoft criticised the exclusion of Google Cloud.",
+        "category": "technology",
+        "title": "EU confirms AWS and Azure gatekeeper designations under Digital Markets Act",
+        "event_date": "2026-12-08",
+        "candidate_id": "eu-aws-azure-dma-gatekeeper-designations",
+        "geography": "European Union",
+        "sources": [
+          {
+            "name": "European Commission",
+            "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en?prefLang=et"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Amazon,%2BMicrosoft%2Bordered%2Bto%2Bcomply%2Bwith%C2%A0EU%E2%80%99s%2BBig%2BTech%2Bgatekeeper%2Brules/27446988.html"
+          }
+        ]
+      },
+      {
+        "summary": "Representative Alexandria Ocasio-Cortez announced in an email to supporters and an accompanying video on December 8 that she would run for the U.S. Senate in New York in 2028. She is seeking to succeed retiring Senate Democratic leader Chuck Schumer rather than pursue a presidential campaign.",
+        "category": "politics",
+        "title": "Ocasio-Cortez announces 2028 U.S. Senate campaign",
+        "event_date": "2026-12-08",
+        "candidate_id": "ocasio-cortez-announces-2028-senate-campaign",
+        "geography": "United States, New York",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c"
+          }
+        ]
+      },
+      {
+        "summary": "An updated U.S. Justice Department indictment unsealed December 8 alleged that a Chinese electronics executive working on behalf of Singapore-based Megaspeed conspired with other businessmen to divert servers containing Nvidia artificial-intelligence chips to China. These are prosecutors' allegations, not findings of guilt.",
+        "category": "justice",
+        "title": "Unsealed U.S. indictment alleges Megaspeed-linked diversion of Nvidia chips",
+        "event_date": "2026-12-08",
+        "candidate_id": "megaspeed-linked-nvidia-chip-diversion-indictment",
+        "geography": "United States; Singapore; China",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/c8614fe35c78ba7f54b6bd28c1cd306c"
+          }
+        ]
+      },
+      {
+        "summary": "At a summit in Finland on December 8, the Civil Protection Shelter Coalition for Ukraine pledged €115 million to build bunkers and provide mobile shelters, President Volodymyr Zelenskyy said. At a joint news conference with Finnish Prime Minister Petteri Orpo, he also urged Washington to maintain assistance to Ukraine and increase pressure on Russia after President Donald Trump's conditional threat the previous day to cut aid during a U.S. government shutdown.",
+        "category": "international",
+        "title": "Ukraine shelter coalition pledges €115 million at Finland summit",
+        "event_date": "2026-12-08",
+        "candidate_id": "ukraine-shelter-coalition-finland-funding-pledge",
+        "geography": "Finland; Ukraine; United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-zelenskyy-finland-allies-putin-62b1e79b0b03b0775d2ca2f34086e1d1"
+          }
+        ]
+      },
+      {
+        "summary": "Woolworths Group announced December 8 that it was investigating a further cybersecurity incident after its December 4 disclosure. It said potential unauthorised activity across additional systems prompted isolation of affected systems and temporary shutdown of online shopping and Everyday Rewards services for its supermarket operations in Australia and New Zealand, BIG W and Milkrun. The company said customers could continue shopping in stores.",
+        "category": "cybersecurity",
+        "title": "Woolworths suspends online services while investigating further cyber incident",
+        "event_date": "2026-12-08",
+        "candidate_id": "woolworths-further-cyber-incident-online-services-suspended",
+        "geography": "Australia; New Zealand",
+        "sources": [
+          {
+            "name": "Woolworths Group statement to the Australian Securities Exchange",
+            "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf"
+          }
+        ]
+      },
+      {
+        "summary": "Microsoft President Brad Smith published a white paper on December 8 calling for measures to keep artificial intelligence under human control. He urged Congress to pass bipartisan comprehensive AI safety legislation in the first half of 2027. The announcement was a company policy proposal, not an enacted legal change.",
+        "category": "technology",
+        "title": "Microsoft calls for U.S. AI safety legislation and human-control safeguards",
+        "event_date": "2026-12-08",
+        "candidate_id": "microsoft-ai-safety-legislation-human-control-proposal",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Investing.com via StreetInsider",
+            "url": "https://www.streetinsider.com/General%2BNews/Microsoft%2Bcalls%2Bfor%2BAI%2Bsafety%2Blaws%2Band%2Bhuman%2Bcontrol%2Bmeasures/27447962.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-08"
+  },
+  "metadata": {
+    "responseId": "resp_0af1babca44c6175006b183964f72c87d2b23692a0dee47a07",
+    "requestId": "req_12ef14f6f003497096aa4534e97c48fd",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1195,
+    "inputTokens": 56953,
+    "outputTokens": 2842,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-08",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 90826,
+    "attemptDurationMs": 90826,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
