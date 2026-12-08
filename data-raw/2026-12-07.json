@@ -544,12 +544,83 @@
       "request": {
         "fingerprint": "217b33bd46dac84d56e47fe15f878f1b15050700066e2723143e4b399ab5ec23",
         "claimId": "cff89f29-03c8-44ee-a76b-fbd4f760990c",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-08T09:07:53.024Z",
         "responseId": "resp_0adfc754808dcd4a006b17c8ed115487d2986bbb4a0ea658e2"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "ai-agent-context-interoperability-consortium",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "china-politburo-2027-economic-priorities",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "iran-reports-hormuz-tanker-mine-strikes",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "jordan-humanity-in-war-declaration",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "lg-energy-solution-seven-facilities-restart",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "lilly-retatrutide-triumph-5-topline-results",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "nestle-investigates-possible-cybersecurity-incident",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "pennsylvania-measles-december-7-update",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "pentagon-draft-shutdown-ukraine-support-europe-troops",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "uk-under-16-social-media-ban-start-date",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "zhang-guoqing-appointed-shanghai-party-chief",
+              "code": "narrow_interest"
+            }
+          ],
+          "stories": []
+        },
+        "metadata": {
+          "responseId": "resp_0adfc754808dcd4a006b17c8ed115487d2986bbb4a0ea658e2",
+          "requestId": "req_7812aaa0e92542b093a409aa23f2e093",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 626,
+          "inputTokens": 3639,
+          "outputTokens": 1000,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-07",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 33098,
+          "attemptDurationMs": 33098,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
