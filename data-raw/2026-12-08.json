@@ -250,13 +250,153 @@
         "request": {
           "fingerprint": "ff1b375b5ff2b60261d82936e1656c77df676e3969f94f08649eeece5b8bf97a",
           "claimId": "7c2e4073-97e7-40b0-933d-060b9491e7c1",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-08T23:07:48.041Z",
           "responseId": "resp_03d514a512e41970006b188dc8347487d2a8fb78f975978e00"
         },
-        "result": null,
-        "observedAt": "2026-12-08T23:07:47.963Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "White House communications director Steven Cheung announced on December 8 that he would leave government at the beginning of 2027 to work in the private sector and pursue outside projects. His announcement did not mean he had already departed.",
+                "category": "politics",
+                "title": "Steven Cheung announces planned departure from White House",
+                "event_date": "2026-12-08",
+                "candidate_id": "steven-cheung-announces-white-house-departure",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "CNN via KESQ",
+                    "url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/08/trumps-combative-communications-director-plans-to-depart-the-white-house/"
+                  }
+                ]
+              },
+              {
+                "summary": "The House Appropriations Committee released a government-funding proposal on December 8 that would extend most funding through March 19, 2027, and provide full-year appropriations for military construction, veterans affairs and the legislative branch. Speaker Mike Johnson said the House would vote on December 9. The measure remained proposed legislation; its release did not avert a shutdown or establish enactment.",
+                "category": "politics",
+                "title": "House committee releases funding proposal; Johnson announces planned vote",
+                "event_date": "2026-12-08",
+                "candidate_id": "house-releases-march-2027-government-funding-proposal",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "House Committee on Appropriations",
+                    "url": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/US%2BHouse%2Btees%2Bup%2BWednesday%2Bvote%2Bto%2Bextend%2Bgovernment%2Bfunding%2Band%2Bavert%2Bshutdown%C2%A0/27450760.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Lawmakers in Saxony-Anhalt elected Alternative for Germany politician Ulrich Siegmund state premier in a second round of voting on December 8, after his first-round bid failed.",
+                "category": "politics",
+                "title": "AfD's Ulrich Siegmund elected premier of Saxony-Anhalt",
+                "event_date": "2026-12-08",
+                "candidate_id": "saxony-anhalt-elects-afd-ulrich-siegmund-premier",
+                "geography": "Germany, Saxony-Anhalt",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Far-right%2Bcandidate%2Bbecomes%2Bpremier%2Bin%2BGermanys%2BSaxony-Anhalt/27447684.html"
+                  },
+                  {
+                    "name": "Reuters via Internazionale",
+                    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/08/far-right-candidate-fails-in-first-bid-to-become-saxony-anhalt-premier"
+                  }
+                ]
+              },
+              {
+                "summary": "The Securities and Exchange Commission filed civil charges on December 8 against 17 individuals over alleged manipulation of ten small-cap stocks from at least October 2023 through early 2026. Its California federal court complaint alleges investors were recruited through online advertisements and WhatsApp investment groups, then induced to buy shares the defendants sold at inflated prices. The SEC alleges hundreds of millions of dollars in investor losses and seeks injunctions, disgorgement and civil penalties. These are allegations, not judicial findings.",
+                "category": "justice",
+                "title": "SEC charges 17 over alleged small-cap stock manipulation schemes",
+                "event_date": "2026-12-08",
+                "candidate_id": "sec-charges-seventeen-small-cap-stock-manipulation",
+                "geography": "United States; China; Hong Kong",
+                "sources": [
+                  {
+                    "name": "U.S. Securities and Exchange Commission",
+                    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26710"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.S. Treasury Department announced on December 8 that its Office of Foreign Assets Control had sanctioned a global network of illicit shipping facilitators under Operation Economic Outcast.",
+                "category": "international",
+                "title": "U.S. Treasury announces sanctions against illicit shipping network",
+                "event_date": "2026-12-08",
+                "candidate_id": "us-treasury-economic-outcast-shipping-network-sanctions",
+                "geography": "United States; international",
+                "sources": [
+                  {
+                    "name": "U.S. Department of the Treasury",
+                    "url": "https://home.treasury.gov/news/press-releases/sb0706/"
+                  }
+                ]
+              },
+              {
+                "summary": "Microsoft President Brad Smith published a white paper and policy proposal on December 8 urging Congress to pass comprehensive bipartisan AI safety legislation in the first half of 2027. Proposed measures include legal limits on dangerous AI capabilities, government evaluation of frontier models, cloud-customer verification and stronger incident response. Smith also presented the proposals at an event in Washington. These were company recommendations, not enacted requirements.",
+                "category": "technology",
+                "title": "Microsoft proposes AI safety legislation, model evaluations and capability limits",
+                "event_date": "2026-12-08",
+                "candidate_id": "microsoft-ai-safety-legislation-human-control-proposal",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Microsoft",
+                    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+                  },
+                  {
+                    "name": "Nextgov/FCW",
+                    "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/"
+                  }
+                ]
+              },
+              {
+                "summary": "An updated U.S. Justice Department indictment unsealed December 8 alleged that a Chinese electronics executive working on behalf of Singapore-based Megaspeed conspired with other businessmen to divert servers containing Nvidia artificial-intelligence chips to China. The indictment added a defendant and new allegations to a case first announced in March. These are prosecutors' allegations, not findings of guilt.",
+                "category": "justice",
+                "title": "Unsealed U.S. indictment alleges Megaspeed-linked diversion of Nvidia chips",
+                "event_date": "2026-12-08",
+                "candidate_id": "megaspeed-linked-nvidia-chip-diversion-indictment",
+                "geography": "United States; Singapore; China",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-08"
+          },
+          "metadata": {
+            "responseId": "resp_03d514a512e41970006b188dc8347487d2a8fb78f975978e00",
+            "requestId": "req_de070bbb7432426d9d14ee4eb69b02ea",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1049,
+            "inputTokens": 57426,
+            "outputTokens": 2639,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-08",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 74637,
+            "attemptDurationMs": 74637,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-08T23:07:47.963Z",
+        "capturedAt": "2026-12-08T23:09:02.678Z"
       }
     ],
     "sift": null
