@@ -599,12 +599,119 @@
       "request": {
         "fingerprint": "ec7ed83357213bfc38efd2d95c20f73bfd4b1a1f56f49c5806ee5d7b7a905957",
         "claimId": "8b32130d-ee75-423f-b603-28991ddf424b",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-09T09:07:48.961Z",
         "responseId": "resp_039e1b4f3355ade5006b191a6918f887d29d957dc4b11fd92e"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "australia-post-customer-data-incident-disclosure",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "china-november-inflation-release",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eu-aws-azure-dma-gatekeeper-designations",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "germany-october-industrial-production-release",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "house-releases-march-2027-government-funding-proposal",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "megaport-latitude-server-compromise-disclosure",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "megaspeed-linked-nvidia-chip-diversion-indictment",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "microsoft-ai-safety-legislation-human-control-proposal",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "new-york-subway-security-expansion",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "ocasio-cortez-announces-2028-senate-campaign",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "rbnz-december-cash-rate-increase",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "rio-tinto-kennecott-apex-investment",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "samsung-modexus-acquisition-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "saxony-anhalt-elects-afd-ulrich-siegmund-premier",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "sec-charges-seventeen-small-cap-stock-manipulation",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "senate-saudi-nuclear-disapproval-motion-fails",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "steven-cheung-announces-white-house-departure",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "ukraine-shelter-coalition-finland-funding-pledge",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-treasury-economic-outcast-shipping-network-sanctions",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "woolworths-further-cyber-incident-online-services-suspended",
+              "code": "narrow_interest"
+            }
+          ],
+          "stories": []
+        },
+        "metadata": {
+          "responseId": "resp_039e1b4f3355ade5006b191a6918f887d29d957dc4b11fd92e",
+          "requestId": "req_f1186a1b4eab466b883db62a064fdb92",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 2070,
+          "inputTokens": 5249,
+          "outputTokens": 2740,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-08",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 74547,
+          "attemptDurationMs": 74547,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
