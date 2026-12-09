@@ -12,13 +12,145 @@
         "request": {
           "fingerprint": "343c9ea5ad4caf5a6b29cb5a367f95f4e9c1340afe5f1d199b5b5ee9881de3b9",
           "claimId": "6b4f5396-d42f-4e66-95b2-33f48b97eabd",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-09T11:07:50.205Z",
           "responseId": "resp_02ae598f9b7a1b8a006b19368b1e0c87d29c3cc9b1f887ef2d"
         },
-        "result": null,
-        "observedAt": "2026-12-09T11:07:50.156Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "South Korea’s military said North Korea launched multiple short-range ballistic missiles from near Pyongyang at about 07:30 UTC on December 9. It said one missile flew more than 800 kilometers. Japan also reported possible missile launches; its coast guard said the first projectile appeared to have landed outside Japan’s exclusive economic zone.",
+                "category": "security",
+                "title": "North Korea launches multiple ballistic missiles toward eastern waters",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-north-korea-missile-launches",
+                "geography": "North Korea; South Korea; Japan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/North%2BKorea%2Bfires%2Bmultiple%2Bballistic%2Bmissiles%2Btowards%2Bsea,%2BSouth%2BKorea%2Bsays/27453111.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The EU General Court dismissed Meta’s challenge to the European Data Protection Board’s decision barring targeted advertising based on contractual necessity or legitimate interest. The ruling concerns the legal bases Meta used before November 2023, not its current consent model. Meta said it would review its appeal options.",
+                "category": "technology",
+                "title": "EU court upholds privacy watchdog’s decision against Meta advertising practices",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-meta-eu-advertising-ruling",
+                "geography": "European Union",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Meta%2Bloses%2Bcourt%2Bfight%2Bagainst%2BEU%2Bban%2Bon%2Btargeted%2Badvertising/27453182.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Vietnamese Prime Minister Le Minh Hung told a business forum in Hanoi that negotiations on a trade agreement with the United States had concluded and results would be announced soon. Reuters could not immediately verify the agreement’s contents, and the US embassy was not immediately available for comment. The announcement did not establish that an agreement had been signed or entered into force.",
+                "category": "economy",
+                "title": "Vietnam’s prime minister says US trade negotiations have concluded",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-vietnam-us-trade-talks",
+                "geography": "Vietnam; United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Vietnam%2Bsays%2Btalks%2Bon%2Btrade%2Bdeal%2Bwith%2BUS%2Bare%2Bcompleted/27453064.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Finance Minister Roland Lescure lowered France’s growth forecast to 0.2% for 2026 from 0.5%, and to 0.5% for 2027 from 1%. Speaking on France Inter, he maintained the government’s target of reducing the budget deficit to 5% of output in 2027 and said the weaker outlook required an additional €3 billion to €4 billion in savings or revenue.",
+                "category": "economy",
+                "title": "France cuts growth forecasts while retaining 2027 deficit target",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-france-growth-forecasts",
+                "geography": "France",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/France%2Blowers%2Bgrowth%2Bforecast,%2Bcomplicating%2Bdeficit%2Btarget/27453085.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Foreign Secretary Ed Miliband instructed officials to summon Iran’s ambassador after a British-Iranian man was charged with allegedly conducting surveillance on Foreign Office staff to assist Iranian intelligence. Police said the alleged conduct occurred between May 2025 and March 2026. The allegations have not been adjudicated; Iran’s embassy did not immediately respond to Reuters.",
+                "category": "security",
+                "title": "Britain summons Iranian ambassador over alleged surveillance of Foreign Office staff",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-uk-iran-ambassador-summons",
+                "geography": "United Kingdom; Iran",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/UK%2Bsummons%2BIranian%2Bambassador%2Bafter%2Bman%2Bcharged%2Bwith%2Bspying%2Bon%2Bforeign%2Boffice%2Bstaff/27453156.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Spotify announced cuts affecting approximately 5% of its workforce, or around 400 employees. It separately proposed changes potentially affecting about 250 roles in 2027, subject to local consultation. The company also proposed closing its Netherlands office and reducing its engineering presence in Germany as part of a wider organizational restructuring.",
+                "category": "business",
+                "title": "Spotify announces approximately 400 job cuts and further proposed restructuring",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-spotify-workforce-restructuring",
+                "geography": "Sweden; global",
+                "sources": [
+                  {
+                    "name": "Spotify",
+                    "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Spotify%2Bcuts%2B5%25%2Bof%2Bjobs%2Bas%2Bit%2Breshapes%2Boperations%2Bfor%2BAI%2Bera/27453092.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Swiss lawmakers elected Marco Chiesa of the Swiss People’s Party to the seven-member Federal Council. He was elected to replace Guy Parmelin, who is due to leave at the end of the year; the vote does not mean Chiesa immediately assumed Parmelin’s office.",
+                "category": "politics",
+                "title": "Swiss parliament elects Marco Chiesa to succeed Guy Parmelin on Federal Council",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-switzerland-chiesa-election",
+                "geography": "Switzerland",
+                "sources": [
+                  {
+                    "name": "Reuters via Yahoo News",
+                    "url": "https://malaysia.news.yahoo.com/swiss-elect-marco-chiesa-winger-085938270.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-09"
+          },
+          "metadata": {
+            "responseId": "resp_02ae598f9b7a1b8a006b19368b1e0c87d29c3cc9b1f887ef2d",
+            "requestId": "req_81ee1de723b540a0aa8f88801e8ad006",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 534,
+            "inputTokens": 46819,
+            "outputTokens": 1917,
+            "webSearchCalls": 5,
+            "stage": "discovery",
+            "targetDate": "2026-12-09",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 70539,
+            "attemptDurationMs": 70539,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-09T11:07:50.156Z",
+        "capturedAt": "2026-12-09T11:09:00.745Z"
       }
     ],
     "sift": null
