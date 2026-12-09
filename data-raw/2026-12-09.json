@@ -12,10 +12,10 @@
         "request": {
           "fingerprint": "343c9ea5ad4caf5a6b29cb5a367f95f4e9c1340afe5f1d199b5b5ee9881de3b9",
           "claimId": "6b4f5396-d42f-4e66-95b2-33f48b97eabd",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-09T11:07:50.205Z",
-          "responseId": null
+          "responseId": "resp_02ae598f9b7a1b8a006b19368b1e0c87d29c3cc9b1f887ef2d"
         },
         "result": null,
         "observedAt": "2026-12-09T11:07:50.156Z"
