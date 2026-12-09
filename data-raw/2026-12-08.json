@@ -397,6 +397,21 @@
         },
         "observedAt": "2026-12-08T23:07:47.963Z",
         "capturedAt": "2026-12-08T23:09:02.678Z"
+      },
+      {
+        "slot": 24,
+        "fromHour": 18,
+        "priorStories": [],
+        "request": {
+          "fingerprint": "1cd70e9e07822546e9c405481302c9b94c53a0fabf65912b31dce9aee6681821",
+          "claimId": "e09616a8-644c-4537-91d7-02a37a3bcc2b",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-09T08:07:39.964Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-09T08:07:39.872Z"
       }
     ],
     "sift": null
