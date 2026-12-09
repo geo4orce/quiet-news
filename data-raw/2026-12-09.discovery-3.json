@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-09",
+  "batch": 3,
+  "captured_at": "2026-12-09T23:08:57.142Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The Federal Open Market Committee voted unanimously, 12–0, to raise the federal funds target range by a quarter percentage point to 4%–4.25%. Its December 9 statement said inflation remained elevated and economic activity was expanding at a strong pace. The decision was announced at 2 p.m. Eastern time.",
+        "category": "economy",
+        "title": "Federal Reserve raises target interest rate to 4%–4.25%",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-federal-reserve-rate-increase",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Federal Reserve",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          }
+        ]
+      },
+      {
+        "summary": "The US House of Representatives unanimously approved by voice vote legislation that would ban Chinese cars in the United States until at least 2042 and allow the Commerce Department to extend the restriction on national-security grounds. The measure still required Senate approval and had not become law. Reuters reported that Senator Rand Paul's opposition complicated efforts to secure expedited Senate passage.",
+        "category": "politics",
+        "title": "US House passes Chinese-car ban bill; Senate action remains pending",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-house-chinese-car-ban-bill",
+        "geography": "United States; China",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2BHouse%2Bapproves%2BChinese%2Bcar%2Bban%2Bbill%2Bbut%2Bfate%2Bis%2Buncertain%2Bin%2BSenate/27457548.html"
+          }
+        ]
+      },
+      {
+        "summary": "The Trump administration said it found California's coastal management program out of compliance with federal law and suspended new funding. A NOAA report made public December 9 cited the state's opposition to offshore drilling, penalties against Sable Offshore and statements about SpaceX. NOAA called for corrective actions; the action was not an immediate decertification of the program. California Coastal Commission Executive Director Kate Huckelbridge disputed the federal intervention.",
+        "category": "government",
+        "title": "NOAA suspends new funding for California coastal management program",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-noaa-california-coastal-funding",
+        "geography": "United States; California",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2Bsays%2BCalifornia%2Bcoastal%2Bagency%2Bbiased%2Bagainst%2BSpaceX,%2Boil;%2Bsuspends%2Bfunding/27458165.html"
+          }
+        ]
+      },
+      {
+        "summary": "Ukrainian delegation head Rustem Umerov said Ukrainian, US and European officials held a weekly virtual meeting on advancing negotiations over Russia's war in Ukraine. Participants discussed documents concerning security guarantees and a postwar reconstruction plan. Umerov said positions on the future negotiating process had been agreed, while work on guarantees would continue. The announcement did not establish a peace agreement or finalized security guarantees.",
+        "category": "diplomacy",
+        "title": "Ukraine, US and European officials discuss negotiations and security guarantees",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-ukraine-us-europe-negotiators-meeting",
+        "geography": "Ukraine; United States; Europe",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Ukraine,%2BUS%2Band%2BEuropean%2Bnegotiators%2Bdiscuss%2Bfurther%2Bpeace%2Btalks,%2Bsecurity%2Bguarantees/27456685.html"
+          }
+        ]
+      },
+      {
+        "summary": "At a December 9 news conference, Secretary of State Marco Rubio criticized Ukrainian President Volodymyr Zelenskiy's remarks questioning whether the Trump administration wanted Ukraine to win the war against Russia. Rubio urged appreciation for US assistance. He also supported President Trump's threat to halt assistance to allies if Congress failed to avoid a government shutdown. These were statements about a conditional response, not an announcement that aid had been halted.",
+        "category": "diplomacy",
+        "title": "Rubio criticizes Zelenskiy and backs conditional threat to halt foreign assistance",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-rubio-ukraine-aid-statements",
+        "geography": "United States; Ukraine",
+        "sources": [
+          {
+            "name": "Reuters via Internazionale",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/top-us-diplomat-rubio-raps-ukraine-s-zelenskiy-for-ungrateful-comment-urges-gratitude"
+          },
+          {
+            "name": "BBC News via AOL",
+            "url": "https://www.aol.com/articles/rubio-calls-ukraines-zelensky-ungrateful-191021000.html"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the"
+          }
+        ]
+      },
+      {
+        "summary": "Nvidia filed its delayed quarterly Form 10-Q with the SEC, meeting its extended filing deadline. The disclosures included a reduction of CEO Jensen Huang's base salary to $1 and an ongoing review of certain Taiwan deliveries involving controlled products. The company said previously identified internal-control weaknesses had not caused misstatements in previously issued financial statements. The filing followed a board investigation into potential policy violations involving senior executives.",
+        "category": "business",
+        "title": "Nvidia files delayed quarterly report and discloses CEO salary reduction",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-nvidia-delayed-quarterly-filing",
+        "geography": "United States; Taiwan; Singapore",
+        "sources": [
+          {
+            "name": "Investing.com via StreetInsider",
+            "url": "https://www.streetinsider.com/Investing/Nvidia%2Bfiles%2Bdelayed%2B10-Q;%2BCEO%2BJensen%2BHuang%E2%80%99s%2Bbase%2Bsalary%2Breduced%2Bto%2B$1/27457774.html"
+          }
+        ]
+      },
+      {
+        "summary": "Broadcom reported fiscal fourth-quarter revenue of $35.4 billion, up 97% from a year earlier, including $22.3 billion in AI semiconductor revenue. It reported adjusted earnings of $3.91 per share and issued first-quarter fiscal 2027 revenue guidance of approximately $38.7 billion. The company also announced an 11% increase in its quarterly dividend to $0.72 per share and authorized up to $20 billion in share repurchases through December 31, 2027. The first-quarter figures are company forecasts, not realized results.",
+        "category": "business",
+        "title": "Broadcom reports fourth-quarter results and authorizes $20 billion buyback",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-broadcom-quarterly-results",
+        "geography": "United States; global",
+        "sources": [
+          {
+            "name": "Investing.com via StreetInsider",
+            "url": "https://www.streetinsider.com/General%2BNews/Broadcom%2Bsurges%2Bas%2BAI%2Bchip%2Bgrowth%2Bdrives%2Bstronger-than-expected%2Boutlook/27457439.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-09"
+  },
+  "metadata": {
+    "responseId": "resp_00e754f46538678c006b19df4d07e087d2869c6059db4362ce",
+    "requestId": "req_0d166c32a4d74304840cd0fd79006426",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 590,
+    "inputTokens": 58410,
+    "outputTokens": 2173,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-09",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 64284,
+    "attemptDurationMs": 64284,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
