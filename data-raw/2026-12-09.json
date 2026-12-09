@@ -159,13 +159,163 @@
         "request": {
           "fingerprint": "6293d79a85e57b63e60e973436eb73e53ac75bd117e2057db5fddef32d6a9163",
           "claimId": "83acb09b-2374-4d74-a4c5-3ce8e1cbd2ba",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-09T17:07:56.080Z",
           "responseId": "resp_06b4300b5f1fc620006b198af167bc87d296069c8bb785a424"
         },
-        "result": null,
-        "observedAt": "2026-12-09T17:07:56.000Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The Bank of Canada raised its policy interest rate by 25 basis points to 2.75%, its second consecutive increase. Governor Tiff Macklem said the move positioned monetary policy to manage risks from higher energy costs feeding into other prices. His statement dropped October's language indicating that further increases could be necessary.",
+                "category": "economy",
+                "title": "Bank of Canada raises policy rate to 2.75%",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-bank-of-canada-rate-increase",
+                "geography": "Canada",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Bank%2Bof%2BCanada%2Bhikes%2Brates%2C%2Bsays%2Bit%2Bis%2Bwell%2Bplaced%2Bto%2Bmanage%2Brisks/27455422.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Gadi Eisenkot's Yashar party announced a coalition agreement with United Torah Judaism, securing support for his proposed government ahead of a parliamentary confidence vote scheduled for December 10. The agreement did not itself remove Benjamin Netanyahu from office or install a new government.",
+                "category": "politics",
+                "title": "Eisenkot secures United Torah Judaism coalition agreement",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-israel-eisenkot-coalition-agreement",
+                "geography": "Israel",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Israel%27s%2BEisenkot%2Bseals%2Bcoalition%2Bdeal%2Bwith%2BUltra-Orthodox%2Bparty%2Bin%2Bmajor%2Bstep%2Btoward%2Bousting%2BNetanyahu/27454221.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The US Supreme Court heard arguments over the Trump administration's policy of deporting migrants to countries other than their own without offering an opportunity to demonstrate potential harms there. Conservative justices expressed skepticism toward the challenge, Reuters reported. The hearing concerned the administration's appeal of a lower-court ruling; it was not a final Supreme Court decision on the policy's legality.",
+                "category": "justice",
+                "title": "Supreme Court hears challenge to third-country deportation policy",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-supreme-court-third-country-deportations",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Supreme%2BCourt%2Bskeptical%2Btoward%2Bchallenge%2Bto%2BTrump%27s%2B%27third%2Bcountry%27%2Bdeportation%2Bpolicy/27453698.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Australia's eSafety Commissioner issued TikTok an A$364,000 infringement notice for allegedly failing to provide documents sought to assess compliance with the country's under-16 social media restrictions. The penalty concerns document production, not a finding that TikTok unlawfully maintained children's accounts. TikTok said it was working with the regulator to satisfy its document requirements.",
+                "category": "technology",
+                "title": "Australia issues TikTok infringement notice over compliance documents",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-australia-tiktok-document-penalty",
+                "geography": "Australia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Australia%2Bhits%2BTikTok%2Bwith%2Bfirst%2Bfine%2Bover%2Bsocial%2Bmedia%2Bban/27453716.html"
+                  },
+                  {
+                    "name": "ABC News",
+                    "url": "https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112"
+                  }
+                ]
+              },
+              {
+                "summary": "A storm overnight into December 9 killed at least 11 people in Paraguay, according to the Volunteer Fire Department's commander. Asuncion's mayor said more than 3,000 families were evacuated following flooding. President Pedro Alliana declared a 30-day emergency in the capital and five departments. The electricity utility reported widespread outages, while about 800,000 customers lacked drinking water.",
+                "category": "disaster",
+                "title": "Paraguay declares emergency after deadly storm and widespread outages",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-paraguay-storm-emergency",
+                "geography": "Paraguay",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Storm%2Bkills%2Bat%2Bleast%2B11%2Bin%2BParaguay%2C%2Bknocks%2Bout%2Bpower%2Bacross%2Bcountry/27454050.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Britain's Competition and Markets Authority opened an investigation into whether Meta restricted rival AI agents' access to WhatsApp in breach of competition law. The regulator said it was minded to impose interim measures but had not decided whether Meta broke the law or whether those measures would be imposed. Meta disputed the need for intervention.",
+                "category": "technology",
+                "title": "UK competition regulator investigates Meta's restrictions on WhatsApp AI rivals",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-uk-meta-whatsapp-ai-investigation",
+                "geography": "United Kingdom",
+                "sources": [
+                  {
+                    "name": "Competition and Markets Authority",
+                    "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Britain%2Bprobes%2BMeta%2Bover%2Baccess%2Bfor%2Brival%2BAI%2Bagents%2Bon%2BWhatsApp/27455587.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The American Academy of Pediatrics issued guidance recommending an early measles, mumps and rubella vaccine dose for infants aged 6 to 11 months who will travel domestically within the United States. The recommendation broadens early-dose travel guidance amid widespread measles outbreaks. It is guidance from the medical organization, not a newly enacted federal vaccination requirement.",
+                "category": "health",
+                "title": "US pediatricians recommend early measles vaccination for infants traveling domestically",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-aap-infant-measles-travel-guidance",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/US%2Bpediatricians%2Burge%2Bearly%2Bmeasles%2Bshots%2Bfor%2Bmore%2Binfants%2Bamid%2Bwidespread%2Boutbreaks/27455835.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Palestinian medics said an Israeli drone strike killed an eight-year-old girl and a 35-year-old man at the Halawa tent encampment in Jabalia on December 9. The Israeli military said it was unaware of the reported incident. Separately, heavy rain flooded shelters for displaced families in Gaza, including a makeshift camp in Khan Younis.",
+                "category": "conflict",
+                "title": "Medics report two killed in Gaza tent-camp strike as rain floods shelters",
+                "event_date": "2026-12-09",
+                "candidate_id": "2026-12-09-gaza-jabalia-strike-flooding",
+                "geography": "Gaza Strip",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Israeli%2Bairstrike%2Bkills%2Btwo%2Bin%2BGaza%2Bas%2Bheavy%2Brains%2Bsoak%2Btent%2Bencampments/27455229.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-09"
+          },
+          "metadata": {
+            "responseId": "resp_06b4300b5f1fc620006b198af167bc87d296069c8bb785a424",
+            "requestId": "req_5036bb6784dc4b8d9586479cd3878c08",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 874,
+            "inputTokens": 54796,
+            "outputTokens": 2864,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-09",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 82018,
+            "attemptDurationMs": 82018,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-09T17:07:56.000Z",
+        "capturedAt": "2026-12-09T17:09:18.099Z"
       }
     ],
     "sift": null
