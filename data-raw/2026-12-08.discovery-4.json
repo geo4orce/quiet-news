@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-08",
+  "batch": 4,
+  "captured_at": "2026-12-09T08:09:30.610Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Modexus Solutions announced on December 8 that Samsung Electronics agreed to acquire it for $267.35 per share in cash, valuing its equity at approximately $14.5 billion. Both boards approved the agreement. Completion remains subject to shareholder and regulatory approvals, including U.S. antitrust and national-security review. The thermal-management company would retain its existing management and Wisconsin headquarters after closing.",
+        "category": "business",
+        "title": "Samsung agrees to acquire Modexus Solutions for approximately $14.5 billion",
+        "event_date": "2026-12-08",
+        "candidate_id": "samsung-modexus-acquisition-agreement",
+        "geography": "United States; South Korea",
+        "sources": [
+          {
+            "name": "Modexus Solutions",
+            "url": "https://investors.modine.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx"
+          }
+        ]
+      },
+      {
+        "summary": "Rio Tinto announced an investment of $2.9 billion over nine years in the Apex project at its Kennecott copper operations in Utah, seeking to extend their life to at least 2041. The project includes an open-pit expansion, equipment, tailings capacity and water-management infrastructure. The company estimates additional production beyond its existing mine plan of 1 million tonnes of copper, plus gold, silver and other byproducts. Reuters identifies the announcement as Tuesday, December 8; the company's global release is dated December 9.",
+        "category": "business",
+        "title": "Rio Tinto announces $2.9 billion Kennecott mine expansion",
+        "event_date": "2026-12-08",
+        "candidate_id": "rio-tinto-kennecott-apex-investment",
+        "geography": "United States, Utah",
+        "sources": [
+          {
+            "name": "Rio Tinto",
+            "url": "https://www.riotinto.com/news/releases/2026/rio-tinto-invests-2-9-billion-to-extend-life-of-kennecott-copper-mine"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Rio%2BTinto%2Bplans%2B%242.9%2Bbillion%2Bextension%2Bof%2BUtah%2Bcopper%2Bmine%2Bthrough%2B2041/27452819.html"
+          }
+        ]
+      },
+      {
+        "summary": "The House Appropriations Committee released a December 8 proposal extending most government funding through March 19, 2027, with full-year military construction, veterans affairs and legislative branch appropriations. Late Tuesday, the Senate also released temporary spending legislation. Reuters reported that the Senate proposal included another $12.5 billion for air traffic control: $8 billion for a common automation platform, $3 billion for cloud computing and $1.5 billion for facilities. These remained proposals; neither release established passage or averted the shutdown scheduled to begin December 12 without further legislation.",
+        "category": "politics",
+        "title": "House and Senate release funding proposals; Senate measure includes FAA investment",
+        "event_date": "2026-12-08",
+        "candidate_id": "house-releases-march-2027-government-funding-proposal",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "House Committee on Appropriations",
+            "url": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2BHouse%2Btees%2Bup%2BWednesday%2Bvote%2Bto%2Bextend%2Bgovernment%2Bfunding%2Band%2Bavert%2Bshutdown%C2%A0/27450760.html"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Senate%2Breleases%2Btext%2Bof%2Btemporary%2Bspending%2Bbill%2Bto%2Bavert%2BDecember%2B12%2BUS%2Bgovernment%2Bshutdown/27452962.html"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Lawmakers%2Bpropose%2B%2412.5%2Bbillion%2Bin%2Bnew%2Bfunding%2Bfor%2BFAA%2Bair%2Btraffic%2Bcontrol/27452969.html"
+          }
+        ]
+      },
+      {
+        "summary": "The U.S. Senate rejected an effort on December 8 to advance a resolution disapproving President Donald Trump's civilian nuclear cooperation agreement with Saudi Arabia. The procedural motion failed 49–50. Republican senators Rand Paul, Susan Collins and John Kennedy joined all Democrats present in supporting advancement. The vote concerned an attempt to block the agreement; it was not a separate affirmative ratification of the deal.",
+        "category": "international",
+        "title": "Senate blocks advancement of resolution opposing Saudi nuclear agreement",
+        "event_date": "2026-12-08",
+        "candidate_id": "senate-saudi-nuclear-disapproval-motion-fails",
+        "geography": "United States; Saudi Arabia",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2BSenate%2Bnarrowly%2Brejects%2Bbid%2Bto%2Bstop%2BTrump%27s%2BSaudi%2Bnuclear%2Bdeal/27452778.html"
+          }
+        ]
+      },
+      {
+        "summary": "The Reserve Bank of New Zealand raised its official cash rate by 25 basis points to 3.0% at its December 9 local-time decision, during the evening of December 8 in New York. The bank signalled that further increases were likely as it sought to contain inflation pressures. That guidance did not constitute additional rate decisions.",
+        "category": "economy",
+        "title": "New Zealand central bank raises official cash rate to 3.0%",
+        "event_date": "2026-12-08",
+        "candidate_id": "rbnz-december-cash-rate-increase",
+        "geography": "New Zealand",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/New%2BZealand%2Bcentral%2Bbank%2Braises%2Bcash%2Brate%2C%2Bflags%2Bsteeper%2Bhiking%2Bpath/27452891.html"
+          }
+        ]
+      },
+      {
+        "summary": "China's National Bureau of Statistics released November inflation figures on December 9 local time, during December 8 in New York. Producer prices rose 5.3% from a year earlier, down from October's 5.7%, and fell 0.3% month on month. Consumer prices increased 0.6% annually and fell 0.2% monthly. Annual core consumer inflation, excluding food and energy, remained 0.8%.",
+        "category": "economy",
+        "title": "China releases November producer and consumer inflation figures",
+        "event_date": "2026-12-08",
+        "candidate_id": "china-november-inflation-release",
+        "geography": "China",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/China%27s%2Bproducer%2Bprice%2Binflation%2Beases%2Bin%2BNovember%2Bamid%2Blower%2Boil%2Bprices%2C%2Bsoft%2Bdemand/27452905.html"
+          }
+        ]
+      },
+      {
+        "summary": "Governor Kathy Hochul announced December 8 that National Guard coverage would expand to 35 additional New York City subway stations, bringing the total to 200. She also directed training for 300 additional Guard members to permit a further increase if needed. Police said they had added 100 transit officers since the killing of Jie Cai Liang, who was attacked November 25 and died December 4. The new development was the security announcement, not the earlier assault or death.",
+        "category": "public safety",
+        "title": "New York announces expanded National Guard subway coverage",
+        "event_date": "2026-12-08",
+        "candidate_id": "new-york-subway-security-expansion",
+        "geography": "United States, New York City",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/New%2BYork%2Bboosts%2BNational%2BGuard%2C%2Bpolice%2Bpresence%2Bon%2Bsubway%2Bafter%2Bteens%2Bcharged%2Bin%2Bkilling/27452817.html"
+          }
+        ]
+      },
+      {
+        "summary": "Megaport said December 9 Australian time, during December 8 in New York, that five physical servers were compromised in a cybersecurity incident involving access to 20 servers on its Latitude.sh computing platform. A back-office database containing limited customer information also appeared to have been accessed. Its review remained ongoing, and known affected customers had been notified. The company said its separate core network infrastructure remained unaffected.",
+        "category": "cybersecurity",
+        "title": "Megaport reports compromised Latitude.sh servers and possible customer-data access",
+        "event_date": "2026-12-08",
+        "candidate_id": "megaport-latitude-server-compromise-disclosure",
+        "geography": "Australia; international",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Australia%27s%2BMegaport%2Bsays%2B5%2Bof%2B20%2Bservers%2Bcompromised%2Bin%2Bcybersecurity%2Bincident/27452808.html"
+          }
+        ]
+      },
+      {
+        "summary": "Representative Alexandria Ocasio-Cortez announced December 8 that she would run for New York's U.S. Senate seat in 2028 to succeed retiring Senator Chuck Schumer rather than enter that year's presidential race. In an Instagram Live appearance Tuesday night, she said the campaign had raised more than $2 million and recruited 9,000 volunteers in its first 12 hours. Those campaign figures were her reported totals, not independently audited results.",
+        "category": "politics",
+        "title": "Ocasio-Cortez announces Senate campaign and reports initial fundraising",
+        "event_date": "2026-12-08",
+        "candidate_id": "ocasio-cortez-announces-2028-senate-campaign",
+        "geography": "United States, New York",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-08"
+  },
+  "metadata": {
+    "responseId": "resp_0dc1f561bf09ad80006b190c50860887d2ad3c9fd286973ed2",
+    "requestId": "req_5cc28d8bb36b48f299e879850757bb78",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1857,
+    "inputTokens": 82438,
+    "outputTokens": 4477,
+    "webSearchCalls": 9,
+    "stage": "discovery",
+    "targetDate": "2026-12-08",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 110646,
+    "attemptDurationMs": 110646,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
