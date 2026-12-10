@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-09",
+  "batch": 4,
+  "captured_at": "2026-12-10T08:08:55.079Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The US House voted 296–126 to pass legislation that would prohibit lawmakers, presidents, vice presidents and Supreme Court justices from buying stocks. Senate passage and presidential approval remained pending. Some Democrats opposed the measure on the grounds that it contained loopholes and favored broader restrictions.",
+        "category": "politics",
+        "title": "US House passes bill restricting stock purchases by senior government officials",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-house-officials-stock-purchase-bill",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2BHouse%2Bpasses%2Bban%2Bon%2Bgovernment%2Bofficials%2Bbuying%2Bstocks/27458290.html"
+          }
+        ]
+      },
+      {
+        "summary": "The US Senate failed to advance a year-end funding package when a procedural vote fell short of the required 60 votes. The package would fund federal agencies through March 19 and incorporate legislation on defense, agriculture and other subjects. Earlier December 9, the House voted 344–74 for a separate funding extension through March 19, 2027. Neither action established an enacted funding extension; the shutdown deadline remained late December 11.",
+        "category": "government",
+        "title": "Senate funding package fails to advance after House approves separate extension",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-congress-government-funding-votes",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2BSenate%2Bfails%2Bto%2Badvance%2Bits%2Bown%2Bgovernment%2Bfunding%2Bbill%2Bto%2Bavert%2Ba%2Bshutdown/27458276.html"
+          },
+          {
+            "name": "Reuters via GV Wire",
+            "url": "https://gvwire.com/2026/12/09/us-house-votes-to-avert-shutdown-as-senate-struggles-to-align-on-a-strategy/"
+          }
+        ]
+      },
+      {
+        "summary": "Brazil's Senate approved legislation imposing a levy of up to 3% on gross Brazilian revenue from streaming and app-based television services, and up to 0.8% on video-sharing services. The bill would also require platforms to gradually increase their share of local content. Having previously passed the lower house, it went to President Luiz Inacio Lula da Silva for signature; the vote did not itself bring the proposed requirements into force.",
+        "category": "economy",
+        "title": "Brazilian Congress approves streaming tax bill and sends it to president",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-brazil-streaming-tax-bill",
+        "geography": "Brazil",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Brazils%2BCongress%2Bpasses%2Bnew%2Btax%2Bon%2Baudiovisual%2Bstreaming%2Bfirms/27458288.html"
+          }
+        ]
+      },
+      {
+        "summary": "Broadcom reported fiscal fourth-quarter revenue of $35.4 billion, up 97% from a year earlier, including $22.3 billion in AI semiconductor revenue. Adjusted earnings were $3.91 per share. The company forecast first-quarter fiscal 2027 revenue of approximately $38.7 billion, increased its quarterly dividend by 11% to $0.72 per share, and authorized up to $20 billion in share repurchases through December 31, 2027. The revenue outlook is a forecast, and the authorization does not obligate Broadcom to repurchase shares.",
+        "category": "business",
+        "title": "Broadcom reports fourth-quarter results and authorizes $20 billion buyback",
+        "event_date": "2026-12-09",
+        "candidate_id": "2026-12-09-broadcom-quarterly-results",
+        "geography": "United States; global",
+        "sources": [
+          {
+            "name": "Broadcom earnings release filed with the SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+          },
+          {
+            "name": "Broadcom Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+          },
+          {
+            "name": "Investing.com via StreetInsider",
+            "url": "https://www.streetinsider.com/General%2BNews/Broadcom%2Bsurges%2Bas%2BAI%2Bchip%2Bgrowth%2Bdrives%2Bstronger-than-expected%2Boutlook/27457439.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-09"
+  },
+  "metadata": {
+    "responseId": "resp_0c7ef5e779a8176b006b1a5ddb006c87d2bd65acbbf05e2575",
+    "requestId": "req_ce4314feed134d54a8d025aa6904d0d6",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1084,
+    "inputTokens": 59365,
+    "outputTokens": 2290,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-09",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 64550,
+    "attemptDurationMs": 64550,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
