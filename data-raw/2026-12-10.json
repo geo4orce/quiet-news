@@ -249,13 +249,107 @@
         "request": {
           "fingerprint": "0f4d8f0348830636e9c21200bc41dded74e0851ae2bd83c2561ed6b43fcb08de",
           "claimId": "0a0e0409-1afd-4a8a-89b0-d8ebac139464",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-10T17:07:45.460Z",
           "responseId": "resp_05cc7ecf9e2738c0006b1adc65927887d28dc5ef0aac6d4671"
         },
-        "result": null,
-        "observedAt": "2026-12-10T17:07:45.393Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The Bureau of Labor Statistics released November inflation figures at 8:30 a.m. Eastern on December 10. Consumer prices fell 0.1% on a seasonally adjusted monthly basis and were 3.7% higher than a year earlier. Gasoline prices fell 8.6%, driving the monthly decline, while food prices increased 0.5%. Excluding food and energy, prices rose 0.2% for the month and 2.9% over the year.",
+                "category": "economy",
+                "title": "US November consumer prices fall 0.1%; annual inflation is 3.7%",
+                "event_date": "2026-12-10",
+                "candidate_id": "us-november-2026-cpi-release",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Bureau of Labor Statistics",
+                    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+                  }
+                ]
+              },
+              {
+                "summary": "Ukraine's parliament passed the 2027 budget on December 10 by 254 votes, with 30 against and 14 abstentions. Finance Minister Sergii Marchenko said defence spending would reach 4.9 trillion hryvnias, representing 43.5% of GDP and 67% of total state spending. Opposition lawmakers criticised spending priorities, transparency and provisions for military salaries. The development is parliamentary passage, not confirmation of presidential signature or entry into force.",
+                "category": "government",
+                "title": "Ukraine parliament passes 2027 budget allocating record share of GDP to defence",
+                "event_date": "2026-12-10",
+                "candidate_id": "ukraine-parliament-2027-budget-passage",
+                "geography": "Ukraine",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Ukraine%2Bparliament%2Bpasses%2B2027%2Bbudget%2Bwith%2Brecord%2Bdefence%2Bspending/27460169.html"
+                  }
+                ]
+              },
+              {
+                "summary": "A spokesperson for European Council President Antonio Costa said discussions on the EU's 2028–2034 budget were postponed from December 17–18 to the second half of January. The December 10 announcement followed Spanish caretaker Prime Minister Pedro Sanchez's statement that he could not agree a deal after his election loss. An EU official said a linked decision on financing for Ukraine, including a proposed €45 billion loan for 2027, would also be postponed. Neither financing nor the long-term budget was approved.",
+                "category": "government",
+                "title": "EU postpones long-term budget and linked Ukraine-financing talks until January",
+                "event_date": "2026-12-10",
+                "candidate_id": "eu-budget-ukraine-financing-talks-postponed",
+                "geography": "European Union; Ukraine",
+                "sources": [
+                  {
+                    "name": "Reuters via AOL",
+                    "url": "https://www.aol.co.uk/articles/eu-postpones-clash-over-2028-124400000.html"
+                  }
+                ]
+              },
+              {
+                "summary": "In statements released for the Federal Reserve's December 10 board meeting, Chair Kevin Warsh said he would support two final bank-capital rules covering implementation of Basel III elements and recalibration of the surcharge for the largest banks. Vice Chair Philip Jefferson said he would vote against the rules, citing concerns about their combined effects alongside other recent regulatory changes. These statements establish officials' positions on rules before the board, not the outcome of its vote or an effective date.",
+                "category": "financial-regulation",
+                "title": "Fed officials publish opposing positions on bank-capital rules before board consideration",
+                "event_date": "2026-12-10",
+                "candidate_id": "fed-bank-capital-rules-board-statements",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Federal Reserve — Chair Warsh statement",
+                    "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/warsh-statement-20261210.pdf"
+                  },
+                  {
+                    "name": "Federal Reserve — Vice Chair Jefferson statement",
+                    "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/jefferson-statement-20261210.pdf"
+                  },
+                  {
+                    "name": "Federal Reserve — Board meeting materials",
+                    "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-10"
+          },
+          "metadata": {
+            "responseId": "resp_05cc7ecf9e2738c0006b1adc65927887d28dc5ef0aac6d4671",
+            "requestId": "req_51f3875b836843668812fb15de3adec4",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1260,
+            "inputTokens": 57990,
+            "outputTokens": 2096,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-10",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 79896,
+            "attemptDurationMs": 79896,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-10T17:07:45.393Z",
+        "capturedAt": "2026-12-10T17:09:05.357Z"
       }
     ],
     "sift": null
