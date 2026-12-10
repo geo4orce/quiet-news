@@ -582,6 +582,25 @@
         "capturedAt": "2026-12-10T08:08:55.079Z"
       }
     ],
-    "sift": null
+    "sift": {
+      "inputFingerprint": "12682970c17ea27d81d722cd84c8ced89e98f5154d6392c554b85356f9deb8d2",
+      "priorStories": [],
+      "coverage": {
+        "status": "complete",
+        "successfulBatches": 4,
+        "expectedBatches": 4,
+        "coveredThroughHour": 24,
+        "missingIntervals": []
+      },
+      "request": {
+        "fingerprint": "bda570727667070603d22d781e1759a53e4db17fd263765b0dda3c497258660f",
+        "claimId": "a52a6143-465a-40f9-80c6-843c78b991b2",
+        "status": "submitting",
+        "attempts": 1,
+        "startedAt": "2026-12-10T09:07:50.088Z",
+        "responseId": null
+      },
+      "result": null
+    }
   }
 }
