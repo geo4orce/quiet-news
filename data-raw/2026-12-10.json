@@ -350,6 +350,52 @@
         },
         "observedAt": "2026-12-10T17:07:45.393Z",
         "capturedAt": "2026-12-10T17:09:05.357Z"
+      },
+      {
+        "slot": 18,
+        "fromHour": 12,
+        "priorStories": [
+          {
+            "headline": "Federal Reserve raises benchmark rate to 4%–4.25%",
+            "body": "The Federal Reserve raised its benchmark federal funds target range by a quarter percentage point, to 4%–4.25%. All 12 voting members supported the increase.\n\nThe central bank said inflation remained elevated while economic activity was expanding at a strong pace. Its benchmark rate influences borrowing costs across the economy.",
+            "sources": [
+              {
+                "name": "Federal Reserve",
+                "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+              }
+            ]
+          },
+          {
+            "headline": "Pediatricians advise early measles shots for infant travelers",
+            "body": "The American Academy of Pediatrics now recommends an early measles, mumps and rubella vaccine dose for infants ages 6 to 11 months who will travel within the United States. The organization broadened its early-dose travel guidance amid widespread measles outbreaks.\n\nThe recommendation is medical guidance for families and clinicians, not a new federal vaccination requirement.",
+            "sources": [
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/US%2Bpediatricians%2Burge%2Bearly%2Bmeasles%2Bshots%2Bfor%2Bmore%2Binfants%2Bamid%2Bwidespread%2Boutbreaks/27455835.html"
+              }
+            ]
+          },
+          {
+            "headline": "Paraguay storm kills at least 11, disrupts utilities",
+            "body": "A storm overnight into December 9 killed at least 11 people in Paraguay, according to the Volunteer Fire Department’s commander. Asuncion’s mayor said more than 3,000 families were evacuated following flooding.\n\nAbout 800,000 customers lacked drinking water, and the electricity utility reported widespread outages. President Pedro Alliana declared a 30-day emergency in the capital and five departments.",
+            "sources": [
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/Storm%2Bkills%2Bat%2Bleast%2B11%2Bin%2BParaguay%2C%2Bknocks%2Bout%2Bpower%2Bacross%2Bcountry/27454050.html"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "3550a66f2424902a9d377c33ada8136df14e6847e1b31c3b8face94e5e4b8d42",
+          "claimId": "ea6aae08-5999-4bb4-a711-5677191974f0",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-10T23:07:48.409Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-10T23:07:48.323Z"
       }
     ],
     "sift": null
