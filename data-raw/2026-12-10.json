@@ -43,13 +43,173 @@
         "request": {
           "fingerprint": "b789a8feed82f0fce6b6a715c46547d618dd628723b1f985d289e2c0f7138536",
           "claimId": "a213f5c9-70b0-4717-84bb-c41911b67395",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-10T11:07:54.354Z",
           "responseId": "resp_0d470b9de61542c0006b1a880e8cd887d2bfe6f0fcf714ed41"
         },
-        "result": null,
-        "observedAt": "2026-12-10T11:07:54.270Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "South Korea's military said North Korea launched multiple short-range ballistic missiles from near Pyongyang at about 07:00 UTC on December 10. Seoul's defence ministry said the missiles flew more than 900 kilometres. The launch followed a separate launch on December 9; South Korea said it heightened surveillance and shared intelligence with the United States and Japan.",
+                "category": "international-security",
+                "title": "North Korea launches ballistic missiles for second consecutive day",
+                "event_date": "2026-12-10",
+                "candidate_id": "north-korea-second-day-missile-launches",
+                "geography": "North Korea; South Korea; Japan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/North%2BKorea%2Bfires%2Bshort-range%2Bballistic%2Bmissiles%2Bfor%2Ba%2Bsecond%2Bstraight%2Bday%2C%2BSeoul%2Bsays/27458536.html"
+                  }
+                ]
+              },
+              {
+                "summary": "South Korea's parliament voted on December 10 to impeach Supreme Court Chief Justice Jo Hee-de, triggering a Constitutional Court trial. The ruling Democratic Party and four allied parties supported the motion, which alleged misuse of judicial administrative powers and irregularities in politically sensitive cases. Opposition politicians and members of the judiciary opposed the move. The parliamentary vote is not a final Constitutional Court decision removing him.",
+                "category": "government",
+                "title": "South Korean parliament impeaches Supreme Court chief justice",
+                "event_date": "2026-12-10",
+                "candidate_id": "south-korea-chief-justice-impeachment",
+                "geography": "South Korea",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/South%2BKorea%2Bparliament%2Bimpeaches%2Bchief%2Bjustice%2Bover%2Bmartial%2Blaw%2Bcases/27458700.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Medics and local authorities said four Palestinians, including a 14-year-old child, died on December 10 in separate wall and building collapses during heavy rain and strong winds in Gaza City. Gaza's civil defence service reported at least 40 people injured in storm-related incidents. Flooding also affected tents sheltering displaced families.",
+                "category": "disasters",
+                "title": "Gaza rainstorm kills four as damaged structures collapse",
+                "event_date": "2026-12-10",
+                "candidate_id": "gaza-rainstorm-building-collapse-deaths",
+                "geography": "Gaza Strip",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Rainstorm%2Bkills%2Bthree%2C%2Bincluding%2Ba%2Bchild%2C%2Bin%2BGaza%2Bas%2Bfloods%2Bwash%2Baway%2Btents%2Bof%2Bdisplaced%2Bfamilies/27458772.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Changi Airport disclosed on December 10 that it was investigating unauthorised access to flight-booking personal data, including passport information belonging to about 1.7 million passengers. The airport said no critical systems were affected, flight operations continued normally, and no credit-card or banking details were compromised. The target-day development is the disclosure, not the date of the intrusion.",
+                "category": "cybersecurity",
+                "title": "Changi Airport discloses passenger-data breach affecting about 1.7 million",
+                "event_date": "2026-12-10",
+                "candidate_id": "changi-airport-passenger-data-breach-disclosure",
+                "geography": "Singapore",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Singapore%27s%2BChangi%2BAirport%2Bsays%2Bdata%2Bof%2B1.7%2Bmillion%2Bpassengers%2Bstolen%2Bin%2Bcyberattack/27458833.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The Court of Justice of the European Union dismissed Meta's appeals on December 10 against European Commission requests for internal documents in two Facebook competition investigations. The court upheld the requests while explaining that investigative powers remain subject to relevance, necessity and privacy safeguards. The judgments concern information-gathering powers, not a new antitrust fine.",
+                "category": "law",
+                "title": "EU court upholds Commission information requests challenged by Meta",
+                "event_date": "2026-12-10",
+                "candidate_id": "eu-court-meta-antitrust-information-requests",
+                "geography": "European Union",
+                "sources": [
+                  {
+                    "name": "Court of Justice of the European Union",
+                    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260178en.pdf"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Meta%2Bloses%2Bfight%2Bin%2BEU%2Bdata%2Bdispute%2C%2Bcourt%2Bconfirms%2BEU%2Bregulatory%2Bpower/27458647.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The European Commission proposed the European Product Act on December 10 to strengthen controls against unsafe and non-compliant goods, including online purchases. The proposal would harmonise product rules, introduce digital product passports and strengthen sellers' and platforms' responsibilities. It is a legislative proposal, not an enacted or effective change.",
+                "category": "consumer-protection",
+                "title": "European Commission proposes product-safety overhaul covering online goods",
+                "event_date": "2026-12-10",
+                "candidate_id": "eu-european-product-act-proposal",
+                "geography": "European Union",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/EU%2Bproposes%2Bproduct%2Bact%2Bto%2Bblock%2Bunsafe%2Bgoods%2Bonline/27458683.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The UN-backed Integrated Food Security Phase Classification said on December 10 that eight areas of South Sudan faced a risk of famine during April–July 2027. It confirmed activation of a Famine Review Committee to assess conditions, particularly in Nyirol County. An agriculture ministry official said the government respected the IPC process and the committee's independent work. This was a risk assessment and review announcement, not a declaration that famine had occurred.",
+                "category": "humanitarian",
+                "title": "IPC warns of famine risk in eight South Sudan areas and activates review",
+                "event_date": "2026-12-10",
+                "candidate_id": "south-sudan-ipc-famine-risk-review",
+                "geography": "South Sudan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Hunger%2Bmonitor%2Bsays%2Beight%2Bareas%2Bin%2BSouth%2BSudan%2Bface%2Brisk%2Bof%2Bfamine%2Bin%2BApril-July%2B2027/27458753.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Representative Jamie Raskin said in a December 10 letter to FBI Director Kash Patel that a previously reported ShinyHunters intrusion exposed data on more than 100,000 people, including security-clearance investigation materials concerning White House employees, judges and congressional staff. Raskin said the eventual total could be higher. The FBI did not immediately respond to Reuters. The new development is Raskin's disclosure about the earlier intrusion.",
+                "category": "cybersecurity",
+                "title": "Raskin says earlier FBI breach exposed records on more than 100,000 people",
+                "event_date": "2026-12-10",
+                "candidate_id": "raskin-fbi-breach-scope-disclosure",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/ShinyHunters%27%2BFBI%2Bhack%2Bhit%2Bmore%2Bthan%2B100%2C000%2Bpeople%2C%2Bincluding%2Bjudges%2C%2BWhite%2BHouse%2Bstaff%2C%2Blawmaker%2Bsays/27458774.html"
+                  }
+                ]
+              },
+              {
+                "summary": "A Russian court sentenced investigative journalist Oleg Roldugin to five years and 10 months in prison on December 10 after finding him guilty of illegally using personal data, according to a Novaya Gazeta spokesperson. The spokesperson condemned the sentence and said Roldugin would appeal.",
+                "category": "law",
+                "title": "Russian journalist Oleg Roldugin sentenced to nearly six years in prison",
+                "event_date": "2026-12-10",
+                "candidate_id": "russia-oleg-roldugin-prison-sentence",
+                "geography": "Russia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Russian%2Binvestigative%2Bjournalist%2Bsentenced%2Bto%2B5%2Byears%2Band%2B10%2Bmonths%2Bin%2Bprison/27458770.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-10"
+          },
+          "metadata": {
+            "responseId": "resp_0d470b9de61542c0006b1a880e8cd887d2bfe6f0fcf714ed41",
+            "requestId": "req_8bb92c6359304638a137dc67c725019b",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 557,
+            "inputTokens": 52581,
+            "outputTokens": 2830,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-10",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 69822,
+            "attemptDurationMs": 69822,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-10T11:07:54.270Z",
+        "capturedAt": "2026-12-10T11:09:04.177Z"
       }
     ],
     "sift": null
