@@ -11,11 +11,12 @@
       "completed_at": "2026-12-10T09:09:12.688Z"
     },
     "f7fff85d4b33125054305feb3bf68ea4c6c4ff9d5dd6f43c8adb62be8ce4e9e1": {
-      "status": "claimed",
+      "status": "completed",
       "claimed_at": "2026-12-10T09:09:15.263Z",
       "model": "gpt-image-2.6-sunburst",
       "quality": "medium",
-      "prompt_version": "quiet-illustration-v1"
+      "prompt_version": "quiet-illustration-v1",
+      "completed_at": "2026-12-10T09:09:35.155Z"
     }
   }
 }
