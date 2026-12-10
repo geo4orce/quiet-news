@@ -595,10 +595,10 @@
       "request": {
         "fingerprint": "bda570727667070603d22d781e1759a53e4db17fd263765b0dda3c497258660f",
         "claimId": "a52a6143-465a-40f9-80c6-843c78b991b2",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-10T09:07:50.088Z",
-        "responseId": null
+        "responseId": "resp_0cb3f6a43fc13791006b1a6bea75ec87d296031fec113785e4"
       },
       "result": null
     }
