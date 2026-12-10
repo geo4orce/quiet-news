@@ -475,10 +475,10 @@
         "request": {
           "fingerprint": "a9cf0ffb506e01c27f5d05cdbe8ffcac373451c7873508de0808e7ce6015704b",
           "claimId": "734fb84f-7227-46dd-b55d-ece24de12c2f",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-10T08:07:50.528Z",
-          "responseId": null
+          "responseId": "resp_0c7ef5e779a8176b006b1a5ddb006c87d2bd65acbbf05e2575"
         },
         "result": null,
         "observedAt": "2026-12-10T08:07:50.422Z"
