@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-10",
+  "batch": 3,
+  "captured_at": "2026-12-10T23:08:54.337Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "US regulators finalized revised bank-capital rules on December 10. The Federal Reserve estimated that the rules, together with changes to annual stress tests, would reduce capital requirements for the largest Wall Street banks by about 4.1%. The Fed board approved the overhaul with three governors dissenting: Michael Barr, Lisa Cook and Philip Jefferson. The rules are scheduled to take effect January 1, 2028; they did not immediately change effective requirements.",
+        "category": "financial-regulation",
+        "title": "Fed finalizes bank-capital overhaul with three governors dissenting",
+        "event_date": "2026-12-10",
+        "candidate_id": "fed-bank-capital-rules-board-statements",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Federal Reserve — final rules announcement",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+          },
+          {
+            "name": "Federal Reserve — Board meeting materials",
+            "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Bbanks%2Bset%2Bto%2Bwin%2Bcapital%2Brelief%2Bas%2BFed%2Bfinalizes%2Boverhaul/27459114.html"
+          }
+        ]
+      },
+      {
+        "summary": "Gadi Eisenkot became Israel's prime minister on December 10 after the Knesset approved his minority government by 58 votes to 50, with 11 abstentions. He was sworn in following the vote, replacing Benjamin Netanyahu. Eisenkot's coalition spans right-wing, centrist, left-wing and religious parties and received support from Arab lawmakers outside the coalition.",
+        "category": "government",
+        "title": "Eisenkot replaces Netanyahu after winning Israeli parliamentary confidence vote",
+        "event_date": "2026-12-10",
+        "candidate_id": "israel-eisenkot-government-confidence-vote",
+        "geography": "Israel",
+        "sources": [
+          {
+            "name": "Reuters via Arab News",
+            "url": "https://www.arabnews.com/middle-east/eisenkot-ousts-netanyahu-to-take-power-in-israel-with-fragile-new-government-3016025"
+          }
+        ]
+      },
+      {
+        "summary": "The US House of Representatives narrowly backed a resolution on December 10 seeking to stop the Iran war unless Congress authorizes hostilities, Reuters reported. The reported development is House passage; it does not establish that the resolution became law or that military operations ended.",
+        "category": "government",
+        "title": "US House backs resolution seeking to end unauthorized Iran hostilities",
+        "event_date": "2026-12-10",
+        "candidate_id": "us-house-iran-war-resolution-passage",
+        "geography": "United States; Iran",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2BHouse%2Bbacks%2Bresolution%2Bseeking%2Bto%2Bend%2BIran%2Bwar/27463762.html"
+          }
+        ]
+      },
+      {
+        "summary": "Lebanon canceled its December 10 Cabinet session after Hezbollah supporters blocked roads to the government palace and prevented some ministers from arriving. Prime Minister Nawaf Salam said the postponed meeting was intended to discuss electricity-sector assistance and government reforms.",
+        "category": "government",
+        "title": "Lebanon postpones Cabinet meeting after protesters block ministers' access",
+        "event_date": "2026-12-10",
+        "candidate_id": "lebanon-cabinet-session-blocked-protests",
+        "geography": "Lebanon",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-parliament-1c3b9f1c064a12c1201854726bd83789"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-10"
+  },
+  "metadata": {
+    "responseId": "resp_0e3d5789402cc4ef006b1b30c9b61c87d2a29a2b0c3a733946",
+    "requestId": "req_5d8482995a274ecf907055a9b2da6e45",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 920,
+    "inputTokens": 58810,
+    "outputTokens": 1711,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-10",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 65927,
+    "attemptDurationMs": 65927,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
