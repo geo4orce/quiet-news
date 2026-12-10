@@ -595,12 +595,161 @@
       "request": {
         "fingerprint": "bda570727667070603d22d781e1759a53e4db17fd263765b0dda3c497258660f",
         "claimId": "a52a6143-465a-40f9-80c6-843c78b991b2",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-10T09:07:50.088Z",
         "responseId": "resp_0cb3f6a43fc13791006b1a6bea75ec87d296031fec113785e4"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "2026-12-09-australia-tiktok-document-penalty",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "2026-12-09-bank-of-canada-rate-increase",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-brazil-streaming-tax-bill",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-broadcom-quarterly-results",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-congress-government-funding-votes",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-france-growth-forecasts",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-gaza-jabalia-strike-flooding",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-house-chinese-car-ban-bill",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-house-officials-stock-purchase-bill",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-israel-eisenkot-coalition-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-meta-eu-advertising-ruling",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "2026-12-09-noaa-california-coastal-funding",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-north-korea-missile-launches",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "2026-12-09-nvidia-delayed-quarterly-filing",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-rubio-ukraine-aid-statements",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-spotify-workforce-restructuring",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "2026-12-09-supreme-court-third-country-deportations",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-switzerland-chiesa-election",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "2026-12-09-uk-iran-ambassador-summons",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-uk-meta-whatsapp-ai-investigation",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "2026-12-09-ukraine-us-europe-negotiators-meeting",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "2026-12-09-vietnam-us-trade-talks",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": [
+            {
+              "body": "The Federal Reserve raised its benchmark federal funds target range by a quarter percentage point, to 4%–4.25%. All 12 voting members supported the increase.\n\nThe central bank said inflation remained elevated while economic activity was expanding at a strong pace. Its benchmark rate influences borrowing costs across the economy.",
+              "candidate_id": "2026-12-09-federal-reserve-rate-increase",
+              "headline": "Federal Reserve raises benchmark rate to 4%–4.25%",
+              "sources": [
+                {
+                  "name": "Federal Reserve",
+                  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+                }
+              ]
+            },
+            {
+              "body": "The American Academy of Pediatrics now recommends an early measles, mumps and rubella vaccine dose for infants ages 6 to 11 months who will travel within the United States. The organization broadened its early-dose travel guidance amid widespread measles outbreaks.\n\nThe recommendation is medical guidance for families and clinicians, not a new federal vaccination requirement.",
+              "candidate_id": "2026-12-09-aap-infant-measles-travel-guidance",
+              "headline": "Pediatricians advise early measles shots for infant travelers",
+              "sources": [
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://www.streetinsider.com/Reuters/US%2Bpediatricians%2Burge%2Bearly%2Bmeasles%2Bshots%2Bfor%2Bmore%2Binfants%2Bamid%2Bwidespread%2Boutbreaks/27455835.html"
+                }
+              ]
+            },
+            {
+              "body": "A storm overnight into December 9 killed at least 11 people in Paraguay, according to the Volunteer Fire Department’s commander. Asuncion’s mayor said more than 3,000 families were evacuated following flooding.\n\nAbout 800,000 customers lacked drinking water, and the electricity utility reported widespread outages. President Pedro Alliana declared a 30-day emergency in the capital and five departments.",
+              "candidate_id": "2026-12-09-paraguay-storm-emergency",
+              "headline": "Paraguay storm kills at least 11, disrupts utilities",
+              "sources": [
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://www.streetinsider.com/Reuters/Storm%2Bkills%2Bat%2Bleast%2B11%2Bin%2BParaguay%2C%2Bknocks%2Bout%2Bpower%2Bacross%2Bcountry/27454050.html"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_0cb3f6a43fc13791006b1a6bea75ec87d296031fec113785e4",
+          "requestId": "req_ffcd22d33adc44f8bec41c56f4270364",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 1552,
+          "inputTokens": 6272,
+          "outputTokens": 2941,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-09",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 58966,
+          "attemptDurationMs": 58966,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
