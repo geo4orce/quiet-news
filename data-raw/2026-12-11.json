@@ -309,13 +309,173 @@
         "request": {
           "fingerprint": "5ec6c15273ce76fd2944f3b617f1abc6e44598d3f147155caef5cf18839bff2a",
           "claimId": "aee95a73-20fd-471d-8128-ace7744f0b56",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-11T23:07:50.184Z",
           "responseId": "resp_067aa33766dda595006b1c8249fa6887d2a5acc1458f7a43a5"
         },
-        "result": null,
-        "observedAt": "2026-12-11T23:07:50.109Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The US Commerce Department announced that it had opened a Section 232 national-security investigation into imports of batteries, high-performance energy-storage systems and related components. The investigation covers components including anodes, cathodes, electrolytes and battery cells, and could provide a basis for additional tariffs; the announcement did not itself impose tariffs.",
+                "category": "trade",
+                "title": "US opens national-security investigation into battery imports",
+                "event_date": "2026-12-11",
+                "candidate_id": "us-battery-import-security-investigation-2026-12-11",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/US%2Bopens%2Btariff%2Bprobes%2Binto%2Bimported%2Bbatteries,%2Bstorage%2Bsystems/27468207.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The Securities and Exchange Commission proposed changes to securities-lending and short-position disclosure rules adopted in 2023. The proposals would narrow securities-loan reporting requirements, require public dissemination of aggregated rather than individual loan data, and streamline short-position reporting. The changes remain proposals, not final rules.",
+                "category": "regulation",
+                "title": "SEC proposes changes to securities-lending and short-selling disclosures",
+                "event_date": "2026-12-11",
+                "candidate_id": "sec-short-selling-disclosure-proposals-2026-12-11",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Securities and Exchange Commission",
+                    "url": "https://www.sec.gov/files/34-107136-fact-sheet.pdf"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Bregulator%2Brolls%2Bout%2Bchanges%2Bto%2Bpost-GameStop%2Bshort-selling%2Bdisclosure%2Brules/27468098.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Justice Elena Kagan issued an administrative stay pausing a lower-court ruling against the Trump administration's termination of Temporary Protected Status for approximately 600,000 Venezuelans. The temporary order preserves the existing situation while the Supreme Court considers whether to grant a longer stay; it is not a final ruling on the merits. Kagan requested a response from the challengers by December 18.",
+                "category": "justice",
+                "title": "Supreme Court temporarily pauses ruling restoring Venezuelan deportation protections",
+                "event_date": "2026-12-11",
+                "candidate_id": "supreme-court-venezuela-tps-administrative-stay-2026-12-11",
+                "geography": "United States; Venezuela",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Supreme%2BCourt%2Bmaintains%2BTrump%2Bdecision%2Bto%2Bend%2BVenezuelan%2Bdeportation%2Bprotections,%2Bfor%2Bnow/27467497.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The US Supreme Court agreed to hear Justice Department appeals concerning the appointments of John Sarcone in New York and Sigal Chattah in Nevada as acting US attorneys. Lower courts had found their appointments unlawful. The decision to hear the appeals does not resolve whether the appointments were valid.",
+                "category": "justice",
+                "title": "Supreme Court takes up disputes over acting US attorney appointments",
+                "event_date": "2026-12-11",
+                "candidate_id": "supreme-court-acting-us-attorney-appointments-2026-12-11",
+                "geography": "United States; New York; Nevada",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Supreme%2BCourt%2Bto%2Bweigh%2BTrump%2Bbid%2Bto%2Bkeep%2Ballies%2Bas%2Btop%2Bfederal%2Bprosecutors/27467061.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The Centers for Disease Control and Prevention updated its reported measles death count to 17, matching state health department reports, Reuters reported. The agency had increased its count from 12 to 13 on December 10. The December 11 development is a revision to the reported total, not evidence that the additional deaths occurred that day.",
+                "category": "health",
+                "title": "CDC revises reported measles death count to 17",
+                "event_date": "2026-12-11",
+                "candidate_id": "cdc-measles-death-count-revision-2026-12-11",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/CDC%2Bupdates%2Bmeasles%2Bdeath%2Bcount%2Bto%2B17%2Bto%2Bmatch%2Bstate%2Breports/27466419.html"
+                  }
+                ]
+              },
+              {
+                "summary": "European Union envoys agreed on a 22nd sanctions package against Russia. It would activate a visa ban for Russian combatants and bar athletes and cultural officials from representing the Russian state in the EU. A spokesperson for the Irish EU presidency said the package still required approval by foreign ministers before becoming law.",
+                "category": "diplomacy",
+                "title": "EU envoys agree Russia sanctions package pending ministerial approval",
+                "event_date": "2026-12-11",
+                "candidate_id": "eu-envoys-russia-sanctions-package-2026-12-11",
+                "geography": "European Union; Russia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/EU%2Benvoys%2Bagree%2Bnew%2BRussia%2Bsanctions,%2Bbanning%2BRussian%2Bcombatants%2Band%2Bathletes/27466159.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The US Senate advanced a stopgap funding bill at midday, clearing a procedural step toward averting a government shutdown. The House had passed the legislation on December 9. The measure would extend federal agency funding through March 19, 2027; the procedural vote was not final passage or enactment.",
+                "category": "government",
+                "title": "US Senate advances stopgap government funding bill",
+                "event_date": "2026-12-11",
+                "candidate_id": "us-senate-advances-stopgap-funding-2026-12-11",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/US%2BSenate%2Badvances%2Bstopgap%2Bbill%2Bto%2Bavert%2Bweekend%2Bgovernment%2Bshutdown/27466239.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Somalia's Defence Ministry said 13 people died when a military aircraft crashed in southern Somalia on Friday. The ministry said the aircraft was returning to Mogadishu after transporting military supplies to Baidoa.",
+                "category": "disaster",
+                "title": "Somalia reports 13 deaths in military aircraft crash",
+                "event_date": "2026-12-11",
+                "candidate_id": "somalia-military-aircraft-crash-2026-12-11",
+                "geography": "Somalia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Thirteen%2Bpeople%2Bdie%2Bin%2BSomalia%2Bafter%2Bhelicopter%2Bcrash,%2Bdefence%2Bministry%2Bsays/27466206.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Reuters, citing ABC News and preliminary information from officials briefed on the incident, reported that one person was killed and another injured in a Friday shooting at an Islamic center in Milwaukee. The suspected gunman was also believed dead. These were preliminary casualty reports.",
+                "category": "security",
+                "title": "Fatal shooting reported at Milwaukee Islamic center",
+                "event_date": "2026-12-11",
+                "candidate_id": "milwaukee-islamic-center-shooting-2026-12-11",
+                "geography": "Milwaukee, Wisconsin, United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/One%2Bdead,%2Bone%2Binjured%2Bin%2BMilwaukee%2BIslamic%2Bcenter%2Bshooting,%2Bgunman%2Balso%2Bbelieved%2Bdead,%2BABC%2BNews%2Breports/27467109.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-11"
+          },
+          "metadata": {
+            "responseId": "resp_067aa33766dda595006b1c8249fa6887d2a5acc1458f7a43a5",
+            "requestId": "req_8703bdee9715483f951b965cf29f5b0d",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 915,
+            "inputTokens": 55999,
+            "outputTokens": 3026,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-11",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 84088,
+            "attemptDurationMs": 84088,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-11T23:07:50.109Z",
+        "capturedAt": "2026-12-11T23:09:14.273Z"
       }
     ],
     "sift": null
