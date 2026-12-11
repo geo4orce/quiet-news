@@ -529,10 +529,10 @@
         "request": {
           "fingerprint": "272b69a51fb2188bfedaca914f1591536c139ee05390e3a478677c37332a43dc",
           "claimId": "36e0f0f4-92f6-4375-a383-8f4dc85dca28",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-11T08:07:49.745Z",
-          "responseId": null
+          "responseId": "resp_0939729bbe814129006b1baf59c55887d2afc6bd29eb38ff50"
         },
         "result": null,
         "observedAt": "2026-12-11T08:07:49.656Z"
