@@ -666,10 +666,10 @@
       "request": {
         "fingerprint": "f5f85134ac1f460fd7365601bfd19c73533626df81b0642e076f1c98805ae02f",
         "claimId": "80591fc6-feaa-4d25-992d-72e783484f12",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-11T09:07:48.626Z",
-        "responseId": null
+        "responseId": "resp_0d6e0532a4b9c8e7006b1bbd68c82487d2baac777004403dce"
       },
       "result": null
     }
