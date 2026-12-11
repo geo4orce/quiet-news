@@ -112,6 +112,42 @@
         },
         "observedAt": "2026-12-11T11:08:01.018Z",
         "capturedAt": "2026-12-11T11:08:45.392Z"
+      },
+      {
+        "slot": 12,
+        "fromHour": 6,
+        "priorStories": [
+          {
+            "headline": "Eisenkot replaces Netanyahu as Israel's prime minister",
+            "body": "Gadi Eisenkot was sworn in as Israel's prime minister after the Knesset approved his minority government, replacing Benjamin Netanyahu. The vote was 58–50, with 11 abstentions.\n\nHis coalition includes right-wing, centrist, left-wing and religious parties. Arab lawmakers outside the coalition also supported the new government.",
+            "sources": [
+              {
+                "name": "Reuters via Arab News",
+                "url": "https://www.arabnews.com/middle-east/eisenkot-ousts-netanyahu-as-pm-promising-new-chapter-for-israel-3016025"
+              }
+            ]
+          },
+          {
+            "headline": "US consumer prices fall 0.1% in November",
+            "body": "Consumer prices fell 0.1% in November after seasonal adjustment and were 3.7% higher than a year earlier, the Bureau of Labor Statistics reported.\n\nAn 8.6% drop in gasoline prices drove the monthly decline, while food prices rose 0.5%. Excluding food and energy, prices increased 0.2% for the month and 2.9% over the year.",
+            "sources": [
+              {
+                "name": "Bureau of Labor Statistics",
+                "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "3eb37f55e828d2b8347a3bc908d6ca44a9335a7a292d9e41fd387610183a3ac5",
+          "claimId": "89f9d8df-348c-43f9-989c-57aaf9030694",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-11T17:07:50.725Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-11T17:07:50.660Z"
       }
     ],
     "sift": null
