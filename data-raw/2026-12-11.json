@@ -33,10 +33,10 @@
         "request": {
           "fingerprint": "4b44e786c921cb377107f02ec293e68a3f482f6a7dc397215ea7994a32bd0125",
           "claimId": "2182bce5-4fa4-4719-83c6-c396727dff9f",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-11T11:08:01.097Z",
-          "responseId": null
+          "responseId": "resp_0ab2e6cd866b5536006b1bd995a3c087d2b0c544e5fffde23f"
         },
         "result": null,
         "observedAt": "2026-12-11T11:08:01.018Z"
