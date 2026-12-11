@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-11",
+  "batch": 2,
+  "captured_at": "2026-12-11T17:09:05.087Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The US House passed a bipartisan five-year farm bill that would fund agriculture and nutrition programs and delay for two years a requirement that states pay a share of SNAP benefits. The legislation still requires Senate approval and the president's signature.",
+        "category": "government",
+        "title": "US House passes five-year farm bill with delay to SNAP cost-sharing requirement",
+        "event_date": "2026-12-11",
+        "candidate_id": "us-house-passes-farm-bill-2026-12-11",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2BHouse%2Bpasses%2Bfive-year%2Bfarm%2Bbill,%2Bincluding%2Bfood-aid%2Bprovision%2Bbacked%2Bby%2BDemocrats/27465960.html"
+          }
+        ]
+      },
+      {
+        "summary": "The US Court of Appeals for the District of Columbia Circuit ruled that the Trump administration improperly withheld California highway funding over commercial driver licenses issued to noncitizens. The court said California had not violated federal regulations and could resume issuing licenses to foreign nationals. The Transportation Department had withheld at least $31.2 million.",
+        "category": "justice",
+        "title": "Appeals court rules US improperly withheld California highway funds",
+        "event_date": "2026-12-11",
+        "candidate_id": "california-highway-funding-appeals-ruling-2026-12-11",
+        "geography": "United States; California",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Court%2Bsays%2BUS%2Bimproperly%2Bwithheld%2BCalifornia%2Bhighway%2Bfunding/27466031.html"
+          }
+        ]
+      },
+      {
+        "summary": "A federal appeals court blocked the Trump administration from punishing Senator Mark Kelly over remarks urging military personnel to refuse unlawful orders. The court found that the proposed punishment likely violated constitutional free-speech protections.",
+        "category": "justice",
+        "title": "Appeals court blocks punishment of Senator Mark Kelly over unlawful-orders remarks",
+        "event_date": "2026-12-11",
+        "candidate_id": "mark-kelly-punishment-appeals-ruling-2026-12-11",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "US Court of Appeals for the District of Columbia Circuit",
+            "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/26-5070-2207937.pdf"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2Bcourt%2Bblocks%2Bpunishment%2Bof%2BSenator%2BMark%2BKelly%2Bover%2Btroop%2Bremarks/27465803.html"
+          }
+        ]
+      },
+      {
+        "summary": "German Finance Minister and Vice Chancellor Lars Klingbeil announced that he would not seek re-election as co-leader of the Social Democrats at the party's January congress. He said he would continue serving as finance minister and vice chancellor and support the party's new leadership.",
+        "category": "politics",
+        "title": "Germany's Klingbeil says he will not seek another term as SPD co-leader",
+        "event_date": "2026-12-11",
+        "candidate_id": "germany-klingbeil-spd-leadership-2026-12-11",
+        "geography": "Germany",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/German%2BVice%2BChancellor%2BKlingbeil%2Bwon't%2Bseek%2Bre-election%2Bas%2BSPD%2Bhead/27466070.html"
+          }
+        ]
+      },
+      {
+        "summary": "Japan announced a plan to spend 66.3 trillion yen, approximately $410 billion, on its military over the next five years. Reuters reported that the amount represents a 54% increase over the previous plan.",
+        "category": "defense",
+        "title": "Japan announces 66.3 trillion yen five-year military spending plan",
+        "event_date": "2026-12-11",
+        "candidate_id": "japan-five-year-defense-spending-plan-2026-12-11",
+        "geography": "Japan",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Japan%2Bsets%2B$410%2Bbillion%2Bdefence%2Bplan%2Bas%2BUS%2Bpresses%2Ballies%2Bfor%2Bmore/27465047.html"
+          }
+        ]
+      },
+      {
+        "summary": "A car explosion in central Kyiv killed Brigadier General Serhii Sirchenko and two other Ukrainian officers, Interfax-Ukraine reported, citing sources in law-enforcement institutions. Reuters relayed the report.",
+        "category": "security",
+        "title": "Kyiv car blast kills Ukrainian general and two officers, Interfax-Ukraine reports",
+        "event_date": "2026-12-11",
+        "candidate_id": "kyiv-car-blast-ukrainian-officers-2026-12-11",
+        "geography": "Kyiv, Ukraine",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Brigadier%2Bgeneral,%2Btwo%2Bother%2BUkrainian%2Bofficers%2Bkilled%2Bin%2BKyiv%2Bcar%2Bblast/27465171.html"
+          }
+        ]
+      },
+      {
+        "summary": "On his first full day in office, Israeli Prime Minister Gadi Eisenkot met outgoing prime minister Benjamin Netanyahu and attended a memorial for his son Gal, who was killed in Gaza in 2023. At the memorial, Eisenkot pledged to expand the military and reservist ranks and said the service burden would be shared across Israeli society. His coalition remains divided over military-service exemptions for ultra-Orthodox seminary students.",
+        "category": "government",
+        "title": "Eisenkot meets Netanyahu and pledges to expand Israel's military ranks",
+        "event_date": "2026-12-11",
+        "candidate_id": "eisenkot-netanyahu-meeting-military-pledge-2026-12-11",
+        "geography": "Israel",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Israel's%2BEisenkot%2Bvows%2Bto%2Bboost%2Bmilitary,%2Bmeets%2BNetanyahu%2Bon%2Bfirst%2Bday%2Bin%2Bpower/27465893.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-11"
+  },
+  "metadata": {
+    "responseId": "resp_0ea0b76cdd35b966006b1c2deae48c87d2be3c067656dd6c3d",
+    "requestId": "req_bc462212557f405191f6531bd4a3a960",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 873,
+    "inputTokens": 56517,
+    "outputTokens": 2467,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-11",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 74362,
+    "attemptDurationMs": 74362,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
