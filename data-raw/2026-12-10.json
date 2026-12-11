@@ -529,13 +529,97 @@
         "request": {
           "fingerprint": "272b69a51fb2188bfedaca914f1591536c139ee05390e3a478677c37332a43dc",
           "claimId": "36e0f0f4-92f6-4375-a383-8f4dc85dca28",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-11T08:07:49.745Z",
           "responseId": "resp_0939729bbe814129006b1baf59c55887d2afc6bd29eb38ff50"
         },
-        "result": null,
-        "observedAt": "2026-12-11T08:07:49.656Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The US House voted 213–208 on December 10 for a resolution seeking to stop hostilities against Iran unless Congress authorizes them, with four Republicans joining Democrats. The measure was H. Con. Res. 126, introduced by Representative Thomas Massie. The White House opposed it and argued that concurrent resolutions lack the force of law. House passage did not establish that military operations ended.",
+                "category": "government",
+                "title": "US House votes 213–208 for resolution seeking to end unauthorized Iran hostilities",
+                "event_date": "2026-12-10",
+                "candidate_id": "us-house-iran-war-resolution-passage",
+                "geography": "United States; Iran",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/US%2BHouse%2Bbacks%2Bresolution%2Bseeking%2Bto%2Bend%2BIran%2Bwar/27463762.html"
+                  },
+                  {
+                    "name": "White House — statement of administration policy",
+                    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-H.-Con.-Res.-126.pdf"
+                  }
+                ]
+              },
+              {
+                "summary": "Thai Prime Minister Anutin Charnvirakul survived a parliamentary no-confidence vote on December 11 in Bangkok, during the December 10 New York calendar day. Reuters reported the completed vote at 10:16 p.m. Eastern on December 10; Reuters photographs also documented the parliamentary session before the coverage cutoff. He remained prime minister.",
+                "category": "government",
+                "title": "Thailand's prime minister survives parliamentary no-confidence vote",
+                "event_date": "2026-12-10",
+                "candidate_id": "thailand-anutin-survives-no-confidence-vote",
+                "geography": "Thailand",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Thailands%2Bprime%2Bminister%2Bwins%2Bparliamentary%2Bno-confidence%2Bvote/27464055.html"
+                  },
+                  {
+                    "name": "Reuters Connect",
+                    "url": "https://www.reutersconnect.com/item/thai-pm-wins-no-confidence-vote-in-parliament/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkY1UEEzMlpKUQ"
+                  }
+                ]
+              },
+              {
+                "summary": "Gadi Eisenkot became Israel's prime minister on December 10 after the Knesset approved his minority government by 58 votes to 50, with 11 abstentions. He was sworn in, replacing Benjamin Netanyahu. His coalition spans right-wing, centrist, left-wing and religious parties and received support from Arab lawmakers outside the coalition. Later that day, President Donald Trump congratulated Eisenkot by telephone, according to a White House official and Israel's embassy in Washington. Secretary of State Marco Rubio also reported speaking with new Israeli Foreign Minister Yair Lapid.",
+                "category": "government",
+                "title": "Eisenkot replaces Netanyahu after confidence vote and speaks with Trump",
+                "event_date": "2026-12-10",
+                "candidate_id": "israel-eisenkot-government-confidence-vote",
+                "geography": "Israel; United States",
+                "sources": [
+                  {
+                    "name": "Reuters via Arab News",
+                    "url": "https://www.arabnews.com/middle-east/eisenkot-ousts-netanyahu-as-pm-promising-new-chapter-for-israel-3016025"
+                  },
+                  {
+                    "name": "Reuters via Yahoo News",
+                    "url": "https://malaysia.news.yahoo.com/trump-congratulates-israels-pm-eisenkot-233438429.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-10"
+          },
+          "metadata": {
+            "responseId": "resp_0939729bbe814129006b1baf59c55887d2afc6bd29eb38ff50",
+            "requestId": "req_bf68c50e8aba45e2abf01a15668c0c8e",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1199,
+            "inputTokens": 75840,
+            "outputTokens": 2098,
+            "webSearchCalls": 8,
+            "stage": "discovery",
+            "targetDate": "2026-12-10",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 94885,
+            "attemptDurationMs": 94885,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-11T08:07:49.656Z",
+        "capturedAt": "2026-12-11T08:09:24.630Z"
       }
     ],
     "sift": null
