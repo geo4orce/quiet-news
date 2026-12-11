@@ -33,13 +33,85 @@
         "request": {
           "fingerprint": "4b44e786c921cb377107f02ec293e68a3f482f6a7dc397215ea7994a32bd0125",
           "claimId": "2182bce5-4fa4-4719-83c6-c396727dff9f",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-11T11:08:01.097Z",
           "responseId": "resp_0ab2e6cd866b5536006b1bd995a3c087d2b0c544e5fffde23f"
         },
-        "result": null,
-        "observedAt": "2026-12-11T11:08:01.018Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Israeli Justice Minister Oded Forer spoke with Supreme Court President Isaac Amit on his first morning in office. A joint statement said they sought an ongoing working relationship based on mutual respect and cooperation and intended to meet in person. Forer’s predecessor, Yariv Levin, had refused to recognize Amit as the court’s legitimate president or meet with him.",
+                "category": "government",
+                "title": "Israel’s new justice minister speaks with Supreme Court president",
+                "event_date": "2026-12-11",
+                "candidate_id": "israel-forer-amit-call-2026-12-11",
+                "geography": "Israel",
+                "sources": [
+                  {
+                    "name": "The Times of Israel",
+                    "url": "https://www.timesofisrael.com/liveblog_entry/justice-min-oded-forer-ends-predecessors-boycott-speaks-with-supreme-court-president-isaac-amit/"
+                  }
+                ]
+              },
+              {
+                "summary": "Iranian state television reported a statement by the Islamic Revolutionary Guard Corps navy claiming that two oil tankers had struck naval mines in the Strait of Hormuz, causing explosions and severe fires. It placed one incident north of Oman’s Ghanam Island and the other in the eastern strait. Reuters said it could not independently verify the report.",
+                "category": "security",
+                "title": "Iran’s Revolutionary Guards claim two tankers struck mines in Strait of Hormuz",
+                "event_date": "2026-12-11",
+                "candidate_id": "hormuz-tanker-mines-iran-claim-2026-12-11",
+                "geography": "Strait of Hormuz",
+                "sources": [
+                  {
+                    "name": "Reuters via The Times of Israel",
+                    "url": "https://www.timesofisrael.com/liveblog_entry/irgc-says-two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-sparking-fires/"
+                  }
+                ]
+              },
+              {
+                "summary": "Iranian government spokesperson Fatemeh Mohajerani said the government approved declaring Saturday, December 12, a public holiday to reduce fuel consumption and slow the spread of influenza, according to state news agency IRNA. The announcement extended a shutdown that had also included Wednesday.",
+                "category": "government",
+                "title": "Iran announces Saturday public holiday to conserve fuel and curb influenza",
+                "event_date": "2026-12-11",
+                "candidate_id": "iran-announces-saturday-holiday-2026-12-11",
+                "geography": "Iran",
+                "sources": [
+                  {
+                    "name": "AFP via The Times of Israel",
+                    "url": "https://www.timesofisrael.com/liveblog_entry/iran-declares-public-holiday-on-saturday-to-save-limited-energy/"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-11"
+          },
+          "metadata": {
+            "responseId": "resp_0ab2e6cd866b5536006b1bd995a3c087d2b0c544e5fffde23f",
+            "requestId": "req_352475baf9724631b9e83516f9524131",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 639,
+            "inputTokens": 50747,
+            "outputTokens": 1186,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-11",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 44294,
+            "attemptDurationMs": 44294,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-11T11:08:01.018Z",
+        "capturedAt": "2026-12-11T11:08:45.392Z"
       }
     ],
     "sift": null
