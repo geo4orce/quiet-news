@@ -117,13 +117,103 @@
         "request": {
           "fingerprint": "b22c2c013839fbc33c897f0554cc0778deaccc1bf0e4c925a9a796f92b997a0c",
           "claimId": "0463d633-80a3-4034-b6ab-69b224523e27",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-12T17:07:45.981Z",
           "responseId": "resp_0d99e1ee805eae38006b1d7f6670f487d2870da712d9cf1e95"
         },
-        "result": null,
-        "observedAt": "2026-12-12T17:07:45.911Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Belgian Prime Minister Bart De Wever resigned on December 12 after his five-party coalition failed to agree on the next year's budget. King Philippe accepted the resignation and tasked the government with handling current affairs, the royal palace said. Whether new elections would be held remained unclear.",
+                "category": "politics",
+                "title": "Belgian king accepts De Wever government's resignation after budget talks fail",
+                "event_date": "2026-12-12",
+                "candidate_id": "belgium-de-wever-resignation-budget",
+                "geography": "Brussels, Belgium",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Belgian%2Bgovernment%2Bcollapses%2Bamid%2Bmonths-long%2Bbudget%2Bspat/27468638.html"
+                  },
+                  {
+                    "name": "France 24 with AP via AOL",
+                    "url": "https://www.aol.co.uk/articles/belgium-government-collapses-pm-resigns-150437000.html"
+                  }
+                ]
+              },
+              {
+                "summary": "India's telecommunications ministry said on December 12 that messaging platforms must link newly registered accounts to a phone's SIM card beginning January 1, 2027. Its statement also called for automated checks and eventual logout of existing accounts that remain noncompliant after prompts; no cutoff date for those users had been set, a government official told Reuters. The announcement followed a December 10 relaxation of the proposed requirements for existing users.",
+                "category": "technology",
+                "title": "India announces SIM-binding requirements for new messaging accounts from January",
+                "event_date": "2026-12-12",
+                "candidate_id": "india-messaging-sim-binding-dec12",
+                "geography": "India",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/India%2Btightens%2BSIM-binding%2Brules%2Bfor%2Bmessaging%2Bapps%2Blike%2BWhatsApp%2Bin%2Bnew%2Bsetback/27468640.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Polish Aviation Group disclosed on December 12 that a cyberattack on an external provider handling LOT Polish Airlines claims had exposed some airline data. The company said attackers used credentials obtained from the provider and downloaded data before access was blocked. Analysis of how many people were affected was continuing. The disclosure did not establish when the intrusion occurred.",
+                "category": "technology",
+                "title": "LOT parent discloses data breach at external claims provider",
+                "event_date": "2026-12-12",
+                "candidate_id": "lot-claims-provider-breach-disclosure",
+                "geography": "Poland",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/LOT%2BPolish%2BAirlines%2Bexternal%2Bservice%2Bprovider%2Bhit%2Bby%2Bcyberattack,%2BPGL%2Bsays/27468628.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Uganda's military announced on December 12 that it would immediately withdraw its remaining military air crew from Somalia following a helicopter crash that killed 13 people, including two Ugandan pilots. Military spokesperson Colonel Chris Magezi said the withdrawal would end Uganda's deployment under a bilateral agreement with Somalia to fight al Shabaab. The announcement did not establish that the withdrawal had been completed.",
+                "category": "international",
+                "title": "Uganda announces withdrawal of remaining bilateral air crew from Somalia",
+                "event_date": "2026-12-12",
+                "candidate_id": "uganda-somalia-air-crew-withdrawal",
+                "geography": "Uganda; Somalia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Uganda%2Bto%2Bwithdraw%2Bremaining%2Bair%2Bcrew%2Bfrom%2BSomalia%2Bafter%2Bhelicopter%2Bcrash,%2Bmilitary%2Bsays/27468607.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-12"
+          },
+          "metadata": {
+            "responseId": "resp_0d99e1ee805eae38006b1d7f6670f487d2870da712d9cf1e95",
+            "requestId": "req_bf7b13d488774f0a94edc0231a1bb0ef",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 849,
+            "inputTokens": 56228,
+            "outputTokens": 1831,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-12",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 59226,
+            "attemptDurationMs": 59226,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-12T17:07:45.911Z",
+        "capturedAt": "2026-12-12T17:08:45.208Z"
       }
     ],
     "sift": null
