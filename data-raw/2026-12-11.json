@@ -722,12 +722,162 @@
       "request": {
         "fingerprint": "fef48cc71543cdd5a07b15fc6d5f5cebc945e9898cb8a452fb79d772b420e175",
         "claimId": "85f03d77-3022-49d3-836a-fe90d701192e",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-12T09:07:52.152Z",
         "responseId": "resp_01ba3611c5f63b9e006b1d0eec266c87d295bb0ca9e7d82116"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "california-highway-funding-appeals-ruling-2026-12-11",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "cdc-measles-death-count-revision-2026-12-11",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "doj-census-apportionment-guidance-withdrawal-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eisenkot-netanyahu-meeting-military-pledge-2026-12-11",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "eu-envoys-russia-sanctions-package-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "germany-klingbeil-spd-leadership-2026-12-11",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "hormuz-tanker-mines-iran-claim-2026-12-11",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "imf-pakistan-disbursement-2026-12-11",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "iran-announces-saturday-holiday-2026-12-11",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "israel-forer-amit-call-2026-12-11",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "japan-five-year-defense-spending-plan-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "kyiv-car-blast-ukrainian-officers-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "mark-kelly-punishment-appeals-ruling-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "maryland-cybersecurity-emergency-2026-12-11",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "milwaukee-islamic-center-shooting-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "nasdaq-100-reconstitution-announcement-2026-12-11",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "sec-short-selling-disclosure-proposals-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "somalia-military-aircraft-crash-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "supreme-court-acting-us-attorney-appointments-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "trump-putin-holiday-ceasefire-announcement-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "tsarnaev-juror-bias-ruling-2026-12-11",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "us-battery-import-security-investigation-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-house-passes-farm-bill-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-senate-advances-stopgap-funding-2026-12-11",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "ustr-mexico-section-301-determination-2026-12-11",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": [
+            {
+              "body": "Justice Elena Kagan temporarily paused a lower-court ruling against the Trump administration’s termination of Temporary Protected Status for approximately 600,000 Venezuelans. The order keeps the termination of their deportation protections in place for now.\n\nThe administrative stay gives the Supreme Court time to consider whether to grant a longer pause; it does not decide whether the termination was lawful. Kagan requested a response from the challengers by December 18.",
+              "candidate_id": "supreme-court-venezuela-tps-administrative-stay-2026-12-11",
+              "headline": "Supreme Court pauses restoration of Venezuelans’ deportation protections",
+              "sources": [
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://www.streetinsider.com/Reuters/Supreme%2BCourt%2Bmaintains%2BTrump%2Bdecision%2Bto%2Bend%2BVenezuelan%2Bdeportation%2Bprotections,%2Bfor%2Bnow/27467497.html"
+                }
+              ]
+            },
+            {
+              "body": "A federal judge blocked a Housing and Urban Development rule that would end housing subsidies for families containing both eligible and ineligible immigration-status members. The rule had been scheduled to take effect December 14.\n\nUS District Judge Brian Murphy found the challengers likely to establish that the rule conflicted with federal law authorizing assistance for mixed-status families. The order prevents the cutoff from taking effect for now. HUD said it would pursue available remedies, including an appeal.",
+              "candidate_id": "hud-mixed-status-housing-rule-blocked-2026-12-11",
+              "headline": "Judge blocks housing-aid cutoff for mixed-status families",
+              "sources": [
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://www.streetinsider.com/Reuters/US%2Bjudge%2Bblocks%2BTrump%2Brule%2Bending%2Bhousing%2Baid%2Bfor%2Bmixed%2Bimmigration%2Bstatus%2Bfamilies/27468438.html"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_01ba3611c5f63b9e006b1d0eec266c87d295bb0ca9e7d82116",
+          "requestId": "req_03dc09bda3f84a8c8cc164f5d222d24e",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 2070,
+          "inputTokens": 6421,
+          "outputTokens": 3493,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-11",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 68664,
+          "attemptDurationMs": 68664,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
