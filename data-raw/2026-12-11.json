@@ -505,13 +505,187 @@
         "request": {
           "fingerprint": "df20f0951151c126e2144072f9ea918e1a82753fafa5807f090e75b94bff58ac",
           "claimId": "54e4b573-1477-424c-9ea2-c29c50675781",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-12T08:07:50.328Z",
           "responseId": "resp_0b08c45bea8354b5006b1d00da893c87d29ef0b6758c3eecd8"
         },
-        "result": null,
-        "observedAt": "2026-12-12T08:07:50.230Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The Senate voted 82–14 on Friday night to pass a stopgap funding bill and send it to President Donald Trump. The House had already approved the legislation. The bill would extend funding for federal agencies through March 19, 2027. Final congressional passage supersedes the earlier procedural vote; the cited reporting does not establish presidential signature.",
+                "category": "government",
+                "title": "Senate passes stopgap funding bill and sends it to Trump",
+                "event_date": "2026-12-11",
+                "candidate_id": "us-senate-advances-stopgap-funding-2026-12-11",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via Army Times",
+                    "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/11/senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump/"
+                  }
+                ]
+              },
+              {
+                "summary": "Milwaukee police said a 19-year-old gunman killed one person and wounded another at the Islamic Dawah Center on December 11. An armed witness shot the suspect, who subsequently died at a hospital. Police recovered firearms and ballistic armor bearing a swastika emblem. Based on their preliminary investigation, police described the shooting as a targeted attack against the Muslim community. The investigation involves local authorities and the FBI.",
+                "category": "security",
+                "title": "Milwaukee police confirm mosque shooting killed one victim and the suspect",
+                "event_date": "2026-12-11",
+                "candidate_id": "milwaukee-islamic-center-shooting-2026-12-11",
+                "geography": "Milwaukee, Wisconsin, United States",
+                "sources": [
+                  {
+                    "name": "Milwaukee Police Department",
+                    "url": "https://mkepdpio.org/wp-content/uploads/2026/12/Press-release-12.11.26-1.pdf"
+                  }
+                ]
+              },
+              {
+                "summary": "US District Judge Brian Murphy blocked a Housing and Urban Development rule that would end housing subsidies for families containing both eligible and ineligible immigration-status members. The rule had been scheduled to take effect December 14. Murphy found the challengers likely to establish that the rule conflicted with federal law authorizing assistance for mixed-status families. HUD said it would pursue available remedies, including appeal.",
+                "category": "justice",
+                "title": "Federal judge blocks housing-aid restriction for mixed-status families",
+                "event_date": "2026-12-11",
+                "candidate_id": "hud-mixed-status-housing-rule-blocked-2026-12-11",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/US%2Bjudge%2Bblocks%2BTrump%2Brule%2Bending%2Bhousing%2Baid%2Bfor%2Bmixed%2Bimmigration%2Bstatus%2Bfamilies/27468438.html"
+                  }
+                ]
+              },
+              {
+                "summary": "US District Judge George O'Toole rejected Dzhokhar Tsarnaev's claims that two jurors at his 2015 Boston Marathon bombing trial were disqualifyingly biased. Following additional hearings ordered by an appeals court, O'Toole found neither juror was biased or knowingly dishonest during jury selection. The ruling leaves Tsarnaev's death sentence in place at this stage of the litigation.",
+                "category": "justice",
+                "title": "Judge rejects Boston Marathon bomber's juror-bias challenge",
+                "event_date": "2026-12-11",
+                "candidate_id": "tsarnaev-juror-bias-ruling-2026-12-11",
+                "geography": "United States; Massachusetts",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Boston%2BMarathon%2Bbomber%2Bloses%2Bbid%2Bto%2Boverturn%2Bdeath%2Bsentence%2Bover%2Bjuror%2Bbias/27468427.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Governor Wes Moore declared a state of emergency after cybersecurity incidents affected Maryland's unemployment-insurance system, BEACON, which remained temporarily offline. The governor's office characterized the incidents as AI-driven and said the declaration would allow faster mobilization of resources and emergency measures. Officials were investigating and implementing additional protections.",
+                "category": "cybersecurity",
+                "title": "Maryland declares emergency over cybersecurity incidents affecting benefits system",
+                "event_date": "2026-12-11",
+                "candidate_id": "maryland-cybersecurity-emergency-2026-12-11",
+                "geography": "Maryland, United States",
+                "sources": [
+                  {
+                    "name": "Office of Governor Wes Moore",
+                    "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Maryland%2Bgovernor%2Bdeclares%2Bstate%2Bof%2Bemergency%2Bamid%2Bcyberattacks%2Bon%2Bunemployment%2Binsurance%2Bsystem/27468356.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The Justice Department's Office of Legal Counsel withdrew a 1988 memorandum advising that the Fourteenth Amendment requires counting people without legal immigration status for congressional apportionment. The December 11 opinion said agencies should no longer rely on that memorandum as the office's position. It acknowledged ongoing census rulemaking and litigation and declined to provide a fuller constitutional interpretation. The withdrawal is not itself a final Census Bureau rule excluding people from the count.",
+                "category": "government",
+                "title": "Justice Department withdraws longstanding census-apportionment guidance",
+                "event_date": "2026-12-11",
+                "candidate_id": "doj-census-apportionment-guidance-withdrawal-2026-12-11",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Justice Department Office of Legal Counsel",
+                    "url": "https://www.justice.gov/olc/media/1477016/dl"
+                  }
+                ]
+              },
+              {
+                "summary": "The International Monetary Fund said Friday it approved approximately $1.2 billion in disbursements to Pakistan after completing reviews of two lending programs. The fund said policy performance had supported macroeconomic stability but warned that geopolitical tensions, energy-price volatility, tighter financial conditions and trade disruptions continued to pose substantial risks.",
+                "category": "economy",
+                "title": "IMF approves approximately $1.2 billion for Pakistan",
+                "event_date": "2026-12-11",
+                "candidate_id": "imf-pakistan-disbursement-2026-12-11",
+                "geography": "Pakistan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/IMF%2Bclears%2B$1.2%2Bbillion%2Bfor%2BPakistan/27468478.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The US Trade Representative's office said Friday it determined that Mexican manufacturing practices related to structural excess capacity were unreasonable, restricted US commerce and were actionable under Section 301 of the Trade Act of 1974. The agency said it would propose a response later. The determination did not itself impose additional tariffs.",
+                "category": "trade",
+                "title": "USTR finds Mexican manufacturing practices actionable under Section 301",
+                "event_date": "2026-12-11",
+                "candidate_id": "ustr-mexico-section-301-determination-2026-12-11",
+                "geography": "United States; Mexico",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/US%C2%A0calls%2BMexico's%2Bmanufacturing%2Bpractices%2Bunreasonable%2Band%2Bactionable%2Bunder%2Btrade%2Bact/27468564.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Donald Trump announced after a Friday call with Vladimir Putin that Russia had agreed to proposed pauses in fighting in Ukraine for December 31–January 2 and January 6–8. The Kremlin confirmed the agreement, but Ukraine had not confirmed its acceptance in the cited reporting. Trump also announced an agreement for a 3,404-person prisoner exchange; the exchange had not yet occurred. These were announcements of prospective arrangements, not ceasefires already in effect.",
+                "category": "diplomacy",
+                "title": "Trump and Kremlin announce proposed Ukraine holiday ceasefires",
+                "event_date": "2026-12-11",
+                "candidate_id": "trump-putin-holiday-ceasefire-announcement-2026-12-11",
+                "geography": "United States; Russia; Ukraine",
+                "sources": [
+                  {
+                    "name": "Reuters via Forth",
+                    "url": "https://www.forth.news/articles/ChvUG5JYFPoQry9BCjU4k"
+                  }
+                ]
+              },
+              {
+                "summary": "Nasdaq announced Friday that Anthropic, General Motors, Hilton Worldwide, Kimberly-Clark and Medline would be added to the Nasdaq 100 before trading begins December 21. CoreWeave, Alnylam Pharmaceuticals, DexCom, Microchip Technology and Old Dominion Freight Line would be removed. The December 11 event was the announcement, not implementation of the index changes.",
+                "category": "business",
+                "title": "Nasdaq announces five additions and five removals for Nasdaq 100",
+                "event_date": "2026-12-11",
+                "candidate_id": "nasdaq-100-reconstitution-announcement-2026-12-11",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Anthropic%2Bto%2Bjoin%2B%E2%80%8Btech%2Bheavyweights%2Bin%2BNasdaq%2B100%2Bon%2BDecember%2B21/27468555.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-11"
+          },
+          "metadata": {
+            "responseId": "resp_0b08c45bea8354b5006b1d00da893c87d29ef0b6758c3eecd8",
+            "requestId": "req_4441a31fc390412db4ce8a112f696603",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1273,
+            "inputTokens": 83327,
+            "outputTokens": 3671,
+            "webSearchCalls": 9,
+            "stage": "discovery",
+            "targetDate": "2026-12-11",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 89347,
+            "attemptDurationMs": 89347,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-12T08:07:50.230Z",
+        "capturedAt": "2026-12-12T08:09:19.675Z"
       }
     ],
     "sift": null
