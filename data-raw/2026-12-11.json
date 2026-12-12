@@ -722,10 +722,10 @@
       "request": {
         "fingerprint": "fef48cc71543cdd5a07b15fc6d5f5cebc945e9898cb8a452fb79d772b420e175",
         "claimId": "85f03d77-3022-49d3-836a-fe90d701192e",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-12T09:07:52.152Z",
-        "responseId": null
+        "responseId": "resp_01ba3611c5f63b9e006b1d0eec266c87d295bb0ca9e7d82116"
       },
       "result": null
     }
