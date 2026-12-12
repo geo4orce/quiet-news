@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-12",
+  "batch": 1,
+  "captured_at": "2026-12-12T11:08:32.372Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Former Catalan leader Carles Puigdemont arrived in Barcelona on December 12 on a charter flight from Brussels with dozens of supporters. His return followed a Spanish Supreme Court decision in late November applying an amnesty law and shelving the remaining criminal case against him over Catalonia’s 2017 independence bid. Puigdemont had lived mainly in Belgium since fleeing Spain in 2017, with a brief return to Barcelona in 2024.",
+        "category": "politics",
+        "title": "Carles Puigdemont returns to Spain following amnesty ruling",
+        "event_date": "2026-12-12",
+        "candidate_id": "puigdemont-returns-spain-amnesty",
+        "geography": "Barcelona, Catalonia, Spain",
+        "sources": [
+          {
+            "name": "Reuters via The Jerusalem Post",
+            "url": "https://fr.jpost.com/international/article-917921"
+          },
+          {
+            "name": "Associated Press via iNFOnews",
+            "url": "https://infonews.ca/news/8008506/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile/"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-12"
+  },
+  "metadata": {
+    "responseId": "resp_0b3f95c6a03bd5df006b1d2b130b2087d29ae1cba3bba0451c",
+    "requestId": "req_7148888ef9a94e35bff4689b1b496fa1",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 499,
+    "inputTokens": 49701,
+    "outputTokens": 750,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-12",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 33523,
+    "attemptDurationMs": 33523,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}

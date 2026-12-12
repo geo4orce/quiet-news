@@ -33,13 +33,61 @@
         "request": {
           "fingerprint": "860e4384478f91374f0f32ca2e534134d954b0144021d4ca767166fde276b2f8",
           "claimId": "40dbff3d-bada-487f-8553-367ab6bb1b9a",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-12T11:07:58.849Z",
           "responseId": "resp_0b3f95c6a03bd5df006b1d2b130b2087d29ae1cba3bba0451c"
         },
-        "result": null,
-        "observedAt": "2026-12-12T11:07:58.791Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Former Catalan leader Carles Puigdemont arrived in Barcelona on December 12 on a charter flight from Brussels with dozens of supporters. His return followed a Spanish Supreme Court decision in late November applying an amnesty law and shelving the remaining criminal case against him over Catalonia’s 2017 independence bid. Puigdemont had lived mainly in Belgium since fleeing Spain in 2017, with a brief return to Barcelona in 2024.",
+                "category": "politics",
+                "title": "Carles Puigdemont returns to Spain following amnesty ruling",
+                "event_date": "2026-12-12",
+                "candidate_id": "puigdemont-returns-spain-amnesty",
+                "geography": "Barcelona, Catalonia, Spain",
+                "sources": [
+                  {
+                    "name": "Reuters via The Jerusalem Post",
+                    "url": "https://fr.jpost.com/international/article-917921"
+                  },
+                  {
+                    "name": "Associated Press via iNFOnews",
+                    "url": "https://infonews.ca/news/8008506/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile/"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-12"
+          },
+          "metadata": {
+            "responseId": "resp_0b3f95c6a03bd5df006b1d2b130b2087d29ae1cba3bba0451c",
+            "requestId": "req_7148888ef9a94e35bff4689b1b496fa1",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 499,
+            "inputTokens": 49701,
+            "outputTokens": 750,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-12",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 33523,
+            "attemptDurationMs": 33523,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-12T11:07:58.791Z",
+        "capturedAt": "2026-12-12T11:08:32.372Z"
       }
     ],
     "sift": null
