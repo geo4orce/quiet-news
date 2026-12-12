@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-12",
+  "runs": [],
+  "collection": {
+    "version": 1,
+    "batches": [
+      {
+        "slot": 6,
+        "fromHour": 0,
+        "priorStories": [
+          {
+            "headline": "Supreme Court pauses restoration of Venezuelans’ deportation protections",
+            "body": "Justice Elena Kagan temporarily paused a lower-court ruling against the Trump administration’s termination of Temporary Protected Status for approximately 600,000 Venezuelans. The order keeps the termination of their deportation protections in place for now.\n\nThe administrative stay gives the Supreme Court time to consider whether to grant a longer pause; it does not decide whether the termination was lawful. Kagan requested a response from the challengers by December 18.",
+            "sources": [
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/Supreme%2BCourt%2Bmaintains%2BTrump%2Bdecision%2Bto%2Bend%2BVenezuelan%2Bdeportation%2Bprotections,%2Bfor%2Bnow/27467497.html"
+              }
+            ]
+          },
+          {
+            "headline": "Judge blocks housing-aid cutoff for mixed-status families",
+            "body": "A federal judge blocked a Housing and Urban Development rule that would end housing subsidies for families containing both eligible and ineligible immigration-status members. The rule had been scheduled to take effect December 14.\n\nUS District Judge Brian Murphy found the challengers likely to establish that the rule conflicted with federal law authorizing assistance for mixed-status families. The order prevents the cutoff from taking effect for now. HUD said it would pursue available remedies, including an appeal.",
+            "sources": [
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/US%2Bjudge%2Bblocks%2BTrump%2Brule%2Bending%2Bhousing%2Baid%2Bfor%2Bmixed%2Bimmigration%2Bstatus%2Bfamilies/27468438.html"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "860e4384478f91374f0f32ca2e534134d954b0144021d4ca767166fde276b2f8",
+          "claimId": "40dbff3d-bada-487f-8553-367ab6bb1b9a",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-12T11:07:58.849Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-12T11:07:58.791Z"
+      }
+    ],
+    "sift": null
+  }
+}
