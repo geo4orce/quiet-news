@@ -243,13 +243,117 @@
         "request": {
           "fingerprint": "c9f189934f9372b591a3493dd1f61cf32065a518c1efc37dd740631cf6a97c4b",
           "claimId": "76188efe-592e-46fa-8de2-b55c18a711e7",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-12T23:07:52.866Z",
           "responseId": "resp_0ebe8f1492370e8b006b1dd3cd2ca087d2bc9a9bbe66ca8614"
         },
-        "result": null,
-        "observedAt": "2026-12-12T23:07:52.778Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "President Donald Trump signed legislation on December 12 funding most federal agencies through March 19, 2027. The measure provides full-year funding for the Department of Veterans Affairs, military construction and the legislative branch. The Senate had passed the measure on December 11.",
+                "category": "politics",
+                "title": "Trump signs legislation extending most federal funding through March",
+                "event_date": "2026-12-12",
+                "candidate_id": "us-trump-signs-december-funding-extension",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
+                  }
+                ]
+              },
+              {
+                "summary": "Peru's Senate voted 40–13, with two abstentions, on December 12 to approve small-scale and artisanal mining legislation that would end the REINFO formalization program. The approved text provides a conditional transition period throughout 2027. The lower chamber had approved the proposal on December 4. The Senate vote does not itself establish that the legislation has been promulgated or taken effect.",
+                "category": "politics",
+                "title": "Peru's Senate approves mining legislation to end REINFO program",
+                "event_date": "2026-12-12",
+                "candidate_id": "peru-senate-reinfo-mining-bill",
+                "geography": "Lima, Peru",
+                "sources": [
+                  {
+                    "name": "Congress of Peru",
+                    "url": "https://comunicaciones.congreso.gob.pe/noticias/senado-aprueba-ley-de-la-pequena-mineria-y-mineria-artesanal-que-pone-punto-final-al-reinfo/"
+                  }
+                ]
+              },
+              {
+                "summary": "The UK Atomic Energy Authority said on December 12 that a cybersecurity incident was contained and recovery was proceeding through a phased return to normal operations. Some Microsoft services had been closed as a precaution. The authority said its operational sites and activities remained safe and secure, and that it was working with the National Cyber Security Centre and external experts to assess the incident's full impact.",
+                "category": "technology",
+                "title": "UK Atomic Energy Authority says cyber incident contained and recovery underway",
+                "event_date": "2026-12-12",
+                "candidate_id": "ukaea-cyber-incident-contained",
+                "geography": "United Kingdom",
+                "sources": [
+                  {
+                    "name": "UK Atomic Energy Authority",
+                    "url": "https://www.ukaea.org/news/incident-update-12/"
+                  },
+                  {
+                    "name": "ITV News with PA",
+                    "url": "https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained"
+                  }
+                ]
+              },
+              {
+                "summary": "Yemen's Houthis said on December 12 that they had carried out five operations against Saudi targets, including Jeddah's port and a pumping station on the East-West oil pipeline. Reuters reported no immediate Saudi comment. The report did not independently establish that the claimed attacks occurred or caused damage.",
+                "category": "international",
+                "title": "Houthis claim operations against Saudi port and oil pipeline infrastructure",
+                "event_date": "2026-12-12",
+                "candidate_id": "houthis-saudi-port-pipeline-claims-dec12",
+                "geography": "Yemen; Saudi Arabia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Yemens%2BHouthis%2Bclaim%2Battacks%2Bon%2BJeddah%2Bport,%2BSaudi%2Boil%2Bpipeline/27468707.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Canadian Prime Minister Mark Carney announced on December 12 that Canada and India had concluded negotiations on a comprehensive free trade agreement. He made the announcement during Indian Prime Minister Narendra Modi's visit to Ottawa. The announcement concerned completion of negotiations, not the agreement's entry into force.",
+                "category": "economy",
+                "title": "Canada and India announce conclusion of comprehensive trade negotiations",
+                "event_date": "2026-12-12",
+                "candidate_id": "canada-india-trade-negotiations-concluded",
+                "geography": "Ottawa, Canada; India",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Canada%2Bconcludes%2Btrade%2Bdeal%2Btalks%2Bwith%2BIndia,%2BCarney%2Bsays/27468715.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-12"
+          },
+          "metadata": {
+            "responseId": "resp_0ebe8f1492370e8b006b1dd3cd2ca087d2bc9a9bbe66ca8614",
+            "requestId": "req_8ef3380a71dc4b35be3a4b326accd548",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 522,
+            "inputTokens": 52132,
+            "outputTokens": 1449,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-12",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 44252,
+            "attemptDurationMs": 44252,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-12T23:07:52.778Z",
+        "capturedAt": "2026-12-12T23:08:37.119Z"
       }
     ],
     "sift": null
