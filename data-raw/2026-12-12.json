@@ -502,10 +502,10 @@
       "request": {
         "fingerprint": "478a1eafc34b796eac3f7fcbce590cf3a5fec4db687648d22de3382699a329a0",
         "claimId": "73b7cb70-e446-439f-b86d-259ee70c3b79",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-13T09:07:44.444Z",
-        "responseId": null
+        "responseId": "resp_0d2f77a33e60e391006b1e6063ca0087d2a08381590452c371"
       },
       "result": null
     }
