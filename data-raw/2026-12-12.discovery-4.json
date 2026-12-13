@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-12",
+  "batch": 4,
+  "captured_at": "2026-12-13T08:08:57.599Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Canada and India announced on December 12 that they had completed negotiations on a Comprehensive Economic Partnership Agreement intended to eliminate or reduce tariffs on 95% of bilateral trade. Canadian Trade Minister Maninder Sidhu said India had agreed to duty-free quotas for Canadian pulse crops, without specifying volumes. He also described prospective Canadian pension-fund investment in India. The agreement still requires legal review, parliamentary debate and ratification; the announcement did not put its tariff provisions into effect.",
+        "category": "economy",
+        "title": "Canada–India trade announcement includes agricultural quotas; ratification remains pending",
+        "event_date": "2026-12-12",
+        "candidate_id": "canada-india-trade-negotiations-concluded",
+        "geography": "Ottawa, Canada; India",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Canada%2Bconcludes%2Btrade%2Bdeal%2Btalks%2Bwith%2BIndia,%2BCarney%2Bsays/27468715.html"
+          }
+        ]
+      },
+      {
+        "summary": "Republicans Gabe Firment and Blake Miguez won Louisiana's December 12 congressional runoffs, according to reporting citing Associated Press projections. Firment defeated Democrat Pat Moore in the 5th District, succeeding Senator-elect Julia Letlow. Miguez defeated Democrat Chauna Banks in the 6th District. The reported results were election-night projections, not certified totals.",
+        "category": "politics",
+        "title": "Republicans Firment and Miguez win Louisiana congressional runoffs",
+        "event_date": "2026-12-12",
+        "candidate_id": "louisiana-house-runoffs-firment-miguez",
+        "geography": "Louisiana, United States",
+        "sources": [
+          {
+            "name": "Roll Call",
+            "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Republican%2BGabe%2BFirment%2Bwins%2Brunoff%2Bfor%2BLouisianas%2B5th%2BCongressional%2BDistrict,%2BUS%2Bmedia%2Bprojects/27468732.html"
+          }
+        ]
+      },
+      {
+        "summary": "US District Judge Ana Reyes ruled on December 12 that the Trump administration must keep East Potomac Park open and maintain and operate its public golf course while litigation over a proposed redevelopment continues. The ruling extends protection beyond a temporary order that was due to expire that Saturday. It blocks the planned closure during the litigation rather than finally resolving the legality of the redevelopment.",
+        "category": "politics",
+        "title": "Judge orders East Potomac Park and golf course kept open during redevelopment lawsuit",
+        "event_date": "2026-12-12",
+        "candidate_id": "east-potomac-park-closure-injunction",
+        "geography": "Washington, District of Columbia, United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Judge%2Bdeals%2Bblow%2Bto%2BTrumps%2BWashington%2Bgolf%2Bcourse%2Bproject/27468737.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-12"
+  },
+  "metadata": {
+    "responseId": "resp_0967fc1a2bf17568006b1e5253675087d28149f69140434b49",
+    "requestId": "req_487956138a934ebbaf66d148e77e9c58",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1620,
+    "inputTokens": 72351,
+    "outputTokens": 2440,
+    "webSearchCalls": 8,
+    "stage": "discovery",
+    "targetDate": "2026-12-12",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 74876,
+    "attemptDurationMs": 74876,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
