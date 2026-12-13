@@ -162,13 +162,103 @@
         "request": {
           "fingerprint": "19b0ddffc6ed3355fc85244acc33d78729e4b377417bc780caf1f66a90f8f22c",
           "claimId": "61b475e3-3625-462e-a703-707ac6131b26",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-13T23:07:40.826Z",
           "responseId": "resp_0f968d9039e77d61006b1f254050b087d2857c6defa4f7a0b9"
         },
-        "result": null,
-        "observedAt": "2026-12-13T23:07:40.796Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Serbian authorities said on December 13 that the death toll from the previous day's explosions at the Prva Iskra factory in Barič had risen to 14, with more than 1,700 injured. Acting President Aleksandar Čupić said security levels had been raised at key defence facilities after a National Security Council meeting. The cause remained undetermined; authorities had not ruled out sabotage and referred the investigation to organised-crime prosecutors. Serbia began three days of national mourning.",
+                "category": "disaster",
+                "title": "Serbia factory-blast toll rises to 14 as authorities tighten security",
+                "event_date": "2026-12-13",
+                "candidate_id": "serbia-baric-blast-toll-dec13",
+                "geography": "Barič, Serbia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Serbia%2Btightens%2Bsecurity%2Bas%2Bdeath%2Btoll%2Bfrom%2Bblasts%2Brises%2Bto%2B14/27468749.html"
+                  },
+                  {
+                    "name": "Agence France-Presse via ABS-CBN News",
+                    "url": "https://www.abs-cbn.com/news/world/2026/12/13/serbia-mourns-factory-blast-victims-as-death-toll-rises-2152"
+                  }
+                ]
+              },
+              {
+                "summary": "U.S. and regional officials confirmed on December 13 that President Donald Trump planned to host Israeli Prime Minister Gadi Eisenkot for talks at Mar-a-Lago later in December. The officials spoke anonymously because they were not authorised to comment publicly. The meeting had not yet occurred.",
+                "category": "diplomacy",
+                "title": "Officials confirm planned Trump–Eisenkot meeting in Florida",
+                "event_date": "2026-12-13",
+                "candidate_id": "trump-eisenkot-meeting-confirmation-dec13",
+                "geography": "United States; Israel",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/trump-eisenkot-israel-us-iran-meeting-1ec8198aa0dc06170c57b356ff1a8742"
+                  }
+                ]
+              },
+              {
+                "summary": "U.S. Trade Representative Jamieson Greer said in a December 13 interview that Vietnam would eliminate tariffs on all U.S. industrial goods and almost all agricultural goods under a trade agreement awaiting signature. Greer did not specify the U.S. tariff rate on Vietnamese goods. Reuters reported that it remained unclear whether signing would settle the final tariff terms or leave further negotiations necessary. The announcement did not establish that tariff reductions had taken effect.",
+                "category": "trade",
+                "title": "Greer outlines Vietnamese tariff concessions under unsigned trade agreement",
+                "event_date": "2026-12-13",
+                "candidate_id": "vietnam-us-tariff-details-dec13",
+                "geography": "United States; Vietnam",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Vietnam%2Bto%2Bcut%2Btariffs%2Bon%2BUS%2Bindustrial%2Bgoods%2Bto%2Bzero,%2BUS%2Btrade%2Bchief%2Bsays/27468788.html"
+                  }
+                ]
+              },
+              {
+                "summary": "At the December 13 Angelus, Pope Leo XIV announced seven cardinals-designate: Filippo Iannone, Laurent Ulrich, José Manuel Imbamba, Richard Moth, Dražen Kutleša, Ronald Hicks and Tesfaye Tadesse Gebresilasie. He said their elevation would take place at a consistory on February 22, 2027; they had not yet been created cardinals.",
+                "category": "religion",
+                "title": "Pope announces seven cardinals-designate for February consistory",
+                "event_date": "2026-12-13",
+                "candidate_id": "pope-seven-cardinals-announcement-dec13",
+                "geography": "Vatican City",
+                "sources": [
+                  {
+                    "name": "Vatican News",
+                    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-13"
+          },
+          "metadata": {
+            "responseId": "resp_0f968d9039e77d61006b1f254050b087d2857c6defa4f7a0b9",
+            "requestId": "req_27277dcad9e74c4e85dd14811b51ebf6",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 754,
+            "inputTokens": 47852,
+            "outputTokens": 1634,
+            "webSearchCalls": 5,
+            "stage": "discovery",
+            "targetDate": "2026-12-13",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 57839,
+            "attemptDurationMs": 57839,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-13T23:07:40.796Z",
+        "capturedAt": "2026-12-13T23:08:38.666Z"
       }
     ],
     "sift": null
