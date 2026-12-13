@@ -502,12 +502,95 @@
       "request": {
         "fingerprint": "478a1eafc34b796eac3f7fcbce590cf3a5fec4db687648d22de3382699a329a0",
         "claimId": "73b7cb70-e446-439f-b86d-259ee70c3b79",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-13T09:07:44.444Z",
         "responseId": "resp_0d2f77a33e60e391006b1e6063ca0087d2a08381590452c371"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "belgium-de-wever-resignation-budget",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "canada-india-trade-negotiations-concluded",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "east-potomac-park-closure-injunction",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "houthis-saudi-port-pipeline-claims-dec12",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "india-messaging-sim-binding-dec12",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "lot-claims-provider-breach-disclosure",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "louisiana-house-runoffs-firment-miguez",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "peru-senate-reinfo-mining-bill",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "puigdemont-returns-spain-amnesty",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "uganda-somalia-air-crew-withdrawal",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "ukaea-cyber-incident-contained",
+              "code": "incremental_update"
+            }
+          ],
+          "stories": [
+            {
+              "body": "President Donald Trump signed legislation funding most federal agencies through March 19, 2027.\n\nThe measure provides full-year funding for the Department of Veterans Affairs, military construction and the legislative branch. The Senate had passed it on December 11.",
+              "candidate_id": "us-trump-signs-december-funding-extension",
+              "headline": "Trump signs government funding extension through March",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_0d2f77a33e60e391006b1e6063ca0087d2a08381590452c371",
+          "requestId": "req_46a9d6e17dea4048924dbf821021e7ac",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 645,
+          "inputTokens": 3684,
+          "outputTokens": 1163,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-12",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 26756,
+          "attemptDurationMs": 26756,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
