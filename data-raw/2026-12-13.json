@@ -78,13 +78,71 @@
         "request": {
           "fingerprint": "6e8430f953290ece05e3e9e8de5ca65e2faad8d0e14098c2f3a58bd04239d475",
           "claimId": "53be3ef8-3592-4735-804c-dba2fa52c93a",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-13T17:07:43.708Z",
           "responseId": "resp_0bc5ae1fc72764b9006b1ed0e4161c87d2896b5226f371ce7c"
         },
-        "result": null,
-        "observedAt": "2026-12-13T17:07:43.639Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Rescuers recovered two more bodies on December 13 near the Prva Iskra explosives factory in Barič, raising the death toll from the previous day's blasts to 13, emergency official Dragan Mikovic said. More than 1,700 people were reported injured. Serbia began three days of national mourning. The cause remained undetermined; authorities had not established whether the explosions resulted from sabotage, technical problems or human error.",
+                "category": "disaster",
+                "title": "Serbia factory-blast death toll rises to 13 as rescuers find two more bodies",
+                "event_date": "2026-12-13",
+                "candidate_id": "serbia-baric-blast-toll-dec13",
+                "geography": "Barič, Serbia",
+                "sources": [
+                  {
+                    "name": "Agence France-Presse via ABS-CBN News",
+                    "url": "https://www.abs-cbn.com/news/world/2026/12/13/serbia-mourns-factory-blast-victims-as-death-toll-rises-2152"
+                  }
+                ]
+              },
+              {
+                "summary": "Israeli Prime Minister Gadi Eisenkot's office said he informed Supreme Court Chief Justice Isaac Amit that his cabinet would approve a state commission of inquiry into the October 7, 2023 security failures on Monday, December 14. The announcement outlined a pending cabinet decision, not an already established inquiry. Police also said Sunday that 30 protesters detained after blocking a Tel Aviv highway on Saturday had been released.",
+                "category": "government",
+                "title": "Eisenkot announces planned cabinet approval of October 7 inquiry",
+                "event_date": "2026-12-13",
+                "candidate_id": "israel-oct7-inquiry-announcement-dec13",
+                "geography": "Israel",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-13"
+          },
+          "metadata": {
+            "responseId": "resp_0bc5ae1fc72764b9006b1ed0e4161c87d2896b5226f371ce7c",
+            "requestId": "req_c946ef6b9e74406ab58a60229d744655",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 607,
+            "inputTokens": 38617,
+            "outputTokens": 1020,
+            "webSearchCalls": 4,
+            "stage": "discovery",
+            "targetDate": "2026-12-13",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 38315,
+            "attemptDurationMs": 38315,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-13T17:07:43.639Z",
+        "capturedAt": "2026-12-13T17:08:22.023Z"
       }
     ],
     "sift": null
