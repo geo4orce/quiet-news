@@ -387,12 +387,83 @@
       "request": {
         "fingerprint": "c6b9deadccc1cb35b63ffa91b76d4e26b23e77d702798af0230ce26e20ed8a0d",
         "claimId": "f03580b3-2b6b-41cd-a9d5-8964cd7eb36f",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-14T09:07:49.542Z",
         "responseId": "resp_0c693e09177cb616006b1fb1e96cf087d2b1cd711c3bafd174"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "canada-paul-martin-death-announcement-dec13",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "israel-oct7-inquiry-announcement-dec13",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "los-angeles-raman-mayoral-oath-dec13",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "pope-seven-cardinals-announcement-dec13",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "serbia-baric-blast-toll-dec13",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "trump-eisenkot-meeting-confirmation-dec13",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "vietnam-us-tariff-details-dec13",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": [
+            {
+              "body": "A magnitude-5.8 earthquake struck Huining County in China’s northwestern Gansu province, killing 39 people, according to Chinese authorities. It hit at a depth of 10 kilometers early December 14 local time—late afternoon December 13 in New York.\n\nAuthorities reported 37 deaths in Gansu and two in neighboring Ningxia. Reuters, citing state media, reported 88 people injured and 41 trapped in Gansu. Rescue operations were continuing.",
+              "candidate_id": "china-huining-earthquake-dec13",
+              "headline": "Earthquake in northwest China kills 39",
+              "sources": [
+                {
+                  "name": "Xinhua",
+                  "url": "https://english.news.cn/20261214/817378cf166b4ccbaf9a66113a8cab6c/c.html"
+                },
+                {
+                  "name": "Reuters via SABC News",
+                  "url": "https://www.sabcnews.com/sabcnews/earthquake-in-northwest-china-kills-39-trapping-dozens/"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_0c693e09177cb616006b1fb1e96cf087d2b1cd711c3bafd174",
+          "requestId": "req_c8eec882ff204491a03c299cc5fffa1c",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 643,
+          "inputTokens": 2558,
+          "outputTokens": 1129,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-13",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 32693,
+          "attemptDurationMs": 32693,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
