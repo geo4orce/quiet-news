@@ -143,10 +143,10 @@
         "request": {
           "fingerprint": "326b88fc1430d17d53d7746488116ee780813a1a48bb1c21666f2df0c0fa1d59",
           "claimId": "56a86a09-1ec5-4027-bcea-6ed5fe046122",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-14T17:07:56.234Z",
-          "responseId": null
+          "responseId": "resp_07b866a4f4988144006b202270f97c87d2bfd815d7b5859710"
         },
         "result": null,
         "observedAt": "2026-12-14T17:07:56.152Z"
