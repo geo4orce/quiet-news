@@ -120,6 +120,36 @@
         },
         "observedAt": "2026-12-14T11:07:45.486Z",
         "capturedAt": "2026-12-14T11:08:38.614Z"
+      },
+      {
+        "slot": 12,
+        "fromHour": 6,
+        "priorStories": [
+          {
+            "headline": "Earthquake in northwest China kills 39",
+            "body": "A magnitude-5.8 earthquake struck Huining County in China’s northwestern Gansu province, killing 39 people, according to Chinese authorities. It hit at a depth of 10 kilometers early December 14 local time—late afternoon December 13 in New York.\n\nAuthorities reported 37 deaths in Gansu and two in neighboring Ningxia. Reuters, citing state media, reported 88 people injured and 41 trapped in Gansu. Rescue operations were continuing.",
+            "sources": [
+              {
+                "name": "Xinhua",
+                "url": "https://english.news.cn/20261214/817378cf166b4ccbaf9a66113a8cab6c/c.html"
+              },
+              {
+                "name": "Reuters via SABC News",
+                "url": "https://www.sabcnews.com/sabcnews/earthquake-in-northwest-china-kills-39-trapping-dozens/"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "326b88fc1430d17d53d7746488116ee780813a1a48bb1c21666f2df0c0fa1d59",
+          "claimId": "56a86a09-1ec5-4027-bcea-6ed5fe046122",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-14T17:07:56.234Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-14T17:07:56.152Z"
       }
     ],
     "sift": null
