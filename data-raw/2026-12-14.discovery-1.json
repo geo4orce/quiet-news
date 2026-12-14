@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-14",
+  "batch": 1,
+  "captured_at": "2026-12-14T11:08:38.614Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Japan’s upper house passed legislation on December 14 for a two-year reduction in the consumption tax on food from 8% to 1%. The reduction is scheduled to begin in April 2027; it has not yet taken effect.",
+        "category": "economy",
+        "title": "Japan’s upper house passes temporary food consumption-tax cut",
+        "event_date": "2026-12-14",
+        "candidate_id": "japan-food-consumption-tax-cut-passage",
+        "geography": "Japan",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Japan%2Bupper%2Bhouse%2Bpasses%2Bbill%2Bfor%2Btemporary%2Bsales%2Btax%2Bcut%2Bon%2Bfood%2Bitems/27468852.html"
+          }
+        ]
+      },
+      {
+        "summary": "Russia’s defence ministry said on December 14 that its military had hit four cargo vessels southwest of Odesa, alleging they were used for military purposes, and a Nova Poshta logistics hub in Dnipropetrovsk region. Dnipropetrovsk’s governor separately reported one person killed in a strike on transport infrastructure in Dnipro. Reuters could not independently confirm the reports. The source establishes the date of the statements, not precise strike times.",
+        "category": "conflict",
+        "title": "Russia reports strikes on four cargo vessels near Odesa",
+        "event_date": "2026-12-14",
+        "candidate_id": "russia-four-cargo-vessels-odesa-claim",
+        "geography": "Ukraine; Black Sea",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Russia%2Bhit%2B4%2Bvessels%2Bin%2BBlack%2BSea%2Bused%2Bfor%2BUkraine%2Bmilitary%2Bneeds,%2Bdefence%2Bministry%2Bsays/27468898.html"
+          }
+        ]
+      },
+      {
+        "summary": "Yemen’s Houthis said on December 14 that a Saudi airstrike on a hospital in Hodeidah province killed seven people and wounded nine. Saudi authorities had not immediately commented, and Reuters could not independently verify the report. The report dates the Houthi statement to December 14 but does not specify the strike’s exact time.",
+        "category": "conflict",
+        "title": "Houthis report seven killed in alleged Saudi strike on hospital",
+        "event_date": "2026-12-14",
+        "candidate_id": "houthis-hodeidah-hospital-strike-claim",
+        "geography": "Hodeidah province, Yemen",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Yemen's%2BHouthis%2Bsay%2BSaudi%C2%A0strike%2Bon%C2%A0Hodeidah%2Bhospital%2Bkills%2Bseven%2Bpeople/27469062.html"
+          }
+        ]
+      },
+      {
+        "summary": "EU foreign-policy chief Kaja Kallas said on December 14 that a decision on removing Venezuela’s acting president, Delcy Rodríguez, from the bloc’s sanctions list would be postponed at Spain’s request. Kallas said unanimity was needed and that she still supported lifting the sanctions. Her statement did not announce their removal.",
+        "category": "diplomacy",
+        "title": "Kallas says EU will postpone decision on Rodríguez sanctions",
+        "event_date": "2026-12-14",
+        "candidate_id": "eu-rodriguez-sanctions-decision-postponed",
+        "geography": "European Union; Venezuela; Spain",
+        "sources": [
+          {
+            "name": "Reuters via Yahoo News",
+            "url": "https://www.yahoo.com/news/articles/eu-postpone-lifting-sanctions-venezuelas-075636262.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-14"
+  },
+  "metadata": {
+    "responseId": "resp_0dd49fe390dd88cb006b1fce05022087d2979da363c33b4850",
+    "requestId": "req_06752844351645649b898400c542f392",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 595,
+    "inputTokens": 47337,
+    "outputTokens": 1406,
+    "webSearchCalls": 5,
+    "stage": "discovery",
+    "targetDate": "2026-12-14",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 53070,
+    "attemptDurationMs": 53070,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
