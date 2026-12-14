@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-14",
+  "batch": 2,
+  "captured_at": "2026-12-14T17:09:12.204Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "EU foreign-policy chief Kaja Kallas said on December 14 that a decision on removing Venezuela’s acting president, Delcy Rodríguez, from the bloc’s sanctions list would be postponed at Spain’s request. In an official transcript, Kallas said she supported lifting the sanctions but that all member states needed to agree. Her statement did not announce their removal.",
+        "category": "diplomacy",
+        "title": "Kallas says EU will postpone decision on Rodríguez sanctions",
+        "event_date": "2026-12-14",
+        "candidate_id": "eu-rodriguez-sanctions-decision-postponed",
+        "geography": "European Union; Venezuela; Spain",
+        "sources": [
+          {
+            "name": "European External Action Service",
+            "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-remarks-high-representative-kaja-kallas-upon-arrival-13_en"
+          },
+          {
+            "name": "Reuters via Yahoo News",
+            "url": "https://www.yahoo.com/news/articles/eu-postpone-lifting-sanctions-venezuelas-075636262.html"
+          }
+        ]
+      },
+      {
+        "summary": "EU countries reached political agreement on a 22nd sanctions package against Russia on December 14. A senior EU official told Reuters it would target more than 160 individuals and entities, including banks, cryptocurrency and payment companies, military-industrial businesses and companies developing the Rassvet satellite network. Kaja Kallas said the package would also restrict Russian combatants’ visas and representation of the Russian state in sport and culture. The reporting establishes agreement on the package, not that every measure had taken effect.",
+        "category": "diplomacy",
+        "title": "EU countries agree on 22nd Russia sanctions package",
+        "event_date": "2026-12-14",
+        "candidate_id": "eu-russia-22nd-sanctions-package-agreement",
+        "geography": "European Union; Russia; Kyrgyzstan",
+        "sources": [
+          {
+            "name": "Reuters via Internazionale",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/14/eu-states-agree-on-new-sanctions-against-russia-target-moscow-s-answer-to-starlink"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/EU%2Bcountries%2Bpolitically%2Bagree%2Bon%2B22nd%2Bpackage%2Bof%2BRussia%2Bsanctions%2C%2Bdiplomats%2Bsay/27469092.html"
+          }
+        ]
+      },
+      {
+        "summary": "The EU Council adopted sanctions on December 14 against three Iranian individuals and the Shahid Kaveh cyber unit. The Council attributed attacks on French supermarket refrigeration systems and small hydroelectric installations to the unit, saying the attacks disrupted refrigeration at 700 supermarkets and caused at least 15 fires. The measures impose asset freezes, restrictions on providing funds and travel bans for the individuals. The attacks themselves were earlier events; December 14 is the sanctions decision date.",
+        "category": "security",
+        "title": "EU sanctions Iranian cyber unit and three officials over attacks in France",
+        "event_date": "2026-12-14",
+        "candidate_id": "eu-iran-cyber-sanctions-france",
+        "geography": "European Union; France; Iran",
+        "sources": [
+          {
+            "name": "Council of the European Union",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/"
+          }
+        ]
+      },
+      {
+        "summary": "The EU Council adopted sanctions on December 14 against eight individuals and three entities over what it described as Russian information manipulation and interference. Those listed include Russian presidential-administration officials, the Expert Institute for Social Research, Readovka and game studio Cats Who Play. The Council attributed election interference, disinformation or other destabilising activities to those targeted. The measures include asset freezes and restrictions on providing funds, with travel bans for individuals; the Council said the legal acts had been published.",
+        "category": "security",
+        "title": "EU lists eight people and three entities over Russian influence operations",
+        "event_date": "2026-12-14",
+        "candidate_id": "eu-russian-information-interference-sanctions",
+        "geography": "European Union; Russia",
+        "sources": [
+          {
+            "name": "Council of the European Union",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
+          }
+        ]
+      },
+      {
+        "summary": "The EU Council established a sanctions framework on December 14 targeting organised criminal activities originating outside the EU that seriously threaten its security, including human trafficking, migrant smuggling and illicit drug and firearms trafficking. The framework provides for asset freezes, restrictions on making funds available and travel bans for listed individuals. The Council explicitly said that no individual or entity had yet been listed under the new framework.",
+        "category": "policy",
+        "title": "EU establishes sanctions framework targeting transnational organised crime",
+        "event_date": "2026-12-14",
+        "candidate_id": "eu-organised-crime-sanctions-framework",
+        "geography": "European Union",
+        "sources": [
+          {
+            "name": "Council of the European Union",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/"
+          }
+        ]
+      },
+      {
+        "summary": "Britain announced sanctions against Russia’s FSB Centre 16 on December 14, saying it was almost certainly responsible for a June cyberattack against the British energy sector. The government said the attack had limited impact and never threatened energy supplies. It attributed the operation alongside Poland and linked the unit to an earlier attack on Poland’s grid. The Kremlin called the allegations groundless. December 14 is the attribution and sanctions announcement date, not the attack date.",
+        "category": "security",
+        "title": "UK sanctions FSB cyber unit and attributes June energy-sector attack",
+        "event_date": "2026-12-14",
+        "candidate_id": "uk-fsb-centre-16-energy-cyber-sanctions",
+        "geography": "United Kingdom; Russia; Poland",
+        "sources": [
+          {
+            "name": "UK Prime Minister’s Office",
+            "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/UK%2Balmost%2Bcertain%2BRussia%2Bbehind%2Benergy%2Bcyberattack,%2BBurnham%2Bsays/27468956.html"
+          }
+        ]
+      },
+      {
+        "summary": "At a December 14 evening news conference in China, officials said the search following the Huining earthquake was largely complete after two rounds, with 73 people rescued and 455 evacuated in some of the hardest-hit areas. Authorities reported 62 deaths and 121 injuries across Gansu and Ningxia. This is a rescue and casualty update to the earthquake that occurred on December 13 in New York, not a new target-day earthquake.",
+        "category": "disaster",
+        "title": "China reports 62 earthquake deaths as rescue searches largely conclude",
+        "event_date": "2026-12-14",
+        "candidate_id": "china-huining-earthquake-rescue-casualty-update",
+        "geography": "Gansu and Ningxia, China",
+        "sources": [
+          {
+            "name": "Associated Press via WLRN",
+            "url": "https://www.wlrn.org/npr-breaking-news/2026-12-14/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-largely-complete-their-search"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-14"
+  },
+  "metadata": {
+    "responseId": "resp_07b866a4f4988144006b202270f97c87d2bfd815d7b5859710",
+    "requestId": "req_783fc03911a246a9bb085307d8e580e2",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 772,
+    "inputTokens": 53506,
+    "outputTokens": 2690,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-14",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 75969,
+    "attemptDurationMs": 75969,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
