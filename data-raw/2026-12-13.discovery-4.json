@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-13",
+  "batch": 4,
+  "captured_at": "2026-12-14T08:08:46.620Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Nithya Raman took the oath of office as Los Angeles mayor at an outdoor ceremony at City Hall on December 13. Her four-year term formally begins December 14. She succeeds Karen Bass.",
+        "category": "government",
+        "title": "Nithya Raman takes mayoral oath in Los Angeles",
+        "event_date": "2026-12-13",
+        "candidate_id": "los-angeles-raman-mayoral-oath-dec13",
+        "geography": "Los Angeles, California, United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/los-angeles-nithya-raman-socialist-mayor-325dce3273208b3eb6320822950808d8"
+          }
+        ]
+      },
+      {
+        "summary": "Paul Martin’s sons announced on December 13 that the former Canadian prime minister had died at 88. The cause was not disclosed. Martin served as prime minister from December 2003 to February 2006 and previously served as finance minister.",
+        "category": "obituary",
+        "title": "Family announces death of former Canadian prime minister Paul Martin",
+        "event_date": "2026-12-13",
+        "candidate_id": "canada-paul-martin-death-announcement-dec13",
+        "geography": "Canada",
+        "sources": [
+          {
+            "name": "Associated Press via ABC News",
+            "url": "https://abcnews.com/amp/International/wireStory/former-canadian-prime-minister-paul-martin-dies-88-138891988"
+          }
+        ]
+      },
+      {
+        "summary": "An earthquake struck Huining County in Gansu, China, at 5:13 a.m. December 14 local time—4:13 p.m. December 13 in New York. The China Earthquake Networks Centre reported a magnitude of 5.8 and depth of 10 kilometres. By 10 a.m. local time, authorities reported 39 deaths, including 37 in Gansu and two in neighbouring Ningxia. Reuters reported 88 injured and 41 trapped in Gansu, citing state media. Rescue operations were continuing.",
+        "category": "disaster",
+        "title": "Earthquake strikes northwest China; authorities report 39 deaths",
+        "event_date": "2026-12-13",
+        "candidate_id": "china-huining-earthquake-dec13",
+        "geography": "Gansu and Ningxia, China",
+        "sources": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261214/817378cf166b4ccbaf9a66113a8cab6c/c.html"
+          },
+          {
+            "name": "Reuters via SABC News",
+            "url": "https://www.sabcnews.com/sabcnews/earthquake-in-northwest-china-kills-39-trapping-dozens/"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-13"
+  },
+  "metadata": {
+    "responseId": "resp_09746cda5fa3e673006b1fa3e0981487d2ab32c3831b35e6f9",
+    "requestId": "req_08c797a570e54a2c9bbd825a3caf5089",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 890,
+    "inputTokens": 56247,
+    "outputTokens": 1462,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-13",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 50421,
+    "attemptDurationMs": 50421,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
