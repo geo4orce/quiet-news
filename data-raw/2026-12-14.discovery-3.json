@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-14",
+  "batch": 3,
+  "captured_at": "2026-12-14T23:09:34.325Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Donald Trump and Vietnamese leader To Lam signed a joint statement at the G20 summit on December 14 announcing the substantial conclusion of trade negotiations. The White House said the proposed agreement would eliminate tariffs on substantially all US industrial and agricultural exports to Vietnam and address non-tariff barriers. Its fact sheet explicitly described the agreement as still awaiting finalization; the announcement does not establish that tariff changes have taken effect.",
+        "category": "economy",
+        "title": "US and Vietnam announce substantial conclusion of trade negotiations",
+        "event_date": "2026-12-14",
+        "candidate_id": "us-vietnam-trade-negotiations-joint-statement",
+        "geography": "United States; Vietnam",
+        "sources": [
+          {
+            "name": "White House",
+            "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+          }
+        ]
+      },
+      {
+        "summary": "US and Indian officials signed a trade agreement on December 14 on the sidelines of the G20 summit in Doral, Florida. Few details were released at the ceremony. Trump said it involved more than $500 billion and Boeing aircraft. Implementation still requires signing the final text and completing India's domestic legal procedures; the ceremony does not establish that new tariff arrangements are in force.",
+        "category": "economy",
+        "title": "US and India sign trade agreement at G20 summit",
+        "event_date": "2026-12-14",
+        "candidate_id": "us-india-g20-trade-agreement-signing",
+        "geography": "United States; India",
+        "sources": [
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://ca.marketscreener.com/news/us-and-india-sign-trade-deal-ce7850dedd8dfe20"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"
+          },
+          {
+            "name": "Al Jazeera and Reuters",
+            "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+          }
+        ]
+      },
+      {
+        "summary": "US District Judge Trevor McFadden dismissed a criminal case against former FBI director James Comey on December 14 over an alleged disclosure of classified information in 2016. The court found that prosecutors had missed the legal deadline for obtaining an indictment. The dismissal concerns the classified-information case, not the separate pending prosecution involving Comey's Instagram photograph.",
+        "category": "justice",
+        "title": "Federal judge dismisses Comey classified-information case",
+        "event_date": "2026-12-14",
+        "candidate_id": "comey-classified-information-case-dismissal",
+        "geography": "Washington, DC, United States",
+        "sources": [
+          {
+            "name": "Associated Press via Brandon Sun",
+            "url": "https://www.brandonsun.com/world/2026/12/14/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey"
+          },
+          {
+            "name": "Reuters via Virginia Lawyers Weekly",
+            "url": "https://valawyersweekly.com/2026/12/14/us-judge-dismisses-trump-doj-prosecution-of-ex-fbi-director-comey/"
+          }
+        ]
+      },
+      {
+        "summary": "The Raoni Institute announced on December 14 that Kayapo leader and Amazon forest campaigner Raoni Metuktire had died at an estimated age of 94. He had received palliative care following a cancer diagnosis. Reuters reported that he died Monday; Associated Press noted that the institute's announcement did not specify the day of death. December 14 is established as the announcement date.",
+        "category": "society",
+        "title": "Institute announces death of Indigenous leader Raoni Metuktire",
+        "event_date": "2026-12-14",
+        "candidate_id": "raoni-metuktire-death-announcement",
+        "geography": "Brazil",
+        "sources": [
+          {
+            "name": "Associated Press via ABC News",
+            "url": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Brazilian%2Bindigenous%2Bchief%2BRaoni%2BMetuktire%2Bhas%2Bdied%2C%2BG1%2Breports/27470227.html"
+          }
+        ]
+      },
+      {
+        "summary": "Israel's military said on December 14 that it had struck underground infrastructure in eastern Lebanon's Bekaa region that it alleged Hezbollah was using. It said it had identified activity at the sites. Reuters reported that the military issued no evacuation warnings before the strike. The military's description of the targets is an attributed claim.",
+        "category": "conflict",
+        "title": "Israeli military reports strike on alleged Hezbollah sites in eastern Lebanon",
+        "event_date": "2026-12-14",
+        "candidate_id": "israel-bekaa-underground-infrastructure-strike",
+        "geography": "Bekaa, Lebanon",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Israeli%2Bmilitary%2Bsays%2Bit%2Bstruck%2BHezbollah%2Binfrastructure%2Bin%2Beastern%2BLebanon/27470483.html"
+          }
+        ]
+      },
+      {
+        "summary": "Russia's defence ministry announced on December 14 that it would observe a Christmas ceasefire with Ukraine from 00:01 Moscow time on December 24 until 00:01 on December 26. Reuters reported that this would supplement previously announced New Year and Orthodox Christmas pauses. This records the announcement of a future ceasefire, not an observed cessation of fighting.",
+        "category": "diplomacy",
+        "title": "Russia announces additional Christmas ceasefire dates",
+        "event_date": "2026-12-14",
+        "candidate_id": "russia-christmas-ceasefire-announcement",
+        "geography": "Russia; Ukraine",
+        "sources": [
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://ca.marketscreener.com/news/putin-says-russia-is-ready-to-work-with-ukraine-us-and-europe-on-peace-ce7850deda80ff22"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-14"
+  },
+  "metadata": {
+    "responseId": "resp_0138355eea6e4ff1006b2076c925d087d2bec6df5d703daa1b",
+    "requestId": "req_9cd07f0776b8418094d6ffaa75cf3a79",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1093,
+    "inputTokens": 57897,
+    "outputTokens": 2622,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-14",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 105832,
+    "attemptDurationMs": 105832,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
