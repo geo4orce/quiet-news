@@ -259,6 +259,32 @@
         },
         "observedAt": "2026-12-13T23:07:40.796Z",
         "capturedAt": "2026-12-13T23:08:38.666Z"
+      },
+      {
+        "slot": 24,
+        "fromHour": 18,
+        "priorStories": [
+          {
+            "headline": "Trump signs government funding extension through March",
+            "body": "President Donald Trump signed legislation funding most federal agencies through March 19, 2027.\n\nThe measure provides full-year funding for the Department of Veterans Affairs, military construction and the legislative branch. The Senate had passed it on December 11.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "87d8680236483c7e74a871d81aeb4782a09df8bb88fc4bb9edd43d0715b4e13d",
+          "claimId": "1104e35b-c4f6-44c4-98ab-60e6943cb3b4",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-14T08:07:56.198Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-14T08:07:56.112Z"
       }
     ],
     "sift": null
