@@ -278,10 +278,10 @@
         "request": {
           "fingerprint": "87d8680236483c7e74a871d81aeb4782a09df8bb88fc4bb9edd43d0715b4e13d",
           "claimId": "1104e35b-c4f6-44c4-98ab-60e6943cb3b4",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-14T08:07:56.198Z",
-          "responseId": null
+          "responseId": "resp_09746cda5fa3e673006b1fa3e0981487d2ab32c3831b35e6f9"
         },
         "result": null,
         "observedAt": "2026-12-14T08:07:56.112Z"
