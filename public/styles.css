@@ -175,6 +175,50 @@ a.calendar-day[aria-current="date"] { color: var(--paper); background: var(--acc
 button.calendar-day:disabled { color: var(--muted); cursor: default; }
 .calendar-day-empty { visibility: hidden; }
 main { min-height: 50vh; }
+
+#about {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: clamp(32px, 6vw, 56px) 0;
+  font-size: clamp(1.125rem, 3vw, 1.25rem);
+  text-wrap: pretty;
+}
+
+.about-heading {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 4vw, 28px);
+  margin-bottom: 32px;
+}
+
+.about-heading img {
+  width: clamp(76px, 18vw, 112px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about-heading h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 5.5vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.about-heading p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font: 0.875rem/1.5 Arial, Helvetica, sans-serif;
+}
+
+.about-promise {
+  margin-bottom: 0;
+  color: var(--accent);
+  font-size: clamp(1rem, 4.5vw, 1.25rem);
+}
+
 #stories { padding: 18px 0 32px; }
 
 article {
