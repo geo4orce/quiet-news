@@ -515,14 +515,25 @@
       },
       "request": {
         "fingerprint": "941797c54f38989142ce6e3d3a666197594d6f5f673ba0a7c4b402a176691e8d",
-        "claimId": "43840bdf-6901-446f-a9d2-c5cf40e11bc9",
-        "status": "cancelled",
-        "attempts": 1,
-        "startedAt": "2026-12-15T09:07:49.549Z",
-        "responseId": "resp_01ad9c433d195da7006b210369c11c87d29e4ef06da05432d7",
-        "code": "overall_deadline"
+        "claimId": "9c57e844-bd74-4c2d-b3bd-2797b17b07d8",
+        "status": "submitting",
+        "attempts": 2,
+        "startedAt": "2026-12-15T14:01:47.115Z",
+        "responseId": null
       },
-      "result": null
+      "result": null,
+      "previousRequests": [
+        {
+          "fingerprint": "941797c54f38989142ce6e3d3a666197594d6f5f673ba0a7c4b402a176691e8d",
+          "claimId": "43840bdf-6901-446f-a9d2-c5cf40e11bc9",
+          "status": "cancelled",
+          "attempts": 1,
+          "startedAt": "2026-12-15T09:07:49.549Z",
+          "responseId": "resp_01ad9c433d195da7006b210369c11c87d29e4ef06da05432d7",
+          "code": "overall_deadline",
+          "manualRetryAuthorizedAt": "2026-12-15T14:01:47.114Z"
+        }
+      ]
     }
   }
 }
