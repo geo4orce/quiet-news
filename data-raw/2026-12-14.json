@@ -516,12 +516,103 @@
       "request": {
         "fingerprint": "941797c54f38989142ce6e3d3a666197594d6f5f673ba0a7c4b402a176691e8d",
         "claimId": "9c57e844-bd74-4c2d-b3bd-2797b17b07d8",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 2,
         "startedAt": "2026-12-15T14:01:47.115Z",
         "responseId": "resp_0aa96d59f6810437006b21484ddb1087d2aa434efd2c7ad6e5"
       },
-      "result": null,
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "china-huining-earthquake-rescue-casualty-update",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "comey-classified-information-case-dismissal",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eu-iran-cyber-sanctions-france",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eu-organised-crime-sanctions-framework",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eu-rodriguez-sanctions-decision-postponed",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eu-russia-22nd-sanctions-package-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eu-russian-information-interference-sanctions",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "houthis-hodeidah-hospital-strike-claim",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "israel-bekaa-underground-infrastructure-strike",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "japan-food-consumption-tax-cut-passage",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "raoni-metuktire-death-announcement",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "russia-christmas-ceasefire-announcement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "russia-four-cargo-vessels-odesa-claim",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "uk-fsb-centre-16-energy-cyber-sanctions",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-india-g20-trade-agreement-signing",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-vietnam-trade-negotiations-joint-statement",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": []
+        },
+        "metadata": {
+          "responseId": "resp_0aa96d59f6810437006b21484ddb1087d2aa434efd2c7ad6e5",
+          "requestId": "req_cf7e27cf7cad4294807670a68721cd73",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 764,
+          "inputTokens": 4574,
+          "outputTokens": 1291,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-14",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 2,
+          "httpStatus": 200,
+          "durationMs": 36258,
+          "attemptDurationMs": 36258,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      },
       "previousRequests": [
         {
           "fingerprint": "941797c54f38989142ce6e3d3a666197594d6f5f673ba0a7c4b402a176691e8d",
