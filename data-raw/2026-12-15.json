@@ -222,13 +222,139 @@
         "request": {
           "fingerprint": "b97af86a6ec6060c30cd00376fc1e641b694ea2a114c85002bd230dd5f0e1e9f",
           "claimId": "76afe648-e919-43db-913e-fe73dd02afb8",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-15T23:07:50.968Z",
           "responseId": "resp_039fa32cade2d427006b21c84bd50087d29fee5685f21d61d2"
         },
-        "result": null,
-        "observedAt": "2026-12-15T23:07:50.890Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "G20 leaders issued the Doral Declaration, outlining cooperation on economic growth, energy supply, emerging technologies and trade. The declaration supports voluntary international technology cooperation while preserving national policymaking authority, condemns forced labour in supply chains and the coercive restriction of food trade, and welcomes more than $2.5 billion in Ebola-response assistance pledges made during the US presidency. It calls for timely disbursement of those pledges; they are not reported as funds already delivered.",
+                "category": "international relations",
+                "title": "G20 leaders issue Doral Declaration",
+                "event_date": "2026-12-15",
+                "candidate_id": "g20-doral-declaration",
+                "geography": "International; United States",
+                "sources": [
+                  {
+                    "name": "White House",
+                    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+                  },
+                  {
+                    "name": "White House travel press pool via BNO News",
+                    "url": "https://bnonews.com/whpool/uue6g1tG"
+                  }
+                ]
+              },
+              {
+                "summary": "The FDA approved GRAIL's Galleri prescription blood test to screen for multiple cancers in adults aged 50 and older who are not already being evaluated for suspected cancer. The agency described it as the first FDA-approved multi-cancer detection test. Galleri detected approximately one-third of cancers in the two major supporting studies. False-positive and false-negative results remain risks, and a negative result does not rule out cancer or replace recommended routine screening.",
+                "category": "health",
+                "title": "FDA approves Galleri multi-cancer screening blood test",
+                "event_date": "2026-12-15",
+                "candidate_id": "fda-galleri-multi-cancer-test-approval",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "US Food and Drug Administration",
+                    "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+                  },
+                  {
+                    "name": "US Food and Drug Administration device approval record",
+                    "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
+                  }
+                ]
+              },
+              {
+                "summary": "The FDA approved Novartis's Khondaya (ianalumab-bdux) injection for adults with severe Sjögren's disease, describing it as the first approved treatment targeting the disease's underlying cause. The medicine reduces B cells and is administered under the skin every four weeks. In two supporting trials, patients with severe disease experienced reductions in disease activity compared with placebo. Reported adverse reactions included injection reactions, reduced levels of certain white blood cells and increased infection risk.",
+                "category": "health",
+                "title": "FDA approves Khondaya for severe Sjögren's disease",
+                "event_date": "2026-12-15",
+                "candidate_id": "fda-khondaya-sjogrens-approval",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "US Food and Drug Administration",
+                    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+                  }
+                ]
+              },
+              {
+                "summary": "Canadian Prime Minister Mark Carney and the presidents of Brazil and Mexico met at the G20 summit and agreed to develop an action plan for their partnership and meet again in 2027. Canada's readout identifies cooperation on critical minerals, supply-chain resilience, agricultural inputs, food security and environmental protection. The agreement concerns further cooperation rather than a completed trade treaty.",
+                "category": "international relations",
+                "title": "Canada, Brazil and Mexico agree to develop cooperation action plan",
+                "event_date": "2026-12-15",
+                "candidate_id": "canada-brazil-mexico-cooperation-action-plan",
+                "geography": "Canada; Brazil; Mexico",
+                "sources": [
+                  {
+                    "name": "Prime Minister of Canada",
+                    "url": "https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-mexico-claudia-sheinbaum-and"
+                  }
+                ]
+              },
+              {
+                "summary": "Canada and Brazil announced the launch of negotiations toward a bilateral trade agreement aimed at expanding market access and investment. Their joint statement says officials will pursue negotiations on an accelerated timeline and work toward an accession clause allowing other MERCOSUR members to join on mutually agreed terms. No completed agreement or immediate tariff changes were announced.",
+                "category": "trade",
+                "title": "Canada and Brazil launch bilateral trade negotiations",
+                "event_date": "2026-12-15",
+                "candidate_id": "canada-brazil-trade-negotiations-launch",
+                "geography": "Canada; Brazil",
+                "sources": [
+                  {
+                    "name": "Prime Minister of Canada joint statement",
+                    "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/joint-statement-launch-negotiations-trade-agreement-between-canada-and"
+                  }
+                ]
+              },
+              {
+                "summary": "Ukrainian President Volodymyr Zelensky said Russian missile attacks killed five people in Kyiv and one woman in Dnipro. He reported strikes on energy infrastructure, a shopping mall, vehicles and an enterprise, with additional people injured. Kyiv Mayor Vitali Klitschko had earlier reported four deaths and three injuries in the capital's Obolonskyi district and warned of possible heating disruptions after infrastructure was hit. The casualty figures are attributed to Ukrainian officials and remained provisional.",
+                "category": "conflict",
+                "title": "Ukrainian officials report deadly Russian missile strikes on Kyiv and Dnipro",
+                "event_date": "2026-12-15",
+                "candidate_id": "russian-missile-strikes-kyiv-dnipro-dec15",
+                "geography": "Ukraine",
+                "sources": [
+                  {
+                    "name": "Reuters via Arab News",
+                    "url": "https://www.arabnews.com/world/zelensky-says-russia-kills-five-in-kyiv-attack-hurting-efforts-to-achieve-peace-3016625"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Kyiv%2Bmayor%2Bsays%2Bfour%2Bkilled,%2Bthree%2Binjured%2Bin%2BRussian%2Battack%2Bon%2Bcapital/27478672.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-15"
+          },
+          "metadata": {
+            "responseId": "resp_039fa32cade2d427006b21c84bd50087d29fee5685f21d61d2",
+            "requestId": "req_c237a6c96aee4724a903f7c43e4dbf6f",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 658,
+            "inputTokens": 53110,
+            "outputTokens": 1930,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-15",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 65249,
+            "attemptDurationMs": 65249,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-15T23:07:50.890Z",
+        "capturedAt": "2026-12-15T23:08:56.218Z"
       }
     ],
     "sift": null
