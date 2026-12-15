@@ -131,13 +131,89 @@
         "request": {
           "fingerprint": "6d237f0ac4bd64c7e41a335efe218757d83f5c6f5660c978377ee67f289ffd09",
           "claimId": "095f2559-af3b-4c82-b1fc-fc9965920cf8",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-15T17:07:41.640Z",
           "responseId": "resp_0a8b077d1cc44d92006b2173e19fbc87d29937b42287359b4d"
         },
-        "result": null,
-        "observedAt": "2026-12-15T17:07:41.568Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The Bureau of Labor Statistics released November producer-price data at 8:30 a.m. Eastern. The final-demand index fell 0.1% during the month, seasonally adjusted, and rose 5.7% over the preceding 12 months. Goods prices fell 1.4%, while services prices increased 0.5%. Excluding foods, energy and trade services, final-demand prices rose 0.4% in November and 4.9% over 12 months. Figures for July through October were revised to incorporate late reports and respondent corrections.",
+                "category": "economy",
+                "title": "US producer prices fall 0.1% in November",
+                "event_date": "2026-12-15",
+                "candidate_id": "us-november-2026-producer-price-release",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "US Bureau of Labor Statistics",
+                    "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+                  }
+                ]
+              },
+              {
+                "summary": "The United States, Armenia, Azerbaijan, Kazakhstan, Uzbekistan and Türkiye signed a declaration supporting the proposed Trump Route for International Peace and Prosperity at the G20 summit in Doral, Florida. The declaration commits participants to peaceful resolution of differences, respect for sovereignty and cooperation on regional trade and connectivity. Türkiye, Kazakhstan and Uzbekistan joined the initiative involving the United States, Armenia and Azerbaijan. The signing does not establish that the proposed transportation infrastructure is operational.",
+                "category": "international relations",
+                "title": "Six countries sign declaration supporting regional transport initiative",
+                "event_date": "2026-12-15",
+                "candidate_id": "g20-tripp-six-country-declaration",
+                "geography": "United States; Armenia; Azerbaijan; Kazakhstan; Uzbekistan; Türkiye",
+                "sources": [
+                  {
+                    "name": "White House",
+                    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
+                  },
+                  {
+                    "name": "White House travel press pool via BNO News",
+                    "url": "https://bnonews.com/whpool/ggeL4YQG"
+                  }
+                ]
+              },
+              {
+                "summary": "Pfizer issued its 2027 financial guidance, forecasting revenue of $58 billion to $61 billion and adjusted diluted earnings per share of $2.70 to $2.90. The company anticipates approximately $5 billion in negative revenue effects from products facing generic and biosimilar competition. It reaffirmed its 2026 guidance of $62 billion to $64 billion in revenue and adjusted diluted earnings per share of $2.95 to $3.05. These figures are company forecasts, not reported results.",
+                "category": "business",
+                "title": "Pfizer issues 2027 outlook and reaffirms 2026 guidance",
+                "event_date": "2026-12-15",
+                "candidate_id": "pfizer-2027-financial-guidance",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Pfizer",
+                    "url": "https://www.pfizer.com/print/pdf/node/563844"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-15"
+          },
+          "metadata": {
+            "responseId": "resp_0a8b077d1cc44d92006b2173e19fbc87d29937b42287359b4d",
+            "requestId": "req_cba6ab29a8794fcb996fd7fb354c28fa",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 485,
+            "inputTokens": 47572,
+            "outputTokens": 1117,
+            "webSearchCalls": 5,
+            "stage": "discovery",
+            "targetDate": "2026-12-15",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 37955,
+            "attemptDurationMs": 37955,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-15T17:07:41.568Z",
+        "capturedAt": "2026-12-15T17:08:19.595Z"
       }
     ],
     "sift": null
