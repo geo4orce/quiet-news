@@ -516,10 +516,11 @@
       "request": {
         "fingerprint": "941797c54f38989142ce6e3d3a666197594d6f5f673ba0a7c4b402a176691e8d",
         "claimId": "43840bdf-6901-446f-a9d2-c5cf40e11bc9",
-        "status": "in_progress",
+        "status": "cancelled",
         "attempts": 1,
         "startedAt": "2026-12-15T09:07:49.549Z",
-        "responseId": "resp_01ad9c433d195da7006b210369c11c87d29e4ef06da05432d7"
+        "responseId": "resp_01ad9c433d195da7006b210369c11c87d29e4ef06da05432d7",
+        "code": "overall_deadline"
       },
       "result": null
     }
