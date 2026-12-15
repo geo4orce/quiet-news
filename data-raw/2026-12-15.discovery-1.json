@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-15",
+  "batch": 1,
+  "captured_at": "2026-12-15T11:08:46.971Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "AstraZeneca and Rhythm Pharmaceuticals announced a definitive acquisition agreement. AstraZeneca would pay $128 per share in upfront cash, approximately $10.1 billion, plus contingent rights worth up to $14 per share, approximately $1.1 billion, tied to regulatory milestones. Both boards approved the transaction. Completion remains subject to Rhythm shareholder approval, regulatory approvals and other closing conditions.",
+        "category": "business",
+        "title": "AstraZeneca agrees to acquire Rhythm Pharmaceuticals",
+        "event_date": "2026-12-15",
+        "candidate_id": "astrazeneca-rhythm-acquisition-agreement",
+        "geography": "United Kingdom; United States",
+        "sources": [
+          {
+            "name": "Rhythm Pharmaceuticals announcement via GlobeNewswire",
+            "url": "https://www.globenewswire.com/news-release/2026/12/15/3421308/0/en/astrazeneca-to-acquire-rhythm-pharmaceuticals-expanding-its-rare-disease-platform-to-rare-obesity.html"
+          }
+        ]
+      },
+      {
+        "summary": "The Financial Conduct Authority announced that it would no longer defend legal challenges to its motor-finance compensation scheme. It requested a stay of litigation until February 16, 2027, to allow a transition toward complaints handling without an industry-wide scheme. The regulator said normal complaint-handling requirements would apply once litigation ends, subject to individually agreed alternatives; the existing court order remains in place pending agreement on a stay.",
+        "category": "regulation",
+        "title": "UK regulator stops defending motor-finance compensation scheme",
+        "event_date": "2026-12-15",
+        "candidate_id": "uk-fca-motor-finance-legal-defense-ended",
+        "geography": "United Kingdom",
+        "sources": [
+          {
+            "name": "Financial Conduct Authority",
+            "url": "https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme"
+          }
+        ]
+      },
+      {
+        "summary": "The Office for National Statistics released estimates putting unemployment at 4.7% in August–October 2026, compared with 4.6% in the preceding overlapping three-month period. Annual regular earnings growth slowed to 3.4%, from 3.6%. ONS also flagged a payroll-data issue that may have understated wage growth. Its employment bulletin cautions against drawing conclusions from short-term Labour Force Survey changes because of remaining volatility.",
+        "category": "economy",
+        "title": "UK releases unemployment and earnings estimates for August–October",
+        "event_date": "2026-12-15",
+        "candidate_id": "uk-december-labour-market-release",
+        "geography": "United Kingdom",
+        "sources": [
+          {
+            "name": "Office for National Statistics",
+            "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/employmentintheuk/december2026"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/UK%2Bjob%2Bmarket%2Bsoftens%2Bahead%2Bof%2BBoE%2Bdecision,%2Bdata%2Bworries%2Bresurface/27474583.html"
+          }
+        ]
+      },
+      {
+        "summary": "France's competition authority imposed a €275 million fine on Meta for abusing its dominant position in social-media display advertising through practices affecting independent advertising-verification providers. The authority said access conditions for Meta's verification partnerships were insufficiently objective, transparent and nondiscriminatory. The decision concludes proceedings opened following a complaint from Adloox, now P39 France.",
+        "category": "regulation",
+        "title": "French competition authority fines Meta €275 million",
+        "event_date": "2026-12-15",
+        "candidate_id": "france-meta-ad-verification-antitrust-fine",
+        "geography": "France",
+        "sources": [
+          {
+            "name": "Autorité de la concurrence",
+            "url": "https://www.autoritedelaconcurrence.fr/fr/print/pdf/node/12542"
+          }
+        ]
+      },
+      {
+        "summary": "Stellantis announced an agreement with French consumer association Que Choisir Ensemble to compensate drivers instructed not to use their vehicles during recalls of defective Takata airbags. According to the company, the agreement ends the association's group legal action concerning the vehicle immobilisations.",
+        "category": "consumer affairs",
+        "title": "Stellantis agrees compensation for French drivers affected by Takata recalls",
+        "event_date": "2026-12-15",
+        "candidate_id": "stellantis-france-takata-compensation-agreement",
+        "geography": "France",
+        "sources": [
+          {
+            "name": "Reuters via Global Banking & Finance Review",
+            "url": "https://www.globalbankingandfinance.com/stellantis-compensate-french-drivers-takata-recall-case/"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-15"
+  },
+  "metadata": {
+    "responseId": "resp_06c624b62df27a21006b211f8c6b0887d28d3d1835ad8feba6",
+    "requestId": "req_527d45a6ebf54b569be11384387c55b6",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 758,
+    "inputTokens": 50598,
+    "outputTokens": 1713,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-15",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 54608,
+    "attemptDurationMs": 54608,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
