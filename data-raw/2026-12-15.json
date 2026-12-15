@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-15",
+  "runs": [],
+  "collection": {
+    "version": 1,
+    "batches": [
+      {
+        "slot": 6,
+        "fromHour": 0,
+        "priorStories": [],
+        "request": {
+          "fingerprint": "2a675b9c69b58a723685a128bad009af78445f6e160376164d9b933f8152fa13",
+          "claimId": "f7431e6c-93e1-426b-a950-ffc1c819a602",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-15T11:07:52.362Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-15T11:07:52.303Z"
+      }
+    ],
+    "sift": null
+  }
+}
