@@ -491,12 +491,134 @@
       "request": {
         "fingerprint": "00be4fb3b35918054d80a4236d8a0a6163619e0f3fb5afc228a9722050f8b391",
         "claimId": "5ed9647e-650a-44e8-9d43-e504eeeaca3d",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-16T09:07:49.092Z",
         "responseId": "resp_0461ac033f27541f006b2254e920fc87d2ae11e00a6b1a377c"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "astrazeneca-rhythm-acquisition-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "canada-brazil-mexico-cooperation-action-plan",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "canada-brazil-trade-negotiations-launch",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "fda-khondaya-sjogrens-approval",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "france-meta-ad-verification-antitrust-fine",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "g20-doral-declaration",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "g20-tripp-six-country-declaration",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "minnesota-ochoa-pretti-murder-charges",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "pfizer-2027-financial-guidance",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "russian-missile-strikes-kyiv-dnipro-dec15",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "stellantis-france-takata-compensation-agreement",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "trump-xi-doral-bilateral-dinner",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "uk-december-labour-market-release",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "uk-fca-motor-finance-legal-defense-ended",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-house-defense-authorization-rule-fails",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-november-2026-producer-price-release",
+              "code": "incremental_update"
+            }
+          ],
+          "stories": [
+            {
+              "body": "The FDA approved GRAIL’s Galleri prescription blood test to screen for multiple cancers in adults 50 and older who are not already being evaluated for suspected cancer. The agency described it as the first FDA-approved multi-cancer detection test.\n\nGalleri detected approximately one-third of cancers in the two major studies supporting approval. False-positive and false-negative results remain risks. A negative result does not rule out cancer, and the test does not replace recommended routine cancer screening.",
+              "candidate_id": "fda-galleri-multi-cancer-test-approval",
+              "headline": "FDA approves first multi-cancer screening blood test",
+              "sources": [
+                {
+                  "name": "US Food and Drug Administration",
+                  "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+                },
+                {
+                  "name": "US Food and Drug Administration device approval record",
+                  "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
+                }
+              ]
+            },
+            {
+              "body": "Ukraine and Russia each received 500 prisoners in an exchange on December 15, according to Ukrainian President Volodymyr Zelensky and Russia’s Defense Ministry.\n\nZelensky said the Ukrainians released included seriously ill and severely wounded prisoners and people held since 2022. The completed exchange was one stage of a broader arrangement; larger announced totals had not all been exchanged that day.",
+              "candidate_id": "ukraine-russia-dec15-prisoner-exchange",
+              "headline": "Ukraine and Russia exchange 1,000 prisoners",
+              "sources": [
+                {
+                  "name": "The Kyiv Independent",
+                  "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+                },
+                {
+                  "name": "Ukrainian President Volodymyr Zelensky",
+                  "url": "https://t.me/V_Zelenskiy_official/22228"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_0461ac033f27541f006b2254e920fc87d2ae11e00a6b1a377c",
+          "requestId": "req_7949cca9d6434bbab565f37a6286f9fd",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 2511,
+          "inputTokens": 4597,
+          "outputTokens": 3496,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-15",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 94688,
+          "attemptDurationMs": 94688,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
