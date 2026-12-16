@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-15",
+  "batch": 4,
+  "captured_at": "2026-12-16T08:08:56.003Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "President Donald Trump and Chinese President Xi Jinping met over dinner at Trump National Doral in Florida on December 15. According to a White House official cited by the traveling press pool, dinner and discussions lasted from 6:24 p.m. to 9 p.m. China's foreign ministry said the leaders discussed bilateral relations, Taiwan, semiconductor exports, Japan and the Korean Peninsula, and agreed to cooperate on chips. That readout does not establish a specific change to US semiconductor export restrictions.",
+        "category": "international relations",
+        "title": "Trump and Xi hold bilateral dinner after G20 summit",
+        "event_date": "2026-12-15",
+        "candidate_id": "trump-xi-doral-bilateral-dinner",
+        "geography": "United States; China",
+        "sources": [
+          {
+            "name": "White House traveling press pool via ZennieReport",
+            "url": "https://zenniereport.com/2026/12/15/white-house-press-pool-reports-2026-12-15/"
+          },
+          {
+            "name": "Ministry of Foreign Affairs of China",
+            "url": "https://www.mfa.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202612/t20261216_12080827.html"
+          }
+        ]
+      },
+      {
+        "summary": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa with intentional second-degree murder and second-degree felony murder in the January 24 shooting death of Minneapolis nurse Alex Pretti. A nationwide arrest warrant was issued, according to MPR News. The charges are allegations, not findings of guilt. Prosecutors did not announce charges against the other federal agents involved.",
+        "category": "justice",
+        "title": "Minnesota prosecutors charge Border Patrol agent in Alex Pretti killing",
+        "event_date": "2026-12-15",
+        "candidate_id": "minnesota-ochoa-pretti-murder-charges",
+        "geography": "United States; Minnesota",
+        "sources": [
+          {
+            "name": "Minnesota Attorney General",
+            "url": "https://ag.state.mn.us/Office/Communications/2026/12/15_Ochoa.asp"
+          },
+          {
+            "name": "Minnesota criminal complaint",
+            "url": "https://www.ag.state.mn.us/Office/Communications/2026/docs/26A11669_Ochoa_Complaint.pdf"
+          },
+          {
+            "name": "MPR News",
+            "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+          }
+        ]
+      },
+      {
+        "summary": "Ukraine and Russia each received 500 prisoners in an exchange on December 15, according to Ukrainian President Volodymyr Zelensky and Russia's Defense Ministry. Zelensky said the Ukrainians released included seriously ill and severely wounded prisoners and people held since 2022. The completed exchange was one stage of a broader arrangement; larger announced totals had not all been exchanged that day.",
+        "category": "conflict",
+        "title": "Ukraine and Russia exchange 500 prisoners each",
+        "event_date": "2026-12-15",
+        "candidate_id": "ukraine-russia-dec15-prisoner-exchange",
+        "geography": "Ukraine; Russia; Belarus",
+        "sources": [
+          {
+            "name": "The Kyiv Independent",
+            "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+          },
+          {
+            "name": "Ukrainian President Volodymyr Zelensky",
+            "url": "https://t.me/V_Zelenskiy_official/22228"
+          }
+        ]
+      },
+      {
+        "summary": "The US House rejected H. Res. 1699, the procedural rule needed to consider the fiscal 2027 National Defense Authorization Act, by 212 votes to 216. Four Republicans joined 212 Democrats in opposing the rule. The vote prevented the defense bill from advancing under that procedure; it was not a vote enacting or repealing defense policy.",
+        "category": "government",
+        "title": "US House rejects procedural rule for fiscal 2027 defense bill",
+        "event_date": "2026-12-15",
+        "candidate_id": "us-house-defense-authorization-rule-fails",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "US House Republican Cloakroom floor summary",
+            "url": "https://repcloakroom.house.gov/floor/tuesday-december-15th-2026/"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Prospects%2Bfor%2BUS%2Bdefense%2Bbill%2Bin%2Bdoubt%2Bafter%2Bit%2Bfails%2Bto%2Badvance%2Bin%2BHouse/27480206.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-15"
+  },
+  "metadata": {
+    "responseId": "resp_0f91a07f2414a0f9006b2246d2056887d2916f78756466c266",
+    "requestId": "req_eeacb76ef4a8494fa552b98f2bec62bc",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1258,
+    "inputTokens": 60233,
+    "outputTokens": 2432,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-15",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 74979,
+    "attemptDurationMs": 74979,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
