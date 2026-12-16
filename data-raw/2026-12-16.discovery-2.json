@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-16",
+  "batch": 2,
+  "captured_at": "2026-12-16T17:08:45.656Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Ukraine and Russia exchanged another 1,000 prisoners on December 16, with 500 returned to each side, Reuters reported. U.S. envoys Steve Witkoff and Jared Kushner observed the operation at the Belarus–Ukraine border. The two-day exchange returned 2,000 prisoners in total, according to figures from the two sides, fewer than previously announced totals exceeding 3,400. Further exchanges remained under discussion and had not been completed.",
+        "category": "security",
+        "title": "Ukraine and Russia exchange another 1,000 prisoners on second day",
+        "event_date": "2026-12-16",
+        "candidate_id": "ukraine-russia-second-day-prisoner-exchange-2026-12-16",
+        "geography": "Ukraine; Russia; Belarus",
+        "sources": [
+          {
+            "name": "Reuters via Devdiscourse",
+            "url": "https://www.devdiscourse.com/article/international/4022174-ukraine-and-russia-swap-1000-more-prisoners-under-gaze-of-witkoff-and-kushner"
+          }
+        ]
+      },
+      {
+        "summary": "The U.S. Census Bureau released advance estimates on December 16 showing November retail and food services sales of $748.7 billion, virtually unchanged from October and 6.2% higher than a year earlier. October's monthly increase was revised from 0.2% to 0.3%. The estimates are adjusted for seasonal variation and holiday and trading-day differences, but not for price changes.",
+        "category": "economy",
+        "title": "U.S. November retail sales virtually unchanged, Census Bureau reports",
+        "event_date": "2026-12-16",
+        "candidate_id": "us-november-retail-sales-release-2026-12-16",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "U.S. Census Bureau",
+            "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+          }
+        ]
+      },
+      {
+        "summary": "The Federal Reserve reported on December 16 that U.S. industrial production declined 0.1% in November after falling 0.4% in October. Manufacturing output decreased 0.2%, utilities output fell 2.2%, and mining output rose 2.1%. Total industrial production was 1.8% above its year-earlier level. Capacity utilization declined to 76.7%, below its long-run average.",
+        "category": "economy",
+        "title": "Federal Reserve reports November decline in U.S. industrial production",
+        "event_date": "2026-12-16",
+        "candidate_id": "us-november-industrial-production-release-2026-12-16",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Federal Reserve Board",
+            "url": "https://www.federalreserve.gov/releases/g17/20261216/default.htm"
+          }
+        ]
+      },
+      {
+        "summary": "The OpenAI Foundation announced an initial $200 million in research and development grants on December 16 for a program focused on tuberculosis and newborn mortality. Projects include tuberculosis drug and vaccine research and neonatal early-warning tools. Reuters reported grants of $77.2 million to the University of Cape Town and $37.4 million to Northwestern University. These are research commitments, not announcements of approved treatments or demonstrated clinical benefits.",
+        "category": "health",
+        "title": "OpenAI Foundation announces $200 million in disease-research grants",
+        "event_date": "2026-12-16",
+        "candidate_id": "openai-foundation-high-burden-disease-grants-2026-12-16",
+        "geography": "Global; United States; United Kingdom; South Africa",
+        "sources": [
+          {
+            "name": "OpenAI Foundation",
+            "url": "https://openaifoundation.org/news/high-burden-diseases"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/OpenAI%2BFoundation%2Bcommits%2B%24200%2Bmillion%2Bin%2Bgrants%2Bto%2Bfight%2BTB%2C%2Bnewborn%2Bdeaths/27482892.html"
+          }
+        ]
+      },
+      {
+        "summary": "A bipartisan coalition of state attorneys general filed a federal lawsuit in Rhode Island on December 16 against major U.S. and Chinese AI developers. The plaintiffs allege that high-risk AI development threatens public safety and seek independent monitoring and restrictions on further training and release until safety is independently verified. They also filed a motion for a preliminary injunction. The filing requests court intervention; it does not itself impose a development ban or establish the allegations as fact.",
+        "category": "technology",
+        "title": "State attorneys general sue AI developers seeking independent safety oversight",
+        "event_date": "2026-12-16",
+        "candidate_id": "states-ai-developer-safety-lawsuit-2026-12-16",
+        "geography": "United States; Rhode Island",
+        "sources": [
+          {
+            "name": "Rhode Island Attorney General's Office",
+            "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+          },
+          {
+            "name": "Rhode Island Attorney General's Office case documents",
+            "url": "https://riag.ri.gov/ai"
+          },
+          {
+            "name": "NPR via Ocean State Media",
+            "url": "https://www.oceanstatemedia.org/national/2026-12-16/states-sue-openai-meta-anthropic-and-chinese-ai-giants-over-catastrophic-risks"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-16"
+  },
+  "metadata": {
+    "responseId": "resp_0ef117a7fd0d0ba1006b22c5659f3087d2ab9867632eefc4ec",
+    "requestId": "req_7408d53bf0dd4b6990226e52b1c0648a",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 671,
+    "inputTokens": 57244,
+    "outputTokens": 1966,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-16",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 60750,
+    "attemptDurationMs": 60750,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
