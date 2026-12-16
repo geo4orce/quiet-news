@@ -307,13 +307,139 @@
         "request": {
           "fingerprint": "d5fec69c91392d3d85d86c4540e0648ecc2223e924daba89c62603392898562c",
           "claimId": "2e0416b8-9f22-4483-9b2a-f31c37dbb98d",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-16T23:07:44.257Z",
           "responseId": "resp_0cca926e9b9721c3006b2319c3bf9887d2bf5b9c704fef4e68"
         },
-        "result": null,
-        "observedAt": "2026-12-16T23:07:44.191Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "A House Ethics investigative subcommittee disclosed four counts against Representative Henry Cuellar on December 16, alleging improper foreign gifts, conflicts of interest and inaccurate financial disclosures. It recommended censure and a fine exceeding $600,000. Cuellar denied that his family received impermissible gifts and said the payments were legitimate consulting compensation. The full committee said an adjudicatory process must precede any sanctions recommendation to the House and that further action would fall to the next Congress.",
+                "category": "government",
+                "title": "House ethics investigators recommend censure and fine for Henry Cuellar",
+                "event_date": "2026-12-16",
+                "candidate_id": "house-ethics-cuellar-sanctions-recommendation-2026-12-16",
+                "geography": "United States; Texas",
+                "sources": [
+                  {
+                    "name": "U.S. House Committee on Ethics",
+                    "url": "https://ethics.house.gov/wp-content/uploads/2026/12/Press-Release-Rep.-Cuellar-12.16.26.pdf"
+                  },
+                  {
+                    "name": "The Texas Tribune",
+                    "url": "https://www.texastribune.org/2026/12/16/texas-henry-cuellar-house-ethics-censure-fine-azerbaijan-trump-pardon/"
+                  }
+                ]
+              },
+              {
+                "summary": "No-confidence motions against French Prime Minister Sebastien Lecornu's government failed in the National Assembly on December 16. France Unbowed and Socialist lawmakers introduced the motions after the government used a constitutional provision to advance its latest budget bills without a vote. The government had also survived separate confidence votes on Friday and Monday.",
+                "category": "government",
+                "title": "French government survives another round of no-confidence votes",
+                "event_date": "2026-12-16",
+                "candidate_id": "france-government-confidence-votes-2026-12-16",
+                "geography": "France",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/French%2Bgovernment%2Bsurvives%2Bno-confidence%2Bvotes/27484179.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Israeli artillery struck a UN position in southern Syria on December 16, killing four Nepalese peacekeepers, according to UN peacekeeping chief Jean-Pierre Lacroix. The initial UN account reported two deaths and 12 wounded; two additional deaths were subsequently confirmed. Israel said a shell deviated from its intended target and described the strike as inadvertent. Its investigation remained ongoing. Nepal condemned the strike and sought accountability.",
+                "category": "security",
+                "title": "Israeli artillery strike kills four Nepalese UN peacekeepers in Syria",
+                "event_date": "2026-12-16",
+                "candidate_id": "syria-israeli-strike-un-peacekeepers-2026-12-16",
+                "geography": "Syria; Israel; Nepal",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/israel-syria-united-nations-assad-sharaa-b49c46a551c63afd2408e6856d735e7c"
+                  },
+                  {
+                    "name": "Anadolu Agency",
+                    "url": "https://www.aa.com.tr/en/middle-east/israeli-artillery-fire-kills-4-un-peacekeepers-in-southern-syria-un-peacekeeping-chief/4161728"
+                  }
+                ]
+              },
+              {
+                "summary": "Iran's Revolutionary Guards Navy claimed on December 16 that four oil tankers suffered explosions and fires in the Strait of Hormuz, including two conducting ship-to-ship transfers. Reuters said it could not independently verify the report. Iran attributed some explosions to naval mines; U.S. Central Command had said on December 13 that primary transit routes remained clear of mines. The identities and condition of the four claimed vessels were not independently established in the report.",
+                "category": "security",
+                "title": "Iran claims four tankers suffered explosions and fires in Hormuz",
+                "event_date": "2026-12-16",
+                "candidate_id": "iran-hormuz-four-tanker-fire-claim-2026-12-16",
+                "geography": "Strait of Hormuz; Iran",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Iran%2Bsays%2Boil%2Btankers%2Bon%2Bfire%2Bin%2BHormuz,%2Bannounces%2Bnew%2Bphase%2Bof%2Bmanagement/27484138.html"
+                  }
+                ]
+              },
+              {
+                "summary": "CMS actuarial researchers released a study on December 16 estimating that U.S. healthcare spending increased 7.6% to $5.7 trillion in 2025, or $16,667 per person. Spending grew faster than the overall economy for a third consecutive year. Medicaid spending increased 9.6%, compared with 7.5% in 2024. The study was published in Health Affairs; the figures describe 2025 expenditures, not spending occurring on the release date.",
+                "category": "health",
+                "title": "Federal researchers report U.S. healthcare spending reached $5.7 trillion in 2025",
+                "event_date": "2026-12-16",
+                "candidate_id": "us-health-spending-2025-report-2026-12-16",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Stateline",
+                    "url": "https://stateline.org/2026/12/16/national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say/"
+                  }
+                ]
+              },
+              {
+                "summary": "Argentina's lower house voted 139–113 on December 16 to approve an electoral reform bill suspending nationwide presidential primaries for 2027. The Senate had approved the legislation on November 26. The measure provides a one-year suspension rather than permanent abolition. Associated Press reported that lawmakers were still deciding individual provisions into the evening. The vote establishes legislative approval, not evidence that every provision had already taken effect.",
+                "category": "government",
+                "title": "Argentina's lower house approves suspension of 2027 presidential primaries",
+                "event_date": "2026-12-16",
+                "candidate_id": "argentina-2027-primary-suspension-vote-2026-12-16",
+                "geography": "Argentina",
+                "sources": [
+                  {
+                    "name": "Reuters via Investing.com",
+                    "url": "https://www.investing.com/news/world-news/argentinas-congress-scraps-presidential-primaries-in-win-for-milei-5091108"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/f02cb0699f0354a41672eb1f20ea9a9b"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-16"
+          },
+          "metadata": {
+            "responseId": "resp_0cca926e9b9721c3006b2319c3bf9887d2bf5b9c704fef4e68",
+            "requestId": "req_b2cffcccb5ce4321bf6de4c84bbf5414",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 923,
+            "inputTokens": 57700,
+            "outputTokens": 2511,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-16",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 68629,
+            "attemptDurationMs": 68629,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-16T23:07:44.191Z",
+        "capturedAt": "2026-12-16T23:08:52.886Z"
       }
     ],
     "sift": null
