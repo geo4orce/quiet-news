@@ -307,10 +307,10 @@
         "request": {
           "fingerprint": "d5fec69c91392d3d85d86c4540e0648ecc2223e924daba89c62603392898562c",
           "claimId": "2e0416b8-9f22-4483-9b2a-f31c37dbb98d",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-16T23:07:44.257Z",
-          "responseId": null
+          "responseId": "resp_0cca926e9b9721c3006b2319c3bf9887d2bf5b9c704fef4e68"
         },
         "result": null,
         "observedAt": "2026-12-16T23:07:44.191Z"
