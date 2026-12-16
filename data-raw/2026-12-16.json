@@ -41,13 +41,79 @@
         "request": {
           "fingerprint": "18406a4f7392844cbd67f4a2ef5318f61ba323a0b4828ae0661561d59e29e98e",
           "claimId": "bb4cc727-4920-4065-b089-3eef4fb672ee",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-16T11:07:59.907Z",
           "responseId": "resp_031b0cdbb4bb1abc006b227114a0d087d2ae55a69c1ed19c29"
         },
-        "result": null,
-        "observedAt": "2026-12-16T11:07:59.823Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "South Korea’s Joint Chiefs of Staff said North Korea fired several short-range ballistic missiles toward waters off its west coast from the Jongju area of North Phyongan Province at about 07:20 UTC on December 16. South Korea said it was sharing information with the United States and Japan and maintaining readiness for additional launches. Missile specifications and flight ranges remained under analysis.",
+                "category": "security",
+                "title": "South Korea reports North Korean ballistic missile launches toward Yellow Sea",
+                "event_date": "2026-12-16",
+                "candidate_id": "north-korea-yellow-sea-missile-launches-2026-12-16",
+                "geography": "North Korea; South Korea",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/North%2BKorea%2Bfires%2Bshort-range%2Bballistic%2Bmissiles%2Boff%2Bits%2Bwest%2Bcoast%2C%2BSeoul%2Bsays/27481024.html"
+                  },
+                  {
+                    "name": "Aju Press",
+                    "url": "https://m.ajupress.com/view/20261216174848289"
+                  }
+                ]
+              },
+              {
+                "summary": "Woolworths said on December 16 that online services would remain unavailable until the new year following cyber incidents earlier in December, with restoration to occur in stages once considered safe. The company said all its supermarkets in Australia and New Zealand remained open and received regular deliveries, although many had supply gaps. It said systems recovery and the criminal investigation were continuing.",
+                "category": "business",
+                "title": "Woolworths says cyberattack-disrupted online services will remain offline until new year",
+                "event_date": "2026-12-16",
+                "candidate_id": "woolworths-online-services-recovery-update-2026-12-16",
+                "geography": "Australia; New Zealand",
+                "sources": [
+                  {
+                    "name": "Woolworths Group ASX announcement",
+                    "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Cyberattack-hit%2BWoolworths%2Bwont%2Bresume%2Bonline%2Bshopping%2Buntil%2BNew%2BYear/27480749.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-16"
+          },
+          "metadata": {
+            "responseId": "resp_031b0cdbb4bb1abc006b227114a0d087d2ae55a69c1ed19c29",
+            "requestId": "req_97cfb5e39cfa43b0add9c36ede0e7682",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 585,
+            "inputTokens": 46964,
+            "outputTokens": 1109,
+            "webSearchCalls": 5,
+            "stage": "discovery",
+            "targetDate": "2026-12-16",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 44658,
+            "attemptDurationMs": 44658,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-16T11:07:59.823Z",
+        "capturedAt": "2026-12-16T11:08:44.566Z"
       }
     ],
     "sift": null
