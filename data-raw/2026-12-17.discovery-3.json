@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-17",
+  "batch": 3,
+  "captured_at": "2026-12-17T23:08:29.528Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Congress overrode President Donald Trump’s veto of the Epstein Files Transparency Act II on December 17, enacting the legislation. The Senate voted 98–1 after the House voted 415–5. The law seeks additional disclosure of Justice Department records concerning Jeffrey Epstein and provides potential legal consequences for noncompliance. Attorney General Todd Blanche said the department considered parts of the law unconstitutional and anticipated fighting those provisions in court; the cited reporting did not identify a court order blocking the law.",
+        "category": "government",
+        "title": "Senate completes veto override, enacting Epstein records legislation",
+        "event_date": "2026-12-17",
+        "candidate_id": "us-house-epstein-records-veto-override",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+          },
+          {
+            "name": "Associated Press via WLRN",
+            "url": "https://www.wlrn.org/government-politics/2026-12-17/epstein-records-bill-becomes-law-as-a-united-congress-swiftly-overrides-trumps-veto"
+          }
+        ]
+      },
+      {
+        "summary": "Mexico’s central bank held its benchmark interest rate at 6.25% on December 17. Jonathan Heath dissented in favor of raising the rate to 6.50%. The governing board said maintaining the current rate for an extended period would support inflation’s convergence to target. The bank raised its year-end average headline inflation forecast to 4.0% from 3.7%, while retaining its expectation that headline inflation would reach its 3% target by the end of 2027.",
+        "category": "economy",
+        "title": "Mexico’s central bank holds interest rate at 6.25%",
+        "event_date": "2026-12-17",
+        "candidate_id": "mexico-banxico-december-rate-hold",
+        "geography": "Mexico",
+        "sources": [
+          {
+            "name": "Reuters via AOL",
+            "url": "https://www.aol.com/articles/mexico-central-bank-holds-rate-190845000.html"
+          }
+        ]
+      },
+      {
+        "summary": "The Council of the European Union adopted its 22nd sanctions package against Russia on December 17 and extended economic sanctions until the end of December 2029. The package adds 163 individual and entity listings, expands financial, cryptocurrency, energy and export restrictions, and adds 74 vessels to sanctions lists while removing 11. It also restricts Russian representation at EU sporting events while allowing individual athletes to compete neutrally. The Council said a short-stay visa ban for current and former Russian combatants directly contributing to the war applied from December 17; other measures have separate implementation dates.",
+        "category": "international",
+        "title": "EU adopts 22nd Russia sanctions package and extends economic sanctions",
+        "event_date": "2026-12-17",
+        "candidate_id": "eu-russia-22nd-sanctions-package",
+        "geography": "European Union; Russia; Belarus",
+        "sources": [
+          {
+            "name": "Council of the European Union",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf/"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-17"
+  },
+  "metadata": {
+    "responseId": "resp_00df529ef1f570e6006b246b4122f087d287f6cb405b68f470",
+    "requestId": "req_ac69089ead0b4c53a025f02228c91f2c",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 673,
+    "inputTokens": 46038,
+    "outputTokens": 1386,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-17",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 48638,
+    "attemptDurationMs": 48638,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
