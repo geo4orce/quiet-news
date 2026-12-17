@@ -440,6 +440,50 @@
         },
         "observedAt": "2026-12-16T23:07:44.191Z",
         "capturedAt": "2026-12-16T23:08:52.886Z"
+      },
+      {
+        "slot": 24,
+        "fromHour": 18,
+        "priorStories": [
+          {
+            "headline": "FDA approves first multi-cancer screening blood test",
+            "body": "The FDA approved GRAIL’s Galleri prescription blood test to screen for multiple cancers in adults 50 and older who are not already being evaluated for suspected cancer. The agency described it as the first FDA-approved multi-cancer detection test.\n\nGalleri detected approximately one-third of cancers in the two major studies supporting approval. False-positive and false-negative results remain risks. A negative result does not rule out cancer, and the test does not replace recommended routine cancer screening.",
+            "sources": [
+              {
+                "name": "US Food and Drug Administration",
+                "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+              },
+              {
+                "name": "US Food and Drug Administration device approval record",
+                "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
+              }
+            ]
+          },
+          {
+            "headline": "Ukraine and Russia exchange 1,000 prisoners",
+            "body": "Ukraine and Russia each received 500 prisoners in an exchange on December 15, according to Ukrainian President Volodymyr Zelensky and Russia’s Defense Ministry.\n\nZelensky said the Ukrainians released included seriously ill and severely wounded prisoners and people held since 2022. The completed exchange was one stage of a broader arrangement; larger announced totals had not all been exchanged that day.",
+            "sources": [
+              {
+                "name": "The Kyiv Independent",
+                "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+              },
+              {
+                "name": "Ukrainian President Volodymyr Zelensky",
+                "url": "https://t.me/V_Zelenskiy_official/22228"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "28ff3ad070e23e9a2f43cd3491030c97bf3c62fe76852f6c94cc5f33aa45cd4c",
+          "claimId": "d43e513f-e977-4f7c-be0a-9a67041fa67d",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-17T08:07:37.067Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-17T08:07:36.988Z"
       }
     ],
     "sift": null
