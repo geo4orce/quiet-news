@@ -608,6 +608,54 @@
         "capturedAt": "2026-12-17T08:09:31.711Z"
       }
     ],
-    "sift": null
+    "sift": {
+      "inputFingerprint": "67dc1e3215430344bbf43566baf7b1dafc8917f0ecd8a0bc5b6e7baf0e0e011c",
+      "priorStories": [
+        {
+          "headline": "FDA approves first multi-cancer screening blood test",
+          "body": "The FDA approved GRAIL’s Galleri prescription blood test to screen for multiple cancers in adults 50 and older who are not already being evaluated for suspected cancer. The agency described it as the first FDA-approved multi-cancer detection test.\n\nGalleri detected approximately one-third of cancers in the two major studies supporting approval. False-positive and false-negative results remain risks. A negative result does not rule out cancer, and the test does not replace recommended routine cancer screening.",
+          "sources": [
+            {
+              "name": "US Food and Drug Administration",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+            },
+            {
+              "name": "US Food and Drug Administration device approval record",
+              "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
+            }
+          ]
+        },
+        {
+          "headline": "Ukraine and Russia exchange 1,000 prisoners",
+          "body": "Ukraine and Russia each received 500 prisoners in an exchange on December 15, according to Ukrainian President Volodymyr Zelensky and Russia’s Defense Ministry.\n\nZelensky said the Ukrainians released included seriously ill and severely wounded prisoners and people held since 2022. The completed exchange was one stage of a broader arrangement; larger announced totals had not all been exchanged that day.",
+          "sources": [
+            {
+              "name": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+            },
+            {
+              "name": "Ukrainian President Volodymyr Zelensky",
+              "url": "https://t.me/V_Zelenskiy_official/22228"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "successfulBatches": 4,
+        "expectedBatches": 4,
+        "coveredThroughHour": 24,
+        "missingIntervals": []
+      },
+      "request": {
+        "fingerprint": "e967927164b5267c3823f8582dc91af6cc1120a458c4d1006f653fd571167b40",
+        "claimId": "b604b14c-7768-4e45-bbd0-de07a317e989",
+        "status": "submitting",
+        "attempts": 1,
+        "startedAt": "2026-12-17T09:07:39.886Z",
+        "responseId": null
+      },
+      "result": null
+    }
   }
 }
