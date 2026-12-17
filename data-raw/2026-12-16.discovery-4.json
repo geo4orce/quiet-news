@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-16",
+  "batch": 4,
+  "captured_at": "2026-12-17T08:09:31.711Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "President Donald Trump vetoed the Epstein Files Transparency Act II late on December 16, before the midnight deadline for presidential action. The bill sought to compel additional disclosure of Justice Department records related to Jeffrey Epstein. The veto prevented the measure from becoming law without his signature; no congressional override had occurred within the coverage interval.",
+        "category": "government",
+        "title": "Trump vetoes second Epstein files disclosure bill",
+        "event_date": "2026-12-16",
+        "candidate_id": "trump-epstein-files-bill-veto-2026-12-16",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/14fa6bd167f3d963478b39b570112299"
+          }
+        ]
+      },
+      {
+        "summary": "The U.S. Senate unanimously passed legislation on December 16 that would prohibit Chinese vehicles in the United States until at least 2042 and allow the Commerce Department to extend restrictions on national-security grounds. Senators changed the minority-ownership threshold triggering the bill's requirements. The amended measure still required House approval and presidential action; Senate passage did not itself establish a new statutory ban.",
+        "category": "government",
+        "title": "Senate passes Chinese vehicle restrictions, returning amended bill to House",
+        "event_date": "2026-12-16",
+        "candidate_id": "senate-chinese-vehicle-ban-passage-2026-12-16",
+        "geography": "United States; China",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2BSenate%2Bpasses%2BChinese%2Bcar%2Bban%2Bthrough%2Bat%2Bleast%2B2042/27486314.html"
+          }
+        ]
+      },
+      {
+        "summary": "The United States and Colombia announced on December 16 the substantial conclusion of negotiations on a reciprocal trade framework. Announced commitments included eliminating remaining Colombian tariffs and quotas on U.S. agricultural imports and widening preferential access for selected Colombian exports. The framework also addresses non-tariff barriers and digital trade. The announcement describes negotiated commitments, not evidence that all tariff changes had already taken effect.",
+        "category": "economy",
+        "title": "United States and Colombia announce reciprocal trade framework",
+        "event_date": "2026-12-16",
+        "candidate_id": "us-colombia-reciprocal-trade-framework-2026-12-16",
+        "geography": "United States; Colombia",
+        "sources": [
+          {
+            "name": "Office of the United States Trade Representative",
+            "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2C%2BColombia%2Btie%2Bup%2Btrade%2Bdeal%2Beasing%2Btariffs%2Bon%2Bkey%2Bexports/27486264.html"
+          }
+        ]
+      },
+      {
+        "summary": "The FTC announced a proposed settlement on December 16 under which Google would pay a $1 billion penalty over allegations that it enabled Gemini services for children without adequate parental notice or consent. The proposed order would require controls allowing parents and schools to disable Gemini-powered search features and deletion of certain children's data. The complaint and stipulated order were filed in federal court in California. The FTC said the order becomes legally binding when approved and signed by a judge.",
+        "category": "technology",
+        "title": "Google agrees to proposed $1 billion FTC settlement over children's AI privacy",
+        "event_date": "2026-12-16",
+        "candidate_id": "google-ftc-childrens-ai-privacy-settlement-2026-12-16",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Federal Trade Commission",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Google%2Bto%2Bpay%2B%241%2Bbillion%2C%2Blet%2Bschools%2Bopt%2Bout%2Bof%2BAI%2Bmode%2Bin%2BFTC%2Bsettlement/27483420.html"
+          }
+        ]
+      },
+      {
+        "summary": "The Senate confirmed Samuel Adkisson to the U.S. District Court for the Eastern District of Tennessee and Philip Axt to the federal district court in North Dakota on December 16. Reuters corrected its report to give Adkisson's confirmation vote as 50–46; Axt was confirmed 49–47. Adkisson worked in the White House Counsel's Office, and Axt served as North Dakota solicitor general.",
+        "category": "government",
+        "title": "Senate confirms federal district judges Samuel Adkisson and Philip Axt",
+        "event_date": "2026-12-16",
+        "candidate_id": "senate-adkisson-axt-confirmations-2026-12-16",
+        "geography": "United States; Tennessee; North Dakota",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2BSenate%2Bconfirms%2Btwo%2Bmore%2BTrump%2Bjudges%2Bas%2BRepublican%2Bcontrol%2Bnears%2Bend/27486248.html"
+          }
+        ]
+      },
+      {
+        "summary": "The UN Security Council's 11th informal poll on December 16 did not resolve the selection of a successor to Secretary-General António Guterres. According to leaked results reported by Jewish Insider, Rebeca Grynspan received 10 encouragement votes but opposition from two permanent members; Lana Nusseibeh received eight encouragement votes and opposition from one permanent member. These were informal indications, not formal vetoes or an appointment. No successor or caretaker was selected in the reported development.",
+        "category": "government",
+        "title": "UN leadership selection remains deadlocked after 11th informal poll",
+        "event_date": "2026-12-16",
+        "candidate_id": "un-secretary-general-eleventh-straw-poll-2026-12-16",
+        "geography": "Global; United Nations; New York",
+        "sources": [
+          {
+            "name": "Jewish Insider",
+            "url": "https://jewishinsider.com/2026/12/un-security-council-vote-secretary-general-us-russia-allied-grynspan/"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-16"
+  },
+  "metadata": {
+    "responseId": "resp_0f97c9d395863d1b006b23984cb3d887d2aaf0f32ad3bd9074",
+    "requestId": "req_0617e7e0ff7d4f68803395429195dd69",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1339,
+    "inputTokens": 84034,
+    "outputTokens": 2948,
+    "webSearchCalls": 9,
+    "stage": "discovery",
+    "targetDate": "2026-12-16",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 114643,
+    "attemptDurationMs": 114643,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
