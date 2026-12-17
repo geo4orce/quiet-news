@@ -1,33 +1,19 @@
 {
-  "edition_date": "2026-12-15",
-  "published_at": "2026-12-16T09:09:26.234Z",
-  "expires_at": "2026-12-17T10:00:00.000Z",
+  "edition_date": "2026-12-16",
+  "published_at": "2026-12-17T09:08:40.099Z",
+  "expires_at": "2026-12-18T10:00:00.000Z",
   "stories": [
     {
-      "headline": "FDA approves first multi-cancer screening blood test",
-      "body": "The FDA approved GRAIL’s Galleri prescription blood test to screen for multiple cancers in adults 50 and older who are not already being evaluated for suspected cancer. The agency described it as the first FDA-approved multi-cancer detection test.\n\nGalleri detected approximately one-third of cancers in the two major studies supporting approval. False-positive and false-negative results remain risks. A negative result does not rule out cancer, and the test does not replace recommended routine cancer screening.",
+      "headline": "Israeli strike kills four UN peacekeepers in Syria",
+      "body": "Israeli artillery struck a UN position in southern Syria on December 16, killing four Nepalese peacekeepers, according to UN peacekeeping chief Jean-Pierre Lacroix. The UN initially reported two deaths before confirming that two more peacekeepers had died.\n\nIsrael said a shell deviated from its intended target and described the strike as inadvertent. Its investigation remained ongoing. Nepal condemned the strike and sought accountability.",
       "sources": [
         {
-          "name": "US Food and Drug Administration",
-          "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/israel-syria-united-nations-assad-sharaa-b49c46a551c63afd2408e6856d735e7c"
         },
         {
-          "name": "US Food and Drug Administration device approval record",
-          "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
-        }
-      ]
-    },
-    {
-      "headline": "Ukraine and Russia exchange 1,000 prisoners",
-      "body": "Ukraine and Russia each received 500 prisoners in an exchange on December 15, according to Ukrainian President Volodymyr Zelensky and Russia’s Defense Ministry.\n\nZelensky said the Ukrainians released included seriously ill and severely wounded prisoners and people held since 2022. The completed exchange was one stage of a broader arrangement; larger announced totals had not all been exchanged that day.",
-      "sources": [
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
-        },
-        {
-          "name": "Ukrainian President Volodymyr Zelensky",
-          "url": "https://t.me/V_Zelenskiy_official/22228"
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/middle-east/israeli-artillery-fire-kills-4-un-peacekeepers-in-southern-syria-un-peacekeeping-chief/4161728"
         }
       ]
     }
