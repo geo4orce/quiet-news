@@ -86,13 +86,135 @@
         "request": {
           "fingerprint": "ddc279f690ee2816cce24a83611d5f3bbdc72819d27a02b6a35c8dc1fd0c5cee",
           "claimId": "ef410e88-bbaa-4220-8c46-ea2530397ad7",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-17T17:07:48.931Z",
           "responseId": "resp_0d3b1bbaa3cfac7a006b2416e9942087d2ae366f4f4032dc99"
         },
-        "result": null,
-        "observedAt": "2026-12-17T17:07:48.866Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The U.S. House voted 415–5 on December 17 to override President Donald Trump’s veto of legislation seeking further disclosure of Jeffrey Epstein records. The Senate had not yet voted on overriding the veto in the cited report. The bill would strengthen mechanisms to compel Justice Department compliance; the House vote alone did not enact it.",
+                "category": "government",
+                "title": "House votes to override veto of Epstein records legislation",
+                "event_date": "2026-12-17",
+                "candidate_id": "us-house-epstein-records-veto-override",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+                  }
+                ]
+              },
+              {
+                "summary": "The European Central Bank decided on December 17 to raise its three key interest rates by 25 basis points, citing persistent energy-price pressures. The deposit facility rate will rise to 2.75%, the main refinancing rate to 2.90% and the marginal lending rate to 3.15%, effective December 23. The bank said it was not committing to a particular future rate path.",
+                "category": "economy",
+                "title": "ECB announces quarter-point interest-rate increase effective December 23",
+                "event_date": "2026-12-17",
+                "candidate_id": "ecb-december-rate-increase",
+                "geography": "Euro area",
+                "sources": [
+                  {
+                    "name": "European Central Bank",
+                    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The Bank of England announced on December 17 that Bank Rate would remain at 4%. At its meeting ending December 16, the Monetary Policy Committee voted 5–4 to hold the rate; the four dissenters preferred an increase to 4.25%. The committee said evidence since November did not justify consecutive increases, while leaving open the possibility of a further increase in February.",
+                "category": "economy",
+                "title": "Bank of England announces rate hold after 5–4 committee vote",
+                "event_date": "2026-12-17",
+                "candidate_id": "bank-of-england-december-rate-announcement",
+                "geography": "United Kingdom",
+                "sources": [
+                  {
+                    "name": "Bank of England",
+                    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+                  }
+                ]
+              },
+              {
+                "summary": "Finland’s Security and Intelligence Service said on December 17 that Russian intelligence services had attempted to access Finnish instant-messaging accounts through phishing campaigns, particularly targeting government foreign- and security-policy staff and defense-company management. Attackers impersonated support services or familiar contacts. The agency did not disclose whether any attempts succeeded; a spokesperson declined to comment on that question.",
+                "category": "security",
+                "title": "Finnish intelligence service reports Russian phishing attempts against messaging accounts",
+                "event_date": "2026-12-17",
+                "candidate_id": "finland-russian-messaging-phishing-warning",
+                "geography": "Finland",
+                "sources": [
+                  {
+                    "name": "Reuters",
+                    "url": "https://new.streetinsider.com/Reuters/Finnish%2Bintelligence%2Bservice%2Bsays%2BRussia%2Btried%2Bto%2Bhack%2Bgovernment%2BSignal%2Busers/27487123.html"
+                  },
+                  {
+                    "name": "Associated Press via WPXI",
+                    "url": "https://www.wpxi.com/news/technology/finland-says-russian/H7YFDEEIBMZUTIZM3NX4COBLOA/?outputType=amp"
+                  }
+                ]
+              },
+              {
+                "summary": "The International Criminal Court unsealed arrest warrants on December 17 for Venezuelan security officials Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala. The warrants allege crimes against humanity, including imprisonment, torture, sexual violence and persecution, committed from 2017 to 2020. They were originally issued under seal in October 2025; December 17 was their public disclosure, not their initial issuance.",
+                "category": "justice",
+                "title": "ICC unseals warrants for two Venezuelan security officials",
+                "event_date": "2026-12-17",
+                "candidate_id": "icc-venezuela-security-officials-warrants-unsealed",
+                "geography": "Venezuela; The Hague, Netherlands",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/venezuela-icc-court-arrest-warrants-1dea8c8d98ff689f354f8aa738a90ef7"
+                  }
+                ]
+              },
+              {
+                "summary": "The Philippine Senate impeachment court convicted Vice President Sara Duterte on December 17 on an article concerning unexplained wealth, imposing removal and disqualification from public office. Fifteen senators voted guilty, four not guilty and one cast a mistrial vote recorded as an abstention. The court set the conviction threshold at 14 based on 20 participating senators. A court spokesperson subsequently said the judgment was immediately executable and the impeachment court had completed its mandate and dissolved.",
+                "category": "government",
+                "title": "Philippine impeachment court convicts Sara Duterte and orders removal",
+                "event_date": "2026-12-17",
+                "candidate_id": "philippines-sara-duterte-impeachment-conviction",
+                "geography": "Philippines",
+                "sources": [
+                  {
+                    "name": "GMA News",
+                    "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+                  },
+                  {
+                    "name": "ABS-CBN News",
+                    "url": "https://www.abs-cbn.com/news/nation/2026/12/17/with-sara-duterte-trial-done-senate-dissolves-impeachment-court-1933"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-17"
+          },
+          "metadata": {
+            "responseId": "resp_0d3b1bbaa3cfac7a006b2416e9942087d2ae366f4f4032dc99",
+            "requestId": "req_9a6d213d66e44c8d8209d7d9f3d2f0a4",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 780,
+            "inputTokens": 55699,
+            "outputTokens": 1992,
+            "webSearchCalls": 6,
+            "stage": "discovery",
+            "targetDate": "2026-12-17",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 65932,
+            "attemptDurationMs": 65932,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-17T17:07:48.866Z",
+        "capturedAt": "2026-12-17T17:08:54.863Z"
       }
     ],
     "sift": null
