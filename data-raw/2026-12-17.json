@@ -27,13 +27,42 @@
         "request": {
           "fingerprint": "f49fc62208de4a1780c210772a59dd0a7f5af05da9d95294f95a7e99c12f9078",
           "claimId": "08c25ce7-fce3-4c1b-8f25-c055cada9cff",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-17T11:07:38.757Z",
           "responseId": "resp_0cfbd614f99062da006b23c27f306487d1a5c1c9bf9b48a289"
         },
-        "result": null,
-        "observedAt": "2026-12-17T11:07:38.721Z"
+        "result": {
+          "output": {
+            "candidates": [],
+            "withdrawals": [],
+            "target_date": "2026-12-17"
+          },
+          "metadata": {
+            "responseId": "resp_0cfbd614f99062da006b23c27f306487d1a5c1c9bf9b48a289",
+            "requestId": "req_f23f4c72f3914b0c8ff6685e3fb01601",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 679,
+            "inputTokens": 55821,
+            "outputTokens": 681,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-17",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 48965,
+            "attemptDurationMs": 48965,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-17T11:07:38.721Z",
+        "capturedAt": "2026-12-17T11:08:27.722Z"
       }
     ],
     "sift": null
