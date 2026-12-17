@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-17",
+  "runs": [],
+  "collection": {
+    "version": 1,
+    "batches": [
+      {
+        "slot": 6,
+        "fromHour": 0,
+        "priorStories": [
+          {
+            "headline": "Israeli strike kills four UN peacekeepers in Syria",
+            "body": "Israeli artillery struck a UN position in southern Syria on December 16, killing four Nepalese peacekeepers, according to UN peacekeeping chief Jean-Pierre Lacroix. The UN initially reported two deaths before confirming that two more peacekeepers had died.\n\nIsrael said a shell deviated from its intended target and described the strike as inadvertent. Its investigation remained ongoing. Nepal condemned the strike and sought accountability.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/israel-syria-united-nations-assad-sharaa-b49c46a551c63afd2408e6856d735e7c"
+              },
+              {
+                "name": "Anadolu Agency",
+                "url": "https://www.aa.com.tr/en/middle-east/israeli-artillery-fire-kills-4-un-peacekeepers-in-southern-syria-un-peacekeeping-chief/4161728"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "f49fc62208de4a1780c210772a59dd0a7f5af05da9d95294f95a7e99c12f9078",
+          "claimId": "08c25ce7-fce3-4c1b-8f25-c055cada9cff",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-17T11:07:38.757Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-17T11:07:38.721Z"
+      }
+    ],
+    "sift": null
+  }
+}
