@@ -650,12 +650,127 @@
       "request": {
         "fingerprint": "e967927164b5267c3823f8582dc91af6cc1120a458c4d1006f653fd571167b40",
         "claimId": "b604b14c-7768-4e45-bbd0-de07a317e989",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-17T09:07:39.886Z",
         "responseId": "resp_07df333561f3c1ae006b23a65f421487d2b6482874bb3be9dd"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "argentina-2027-primary-suspension-vote-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "france-government-confidence-votes-2026-12-16",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "google-ftc-childrens-ai-privacy-settlement-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "house-ethics-cuellar-sanctions-recommendation-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "iran-hormuz-four-tanker-fire-claim-2026-12-16",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "north-korea-yellow-sea-missile-launches-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "openai-foundation-high-burden-disease-grants-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "senate-adkisson-axt-confirmations-2026-12-16",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "senate-chinese-vehicle-ban-passage-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "states-ai-developer-safety-lawsuit-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "trump-epstein-files-bill-veto-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "ukraine-russia-second-day-prisoner-exchange-2026-12-16",
+              "code": "prior_day_repetition"
+            },
+            {
+              "candidate_id": "un-secretary-general-eleventh-straw-poll-2026-12-16",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "us-colombia-reciprocal-trade-framework-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-health-spending-2025-report-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-november-industrial-production-release-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-november-retail-sales-release-2026-12-16",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "woolworths-online-services-recovery-update-2026-12-16",
+              "code": "incremental_update"
+            }
+          ],
+          "stories": [
+            {
+              "body": "Israeli artillery struck a UN position in southern Syria on December 16, killing four Nepalese peacekeepers, according to UN peacekeeping chief Jean-Pierre Lacroix. The UN initially reported two deaths before confirming that two more peacekeepers had died.\n\nIsrael said a shell deviated from its intended target and described the strike as inadvertent. Its investigation remained ongoing. Nepal condemned the strike and sought accountability.",
+              "candidate_id": "syria-israeli-strike-un-peacekeepers-2026-12-16",
+              "headline": "Israeli strike kills four UN peacekeepers in Syria",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/israel-syria-united-nations-assad-sharaa-b49c46a551c63afd2408e6856d735e7c"
+                },
+                {
+                  "name": "Anadolu Agency",
+                  "url": "https://www.aa.com.tr/en/middle-east/israeli-artillery-fire-kills-4-un-peacekeepers-in-southern-syria-un-peacekeeping-chief/4161728"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_07df333561f3c1ae006b23a65f421487d2b6482874bb3be9dd",
+          "requestId": "req_4756a147db0a43f7bb2a2dff6329483f",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 1347,
+          "inputTokens": 5498,
+          "outputTokens": 2301,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-16",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 57921,
+          "attemptDurationMs": 57921,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
