@@ -27,10 +27,10 @@
         "request": {
           "fingerprint": "f49fc62208de4a1780c210772a59dd0a7f5af05da9d95294f95a7e99c12f9078",
           "claimId": "08c25ce7-fce3-4c1b-8f25-c055cada9cff",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-17T11:07:38.757Z",
-          "responseId": null
+          "responseId": "resp_0cfbd614f99062da006b23c27f306487d1a5c1c9bf9b48a289"
         },
         "result": null,
         "observedAt": "2026-12-17T11:07:38.721Z"
