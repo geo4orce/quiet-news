@@ -55,13 +55,97 @@
         "request": {
           "fingerprint": "efb63c41a57349f2d475bbc2f7e32c9cd2bdcc221f8652ba16f6101aebdb6e30",
           "claimId": "60c37f41-46c2-4766-a6d4-aadd6cf70b88",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-18T11:07:40.647Z",
           "responseId": "resp_0623a65452af2e2f006b251400e6e487d29c49ee27c40428ef"
         },
-        "result": null,
-        "observedAt": "2026-12-18T11:07:40.572Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Sanofi and Regeneron announced on December 18 that Japan’s Ministry of Health, Labour and Welfare had authorized Dupixent for children aged two to 11 with chronic spontaneous urticaria inadequately controlled by existing therapy. The companies said this expands the previous Japanese authorization for patients aged 12 and older. The announcement does not specify the regulator’s decision date.",
+                "category": "health",
+                "title": "Sanofi and Regeneron announce expanded Japanese Dupixent authorization for young children",
+                "event_date": "2026-12-18",
+                "candidate_id": "japan-dupixent-children-csu-announcement",
+                "geography": "Japan",
+                "sources": [
+                  {
+                    "name": "Sanofi",
+                    "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-12-18-06-00-00-3424171"
+                  }
+                ]
+              },
+              {
+                "summary": "The Office for National Statistics released its November retail-sales estimates on December 18. Great Britain’s seasonally adjusted sales volumes rose 0.3% from October and 2.7% from November 2025. Volumes increased 0.1% over the three months to November compared with the preceding three months. October’s monthly increase was revised down to 0.6% from 0.7%, and September’s decline was revised to 0.7% from 0.6%.",
+                "category": "economy",
+                "title": "ONS reports Great Britain retail-sales volumes rose 0.3% in November",
+                "event_date": "2026-12-18",
+                "candidate_id": "great-britain-november-retail-sales-release",
+                "geography": "United Kingdom",
+                "sources": [
+                  {
+                    "name": "Office for National Statistics",
+                    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+                  },
+                  {
+                    "name": "Office for National Statistics release calendar",
+                    "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026timeseries"
+                  }
+                ]
+              },
+              {
+                "summary": "At his December 18 post-meeting news conference, Bank of Japan Governor Kazuo Ueda said the bank had been raising rates at an appropriate pace and inflation was moving largely in line with its October projections, Reuters reported. The briefing followed a rate decision made before the target New York calendar day began. The bank’s new 1.5% overnight-rate guideline and associated facility-rate changes are scheduled to take effect December 21, not December 18.",
+                "category": "economy",
+                "title": "Ueda describes tightening pace as appropriate at post-meeting briefing",
+                "event_date": "2026-12-18",
+                "candidate_id": "boj-ueda-december-policy-briefing",
+                "geography": "Japan",
+                "sources": [
+                  {
+                    "name": "Reuters via MarketScreener",
+                    "url": "https://www.marketscreener.com/news/japan-yields-retreat-from-highs-yen-pares-gains-on-boj-s-measured-tone-ce7850ddd18cf327"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Bank%2Bof%2BJapan%2BGovernor%2BUedas%2Bcomments%2Bat%2Bnews%2Bconference/27492798.html"
+                  },
+                  {
+                    "name": "Bank of Japan",
+                    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-18"
+          },
+          "metadata": {
+            "responseId": "resp_0623a65452af2e2f006b251400e6e487d29c49ee27c40428ef",
+            "requestId": "req_1bfdc21fd39e474eb106ae6ba1d1fed9",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 829,
+            "inputTokens": 53832,
+            "outputTokens": 1539,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-18",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 58925,
+            "attemptDurationMs": 58925,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-18T11:07:40.572Z",
+        "capturedAt": "2026-12-18T11:08:39.573Z"
       }
     ],
     "sift": null
