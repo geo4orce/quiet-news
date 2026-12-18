@@ -35,7 +35,10 @@ footer {
 }
 
 header {
+  --header-height: 44px;
   --header-bottom-space: 22px;
+  box-sizing: content-box;
+  min-height: var(--header-height);
   position: relative;
   padding-bottom: var(--header-bottom-space);
   border-bottom: 1px solid var(--line);
@@ -58,8 +61,8 @@ header {
 
 #site-menu summary {
   display: grid;
-  width: 44px;
-  height: 44px;
+  width: var(--header-height);
+  height: var(--header-height);
   padding: 0;
   place-items: center;
   list-style: none;
@@ -86,6 +89,7 @@ header {
   background: var(--surface);
   cursor: pointer;
   font: 700 0.7rem/1 Arial, Helvetica, sans-serif;
+  text-decoration: none;
 }
 
 .header-toggle:hover { border-color: var(--accent); color: var(--accent-dark); }
