@@ -188,22 +188,7 @@ main { min-height: 50vh; }
   text-wrap: pretty;
 }
 
-.about-heading {
-  display: flex;
-  align-items: center;
-  gap: clamp(16px, 4vw, 28px);
-  margin-bottom: 32px;
-}
-
-.about-heading img {
-  width: clamp(76px, 18vw, 112px);
-  height: auto;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  object-fit: cover;
-}
-
-.about-heading h1 {
+#about h1 {
   margin: 0;
   font-size: clamp(1.5rem, 5.5vw, 2.5rem);
   line-height: 1.1;
@@ -211,8 +196,8 @@ main { min-height: 50vh; }
   text-wrap: balance;
 }
 
-.about-heading p {
-  margin: 8px 0 0;
+.about-byline {
+  margin: 8px 0 32px;
   color: var(--muted);
   font: 0.875rem/1.5 Arial, Helvetica, sans-serif;
 }
