@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-18",
+  "batch": 3,
+  "captured_at": "2026-12-18T23:08:59.278Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The Environmental Protection Agency finalized amendments to heavy-duty engine emissions rules on December 18. The rule retains shorter emissions-warranty periods, delays longer regulatory useful-life requirements until model year 2031, and establishes nonconformance penalties allowing certain noncompliant engines to be sold beginning in model year 2027. It also replaces diesel-exhaust-fluid-related engine derates and speed restrictions on newly manufactured vehicles and equipment with audible and visible notifications. Finalization does not establish that every provision took effect that day.",
+        "category": "environment",
+        "title": "EPA finalizes changes to heavy-duty engine emissions requirements",
+        "event_date": "2026-12-18",
+        "candidate_id": "epa-heavy-duty-engine-emissions-final-rule",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Environmental Protection Agency",
+            "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2BEPA%2Bfinalizes%2Brules%2Beasing%2BBiden-era%2Bheavy-truck%2Brequirements/27495916.html"
+          }
+        ]
+      },
+      {
+        "summary": "The Trump administration agreed on December 18 to expand access to its electronic refund system for smaller importers seeking reimbursement of tariffs invalidated by the Supreme Court. The agreement, filed in a class action overseen by Judge Richard Eaton, gives the government 60 days to update the system. Reuters reported that the additional claims could total as much as $30 billion. The government is still considering an appeal concerning importers who did not individually sue; the agreement does not establish that additional refunds have already been paid.",
+        "category": "economy",
+        "title": "US agrees to expand tariff-refund processing for smaller importers",
+        "event_date": "2026-12-18",
+        "candidate_id": "us-small-importer-tariff-refund-agreement",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via AOL",
+            "url": "https://www.aol.com/articles/us-agrees-extend-trump-tariff-201338000.html"
+          }
+        ]
+      },
+      {
+        "summary": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence votes on December 18, completing parliamentary passage of the 2027 budget. Reuters reported that the government survived 14 no-confidence votes across the budget process, with concessions to the National Rally helping it avoid defeat. The final votes approved the remaining budget provisions; parliamentary passage does not itself establish promulgation or commencement of every measure.",
+        "category": "government",
+        "title": "French government survives final no-confidence votes to pass 2027 budget",
+        "event_date": "2026-12-18",
+        "candidate_id": "france-2027-budget-final-parliamentary-passage",
+        "geography": "France",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/French%2Bgovernment%2Bpasses%2Bbudget%2Bafter%2Bsurviving%2Ball%2Bno-confidence%2Bvotes/27496037.html"
+          },
+          {
+            "name": "Ouest-France",
+            "url": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+          }
+        ]
+      },
+      {
+        "summary": "US District Judge Sparkle Sooknanan ruled on December 18 that federal immigration law does not authorize using Guantanamo Bay as a general immigration-detention location for noncitizens with deportation orders, and set aside the administration's policy. She also found that the government had not adequately explained its choice of the facility. The case was certified as a class action. Homeland Security's general counsel criticized the ruling. The decision concerns immigration detention, not the base's separate detention of terrorism suspects.",
+        "category": "justice",
+        "title": "Federal judge sets aside policy of holding immigration detainees at Guantanamo",
+        "event_date": "2026-12-18",
+        "candidate_id": "guantanamo-immigration-detention-policy-ruling",
+        "geography": "United States; Guantanamo Bay, Cuba",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2Bjudge%2Bstrikes%2Bdown%2BTrump%2Bpolicy%2Bof%2Bholding%2Bmigrants%2Bat%2BGuantanamo%2BBay/27495890.html"
+          },
+          {
+            "name": "Associated Press via ABC News",
+            "url": "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658"
+          }
+        ]
+      },
+      {
+        "summary": "The Justice Department's inspector general announced on December 18 an evaluation of the Office of Professional Responsibility's operational capacity. The review will assess whether its structure, staffing and procedures support timely handling of professional-misconduct allegations involving department attorneys and associated law-enforcement personnel. The inspector general cited staffing reductions and oversight-capacity risks. This is an institutional evaluation, not a finding that any particular attorney committed misconduct.",
+        "category": "government",
+        "title": "Justice Department inspector general opens review of attorney-misconduct oversight office",
+        "event_date": "2026-12-18",
+        "candidate_id": "doj-oig-professional-responsibility-capacity-review",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Department of Justice Office of the Inspector General",
+            "url": "https://oig.justice.gov/news/doj-oig-initiates-evaluation-doj-office-professional-responsibility"
+          },
+          {
+            "name": "Reuters via Midwest Communications",
+            "url": "https://d2233.cms.socastsrm.com/2026/12/18/us-justice-department-watchdog-to-probe-whether-it-can-police-its-lawyers/"
+          }
+        ]
+      },
+      {
+        "summary": "The Senate passed H.R. 11270, the Farm, Food, and National Security Act of 2026, by 88–9 at 10:46 a.m. Eastern on December 18, according to the Senate Press Gallery. The House-passed five-year agriculture and nutrition package advanced to President Donald Trump. Passage by Congress does not establish that the president signed it or that its provisions took effect that day.",
+        "category": "government",
+        "title": "Senate passes five-year farm bill and sends it to Trump",
+        "event_date": "2026-12-18",
+        "candidate_id": "senate-five-year-farm-bill-passage",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "US Senate Press Gallery",
+            "url": "https://www.dailypress.senate.gov/friday-december-18-2026/"
+          },
+          {
+            "name": "Bloomberg Government",
+            "url": "https://news.bgov.com/bloomberg-government-news/farm-bill-passed-by-senate-heads-to-trumps-desk-for-signature"
+          }
+        ]
+      },
+      {
+        "summary": "OpenAI published an internal study on December 18 examining researchers' understanding of decisions made by AI agents. Ninety-four researchers answered 540 comprehension questions about recent Codex sessions. Among attempted questions concerning decisions rated most important, accuracy was 51%, against a 33% random-choice baseline. OpenAI cautioned that the retrospective survey provides a limited view of research oversight and may not reflect what researchers understood during the sessions. The publication reports earlier observations, not experiments conducted that day.",
+        "category": "technology",
+        "title": "OpenAI publishes study of researchers' oversight of AI-agent decisions",
+        "event_date": "2026-12-18",
+        "candidate_id": "openai-human-oversight-research-study-release",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/human-oversight-of-ai-research/"
+          }
+        ]
+      },
+      {
+        "summary": "Transportation Secretary Sean Duffy said on December 18 that the FAA was making significant oversight changes and introducing better network-monitoring tools following the November 13 telecommunications outage. He attributed the outage to an incorrectly configured router and insufficient monitoring. Reuters reported that the outage caused a nearly five-hour nationwide ground stop. Duffy's remarks describe oversight work in progress, not a new outage or a completed replacement of the aviation telecommunications network.",
+        "category": "transportation",
+        "title": "Duffy reports FAA oversight and monitoring changes after November outage",
+        "event_date": "2026-12-18",
+        "candidate_id": "faa-telecom-outage-oversight-changes-statement",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via Yahoo Finance",
+            "url": "https://ca.finance.yahoo.com/news/us-making-significant-oversight-changes-194700002.html/"
+          }
+        ]
+      },
+      {
+        "summary": "Oklahoma Attorney General Gentner Drummond filed a lawsuit against the Justice Department on December 18 concerning disclosure of Jeffrey Epstein records, Reuters reported. The filing followed Congress's December 17 override of President Donald Trump's veto of additional disclosure legislation. The lawsuit is a new development separate from enactment of the law; its filing does not establish that a court ordered additional disclosures or that records were released.",
+        "category": "justice",
+        "title": "Oklahoma sues Justice Department over Epstein-records disclosure",
+        "event_date": "2026-12-18",
+        "candidate_id": "oklahoma-doj-epstein-records-lawsuit",
+        "geography": "United States; Oklahoma",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Republican-led%2Bstate%2Bbecomes%2Bfirst%2Bto%2Bsue%2BDOJ%2Bover%2BEpstein%2Bafter%2BTrump%2Bveto%2Boverride/27497443.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-18"
+  },
+  "metadata": {
+    "responseId": "resp_009fb44fc15c4b3a006b25bcc4a15887d28454d9efa16489e0",
+    "requestId": "req_fc4e4cbc6ae84d18a1f496edd61dac64",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 944,
+    "inputTokens": 58464,
+    "outputTokens": 2962,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-18",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 74922,
+    "attemptDurationMs": 74922,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
