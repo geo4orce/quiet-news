@@ -403,10 +403,10 @@
         "request": {
           "fingerprint": "39d6e63129b8061c526fb5b0e8c4cbadf786cb6e229f632ba942bfd2965ed1a8",
           "claimId": "27cb8b74-0d8e-4c17-9551-ea4671bb4e15",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-18T23:07:44.355Z",
-          "responseId": null
+          "responseId": "resp_009fb44fc15c4b3a006b25bcc4a15887d28454d9efa16489e0"
         },
         "result": null,
         "observedAt": "2026-12-18T23:07:44.297Z"
