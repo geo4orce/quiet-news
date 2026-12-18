@@ -197,13 +197,161 @@
         "request": {
           "fingerprint": "0014c21974b3ef9ed814efd3165fa3137a12d1052c8623ab76131d3dea41e735",
           "claimId": "74e41449-a6cc-4c5e-b31d-2f0863bc1810",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-18T17:07:45.286Z",
           "responseId": "resp_074b6a969a78fe73006b25686557a487d2969f9a721cf14b0d"
         },
-        "result": null,
-        "observedAt": "2026-12-18T17:07:45.176Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Statistics Canada released October retail-trade estimates at 8:30 a.m. Eastern on December 18. Seasonally adjusted sales fell 1.0% from September to C$74.4 billion, with declines in seven of nine subsectors led by motor vehicle and parts dealers. Sales volumes fell 1.3%. Core sales, excluding gasoline stations and fuel vendors and motor vehicle and parts dealers, declined 0.7%. An unofficial advance estimate indicated a further 0.2% decline in November and remains subject to revision.",
+                "category": "economy",
+                "title": "Statistics Canada reports October retail sales fell 1.0%",
+                "event_date": "2026-12-18",
+                "candidate_id": "canada-october-retail-sales-release",
+                "geography": "Canada",
+                "sources": [
+                  {
+                    "name": "Statistics Canada",
+                    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "summary": "The Bank of Russia held its key interest rate at 14% on December 18. The bank said it would assess the need for increases at upcoming meetings based on inflation, inflation expectations and domestic and external risks. Reuters reported that annual inflation reached 7.7% as of December 14, above the bank's full-year forecast range of 7.1% to 7.6%. No rate increase was adopted at this meeting.",
+                "category": "economy",
+                "title": "Bank of Russia holds rate at 14% and signals possible increases",
+                "event_date": "2026-12-18",
+                "candidate_id": "russia-december-central-bank-rate-hold",
+                "geography": "Russia",
+                "sources": [
+                  {
+                    "name": "Bank of Russia",
+                    "url": "https://www.cbr.ru/eng/press/event/?id=33084"
+                  },
+                  {
+                    "name": "Reuters via WTAQ",
+                    "url": "https://wtaq.com/2026/12/18/russian-central-bank-warns-of-rate-hikes-as-drone-attacks-drive-up-prices/"
+                  }
+                ]
+              },
+              {
+                "summary": "A magnitude 7.1 earthquake struck near Shikotan and eastern Hokkaido on December 18, according to the US Geological Survey as reported by Reuters. USGS placed its depth at 79.7 kilometres. The Pacific Tsunami Warning Center's final message, issued at 13:33 UTC, said the tsunami threat had passed. Japan's Meteorological Agency initially measured the earthquake at magnitude 7.2 and did not issue a tsunami warning.",
+                "category": "disaster",
+                "title": "Magnitude 7.1 earthquake strikes near Shikotan; tsunami threat passes",
+                "event_date": "2026-12-18",
+                "candidate_id": "shikotan-hokkaido-earthquake-tsunami-threat-passes",
+                "geography": "Kuril Islands; Japan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/Tsunami%2Bthreat%2Blifted%2Bafter%2Bmagnitude%2B7.1%2Bearthquake%2Bstrikes%2Bnear%2BHokkaido%2C%2BJapan/27493930.html"
+                  },
+                  {
+                    "name": "Pacific Tsunami Warning Center bulletin via SismoLive Panamá",
+                    "url": "https://sismolive.mupa.gob.pa/tsunamis/PHEB-26352001-WEPA40-2"
+                  }
+                ]
+              },
+              {
+                "summary": "The CDC's December 18 weekly update raised its reported number of US measles-associated deaths in 2026 to 22, from 17 a week earlier. The agency reported 9,210 confirmed cases through December 17. These are cumulative surveillance totals; the update does not establish that the additional deaths occurred on December 18.",
+                "category": "health",
+                "title": "CDC weekly update reports 22 measles-associated deaths in 2026",
+                "event_date": "2026-12-18",
+                "candidate_id": "cdc-december-18-measles-surveillance-update",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Centers for Disease Control and Prevention",
+                    "url": "https://www.cdc.gov/measles/data-research/index.html"
+                  },
+                  {
+                    "name": "Reuters via WTVB",
+                    "url": "https://wtvbam.com/2026/12/18/us-cdc-reports-22-measles-deaths-in-2026/"
+                  }
+                ]
+              },
+              {
+                "summary": "The University of Michigan released its final December consumer-sentiment results on December 18. The index rose to 56.4, compared with the preliminary December reading of 55.7 and November's 51.5. Expected inflation over the next year was 3.5%, down from 3.7% in November; expectations over the next five years were 3.2%, down from 3.3%. Survey director Joanne Hsu described the improvement as tentative, citing substantial uncertainty about the economy's path.",
+                "category": "economy",
+                "title": "Michigan survey's final December consumer-sentiment index rises to 56.4",
+                "event_date": "2026-12-18",
+                "candidate_id": "michigan-december-final-consumer-sentiment",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "University of Michigan Surveys of Consumers",
+                    "url": "https://www.sca.isr.umich.edu/"
+                  },
+                  {
+                    "name": "Reuters via Midwest Communications",
+                    "url": "https://d2233.cms.socastsrm.com/2026/12/18/us-consumer-sentiment-improves-in-december/"
+                  }
+                ]
+              },
+              {
+                "summary": "Mauritian Prime Minister Navin Ramgoolam told parliament on December 18 that Mauritius and Britain had agreed on a roadmap intended to resolve the Chagos Islands' status within two months. He said a Mauritian delegation was expected to visit London in late January or early February to finalize a solution acceptable to all parties. Reuters reported that Britain's Foreign Office did not immediately comment. The statement does not establish that sovereignty has transferred or a final settlement has been implemented.",
+                "category": "diplomacy",
+                "title": "Mauritius prime minister reports roadmap for further Chagos negotiations",
+                "event_date": "2026-12-18",
+                "candidate_id": "mauritius-britain-chagos-roadmap-statement",
+                "geography": "Mauritius; United Kingdom; Chagos Islands",
+                "sources": [
+                  {
+                    "name": "Reuters via Yahoo News",
+                    "url": "https://malaysia.news.yahoo.com/mauritius-pm-says-roadmap-agreed-134124751.html"
+                  },
+                  {
+                    "name": "Reuters via Devdiscourse",
+                    "url": "https://www.devdiscourse.com/article/international/4023052-mauritius-pm-says-roadmap-agreed-for-chagos-solution-within-two-months"
+                  }
+                ]
+              },
+              {
+                "summary": "Reuters reported on December 18 that the United States designated the neo-Nazi group Maniac Murder Cult and its aliases as a foreign terrorist organization. According to the report, Secretary of State Marco Rubio said in a government posting that he made the determination following review and consultation with the attorney general and treasury secretary. The Justice Department describes the organization as an international racially motivated violent extremist group.",
+                "category": "security",
+                "title": "US designates Maniac Murder Cult a foreign terrorist organization",
+                "event_date": "2026-12-18",
+                "candidate_id": "us-maniac-murder-cult-terrorist-designation",
+                "geography": "United States; International",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/US%2Bdesignates%2BManiac%2BMurder%2BCult%2Ba%2Bterrorist%2Borganization/27494586.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-18"
+          },
+          "metadata": {
+            "responseId": "resp_074b6a969a78fe73006b25686557a487d2969f9a721cf14b0d",
+            "requestId": "req_b676ab49ea53407e9dc768c4bfb34dd0",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1155,
+            "inputTokens": 56050,
+            "outputTokens": 2992,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-18",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 100526,
+            "attemptDurationMs": 100526,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-18T17:07:45.176Z",
+        "capturedAt": "2026-12-18T17:09:25.812Z"
       }
     ],
     "sift": null
