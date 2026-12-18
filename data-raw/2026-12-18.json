@@ -352,6 +352,64 @@
         },
         "observedAt": "2026-12-18T17:07:45.176Z",
         "capturedAt": "2026-12-18T17:09:25.812Z"
+      },
+      {
+        "slot": 18,
+        "fromHour": 12,
+        "priorStories": [
+          {
+            "headline": "Congress overrides veto, enacting Epstein records law",
+            "body": "Congress enacted the Epstein Files Transparency Act II by overriding President Donald Trump’s veto. The Senate voted 98–1 after the House voted 415–5.\n\nThe law requires additional disclosure of Justice Department records concerning Jeffrey Epstein and provides potential legal consequences for noncompliance. Its enactment is not itself a release of those records.\n\nAttorney General Todd Blanche said the department considered parts of the law unconstitutional and anticipated challenging those provisions in court. No court order blocking the law was reported.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+              },
+              {
+                "name": "Associated Press via WLRN",
+                "url": "https://www.wlrn.org/government-politics/2026-12-17/epstein-records-bill-becomes-law-as-a-united-congress-swiftly-overrides-trumps-veto"
+              }
+            ]
+          },
+          {
+            "headline": "FDA approves Glemway combination weight-loss injection",
+            "body": "Novo Nordisk said the FDA approved Glemway, also known as CagriSema, for long-term weight management alongside a reduced-calorie diet and increased physical activity.\n\nThe once-weekly injection combines semaglutide with cagrilintide, an amylin analogue. The company announced the approval on December 17 but did not say the medicine was already commercially available.",
+            "sources": [
+              {
+                "name": "Novo Nordisk via GlobeNewswire",
+                "url": "https://rss.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+              },
+              {
+                "name": "ABC News",
+                "url": "https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329"
+              }
+            ]
+          },
+          {
+            "headline": "Philippine Senate removes Vice President Sara Duterte",
+            "body": "The Philippine Senate’s impeachment court convicted Vice President Sara Duterte on an article concerning unexplained wealth, ordering her removal and disqualification from public office. A court spokesperson said the judgment was immediately executable.\n\nFifteen senators voted guilty and four not guilty. One cast a mistrial vote, which was recorded as an abstention. The court had set the conviction threshold at 14 of the 20 participating senators.",
+            "sources": [
+              {
+                "name": "GMA News",
+                "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+              },
+              {
+                "name": "ABS-CBN News",
+                "url": "https://www.abs-cbn.com/news/nation/2026/12/17/with-sara-duterte-trial-done-senate-dissolves-impeachment-court-1933"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "39d6e63129b8061c526fb5b0e8c4cbadf786cb6e229f632ba942bfd2965ed1a8",
+          "claimId": "27cb8b74-0d8e-4c17-9551-ea4671bb4e15",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-18T23:07:44.355Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-18T23:07:44.297Z"
       }
     ],
     "sift": null
