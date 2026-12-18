@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-17",
+  "batch": 4,
+  "captured_at": "2026-12-18T08:09:06.006Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "U.S. Southern Command said on December 17 that its forces struck a vessel in the Caribbean, killing three people aboard. The command alleged that intelligence established the vessel's involvement in drug trafficking. The cited Reuters report did not independently substantiate that allegation or identify those killed.",
+        "category": "security",
+        "title": "U.S. military reports Caribbean vessel strike that killed three",
+        "event_date": "2026-12-17",
+        "candidate_id": "us-caribbean-vessel-strike-december-17",
+        "geography": "Caribbean; United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/US%2Bmilitary%2Bsays%2Bstrike%2Bkilled%2Bthree%2Bin%2BCaribbean/27492738.html"
+          },
+          {
+            "name": "U.S. Southern Command via PublicNow",
+            "url": "https://www.publicnow.com/view/14BB7AAABA6DE20A303291E6902939FD961A8C75"
+          }
+        ]
+      },
+      {
+        "summary": "In a statement reported on the evening of December 17 New York time, the U.S. State Department disputed China's attribution to President Donald Trump of remarks opposing Taiwan's leader's views and actions. The department called the quotation inaccurate and said U.S. Taiwan policy had not changed. China's account concerned Trump's December 15 dinner with Xi Jinping; the new development was the U.S. rebuttal, dated December 18 in Taipei.",
+        "category": "international",
+        "title": "U.S. disputes China's account of Trump's Taiwan remarks",
+        "event_date": "2026-12-17",
+        "candidate_id": "us-disputes-china-trump-taiwan-quotation",
+        "geography": "United States; China; Taiwan",
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/world-news/us-says-trump-quote-on-taiwan-attributed-to-him-by-china-is-inaccurate-5093904"
+          }
+        ]
+      },
+      {
+        "summary": "Novo Nordisk announced on December 17 that the FDA had approved Glemway, also known as CagriSema, for long-term weight management alongside a reduced-calorie diet and increased physical activity. The once-weekly injection combines semaglutide with the amylin analogue cagrilintide. Approval was announced that day; the company did not say the medicine was already commercially available.",
+        "category": "health",
+        "title": "Novo announces FDA approval of combination weight-management injection",
+        "event_date": "2026-12-17",
+        "candidate_id": "fda-glemway-cagrisema-weight-management-approval",
+        "geography": "United States; Denmark",
+        "sources": [
+          {
+            "name": "Novo Nordisk via GlobeNewswire",
+            "url": "https://rss.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329"
+          }
+        ]
+      },
+      {
+        "summary": "The Arkansas Supreme Court issued an order on December 17 placing Chief Justice Karen Baker on interim suspension with pay amid the investigation into altered bar examination scores. Four participating justices supported the order and Justice Courtney Rae Hudson dissented. The court said Baker's conduct had harmed the administration of justice. The suspension was interim, pending further proceedings, rather than a final removal from office.",
+        "category": "justice",
+        "title": "Arkansas Supreme Court places chief justice on interim suspension",
+        "event_date": "2026-12-17",
+        "candidate_id": "arkansas-chief-justice-karen-baker-interim-suspension",
+        "geography": "Arkansas, United States",
+        "sources": [
+          {
+            "name": "Little Rock Public Radio",
+            "url": "https://www.ualrpublicradio.org/local-regional-news/2026-12-17/arkansas-supreme-court-suspends-chief-justice"
+          },
+          {
+            "name": "Bloomberg Law",
+            "url": "https://news.bloomberglaw.com/us-law-week/arkansas-supreme-court-suspends-chief-justice-karen-baker"
+          }
+        ]
+      },
+      {
+        "summary": "Netflix and FIFA confirmed on December 17 that Netflix had secured exclusive English- and Spanish-language U.S. rights to the 2030 and 2034 men's World Cups, including Puerto Rico. The announced agreement covers all 104 matches of each tournament across all Netflix subscription tiers. Netflix also announced plans to provide free access for in-person watch parties through community and commercial partners.",
+        "category": "media",
+        "title": "Netflix and FIFA confirm U.S. rights agreement for two men's World Cups",
+        "event_date": "2026-12-17",
+        "candidate_id": "netflix-fifa-2030-2034-us-rights-confirmed",
+        "geography": "United States; Puerto Rico",
+        "sources": [
+          {
+            "name": "Netflix",
+            "url": "https://about.netflix.com/en/news/netflix-secures-fifa-world-cup-rights-2030-2034"
+          },
+          {
+            "name": "FIFA",
+            "url": "https://inside.fifa.com/tournament-organisation/commercial/media-releases/netflix-2030-and-2034-editions-of-the-fifa-world-cup"
+          }
+        ]
+      },
+      {
+        "summary": "The House approved amended legislation on December 17 that would prohibit imports, sales and manufacture of Chinese vehicles in the United States for 15 years. The Senate had approved the amended measure on December 16. House passage sent the bill to President Donald Trump; the cited reporting did not establish that he had signed it or that the proposed statutory ban had taken effect.",
+        "category": "government",
+        "title": "House sends Chinese-vehicle restriction bill to Trump",
+        "event_date": "2026-12-17",
+        "candidate_id": "us-house-chinese-vehicle-ban-final-passage",
+        "geography": "United States; China",
+        "sources": [
+          {
+            "name": "Bloomberg via Transport Topics",
+            "url": "https://www.ttnews.com/articles/senate-pass-chinese-car-ban"
+          }
+        ]
+      },
+      {
+        "summary": "Reuters reported on December 17 that an internal State Department memo described some systems being taken offline after a potential security incident, with investigation and remediation underway. A department spokesperson discussed protective measures but did not confirm the incident. Reuters could not establish its severity, impact or cause. December 17 is the date of the disclosure and response; the report did not establish when the possible intrusion occurred.",
+        "category": "security",
+        "title": "Report discloses State Department systems shutdown during security investigation",
+        "event_date": "2026-12-17",
+        "candidate_id": "us-state-department-potential-security-incident-disclosed",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via AOL",
+            "url": "https://www.aol.com/articles/exclusive-us-state-department-takes-173215000.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-17"
+  },
+  "metadata": {
+    "responseId": "resp_03694a737cf301a8006b24e9d18e2087d28b91e7c8bb665f8a",
+    "requestId": "req_674c0d1e03bc4a05972a2adce661a82e",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 1518,
+    "inputTokens": 74441,
+    "outputTokens": 3243,
+    "webSearchCalls": 8,
+    "stage": "discovery",
+    "targetDate": "2026-12-17",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 85356,
+    "attemptDurationMs": 85356,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
