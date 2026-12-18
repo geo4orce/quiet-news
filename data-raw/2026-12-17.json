@@ -344,10 +344,10 @@
         "request": {
           "fingerprint": "6b60f13dce7c1507a60844e9a52ce79b69ec88a717811d0aa2756818de0d1f35",
           "claimId": "c50fae3e-27f8-44a9-972c-a228b65d6d83",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-18T08:07:40.649Z",
-          "responseId": null
+          "responseId": "resp_03694a737cf301a8006b24e9d18e2087d28b91e7c8bb665f8a"
         },
         "result": null,
         "observedAt": "2026-12-18T08:07:40.553Z"
