@@ -1,6 +1,8 @@
+import { watch } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { extname, resolve, sep } from "node:path";
+import { setTimeout as delay } from "node:timers/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { buildSite } from "./build-site.mjs";
 import { dateFromPath, datePath } from "../public/date-route.js";
@@ -31,7 +33,7 @@ function respond(response, status, body = "") {
   response.end(body);
 }
 
-export function createSiteServer(directory) {
+export function createSiteServer(directory, waitForBuild) {
   const publicDirectory = resolve(directory);
   return createServer(async (request, response) => {
     if (request.method !== "GET" && request.method !== "HEAD") {
@@ -60,6 +62,8 @@ export function createSiteServer(directory) {
         return;
       }
 
+      // A refresh just after saving should see the completed build.
+      await waitForBuild?.();
       let body;
       try { body = await readFile(filePath); }
       catch (error) {
@@ -92,14 +96,47 @@ export function createSiteServer(directory) {
   });
 }
 
+export async function createPreviewServer(root, options) {
+  const { directory, dates } = await buildSite(root, options);
+  let pending;
+  let changed = false;
+  const server = createSiteServer(directory, () => pending);
+
+  async function rebuild() {
+    do {
+      // Group editor save events and queue one more pass for edits during a build.
+      await delay(100);
+      changed = false;
+      try {
+        await buildSite(root, options);
+        console.log("Quiet News rebuilt. Refresh the browser.");
+      } catch {
+        console.error("Quiet News rebuild failed. Check your changes and save again.");
+      }
+    } while (changed);
+    pending = undefined;
+  }
+
+  for (const folder of ["public", "templates"]) {
+    const watcher = watch(resolve(root, folder), { recursive: true, persistent: false }, () => {
+      changed = true;
+      pending ??= rebuild();
+    });
+    watcher.on("error", () => console.error(`Stopped watching ${folder}/. Restart the preview with npm start.`));
+    server.once("close", () => watcher.close());
+  }
+  return { server, dates };
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   try {
-    const result = await buildSite(fileURLToPath(new URL("../", import.meta.url)));
-    createSiteServer(result.directory).on("error", () => {
+    const { server, dates } = await createPreviewServer(fileURLToPath(new URL("../", import.meta.url)));
+    server.on("error", () => {
       console.error("Quiet News could not start the local server. Check whether the preview port is already in use.");
       process.exitCode = 1;
     }).listen(port, host, () => {
-      console.log(`Quiet News is available at http://localhost:${port}/ (${result.dates} saved days).`);
+      console.log(`Quiet News is available at http://localhost:${port}/ (${dates} saved days).`);
+      console.log("Watching public/ and templates/ for changes.");
     });
   } catch {
     console.error("Quiet News local site generation failed.");

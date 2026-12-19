@@ -10,10 +10,11 @@ Publication and image commits on main automatically rebuild the complete archive
 No publisher changes or provider calls are needed. Failed builds leave the
 previous live deployment in place.
 
-Run `npm run dev` to generate and serve the site at `http://localhost:4173/`.
-Run `npm run build` to refresh the generated output while the preview is running.
-Reload the browser after changes. `npm run build -- --noindex` marks every HTML
-page noindex and disallows crawling, for deployment previews.
+Run `npm start` (or `npm run dev`) to generate and serve the site at
+`http://localhost:4173/`. Changes under `public/` and `templates/` trigger a
+rebuild. Refresh the browser after saving. Use `npm run build` for a single
+build. `npm run build -- --noindex` marks every HTML page noindex and
+disallows crawling for deployment previews.
 
 ## What is static
 

@@ -25,14 +25,17 @@ for the full distinction and remaining work.
 ## Local Dev
 
 Use Node.js 24. Run `npm ci` on first setup, then `npm test` and
-`npm run dev` at <http://localhost:4173/>. The test command calls
+`npm start`. Open <http://localhost:4173/>. The test command calls
 `npm run check`, the same publication validation, image validation and
 mocked tests used by CI, DigitalOcean and the publisher.
 
-`npm run dev` first generates the site into ignored `dist/`, including every saved `/YYYY-MM-DD/`
-page, then serves that output. `npm run build` regenerates it without starting
-a server. After editing templates, CSS or saved content, run `npm run build`
-and reload the preview. There are no new dependencies or model calls.
+`npm start` runs `npm run dev`. It builds the site in ignored `dist/`, serves
+it and watches `public/` and `templates/` for changes. Save a file, then
+refresh the browser. The request waits for any rebuild in progress. If a
+rebuild fails, check the terminal, correct the file and save again.
+
+`npm run build` generates the site once, including every saved `/YYYY-MM-DD/`
+page, without starting a server or watcher. Neither command calls a model.
 
 ### Editing the site
 

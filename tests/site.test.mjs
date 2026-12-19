@@ -7,7 +7,7 @@ import { once } from "node:events";
 import { generatePages } from "../lib/site.mjs";
 import { escapeHtml } from "../lib/site-template.mjs";
 import { buildSite } from "../scripts/build-site.mjs";
-import { createSiteServer } from "../scripts/serve.mjs";
+import { createPreviewServer, createSiteServer } from "../scripts/serve.mjs";
 import { dateFromPath } from "../public/date-route.js";
 import { storyImageId } from "../public/image-manifest.js";
 
@@ -224,6 +224,26 @@ test("date paths reject invalid calendar days", () => {
   assert.equal(dateFromPath("/2026-09-12/"), "2026-09-12");
   assert.equal(dateFromPath("/2026-09-12"), "2026-09-12");
   for (const route of ["/2026-02-30/", "/2026-99-12/", "/junk/", "/2026-09-12/extra"]) assert.equal(dateFromPath(route), null);
+});
+
+test("local preview rebuilds nested pages and shared templates without restarting", async (t) => {
+  const { root, directory, write } = await fixture(t);
+  const { server } = await createPreviewServer(root, { now });
+  server.listen(0, "127.0.0.1");
+  await once(server, "listening");
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const get = async (route) => (await fetch(base + route)).text();
+  try {
+    const about = await readFile(path.join(directory, "about/index.html"), "utf8");
+    await write("about/index.html", about.replace("</main>", "<p>Page changed</p></main>"));
+    await t.waitFor(async () => assert.match(await get("/about/"), /Page changed/), { timeout: 5000 });
+
+    await writeFile(path.join(root, "templates/footer.html"), "<footer>Footer changed</footer>");
+    await t.waitFor(async () => assert.match(await get(`/${dates[0]}/`), /Footer changed/), { timeout: 5000 });
+    assert.match(await get("/about/"), /Page changed[\s\S]*Footer changed/);
+  } finally {
+    await new Promise(resolve => server.close(resolve));
+  }
 });
 
 test("local HTTP serves dated paths, ignores date queries, and returns real missing responses", async (t) => {

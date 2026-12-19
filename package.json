@@ -9,6 +9,7 @@
   "scripts": {
     "test": "npm run check",
     "check": "node scripts/validate-publications.mjs && node scripts/validate-images.mjs && node --test",
+    "start": "npm run dev",
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build-site.mjs",
     "sources": "node scripts/source-usage.mjs"
