@@ -183,9 +183,36 @@ main { min-height: 50vh; }
 #about {
   max-width: 38rem;
   margin: 0 auto;
-  padding: clamp(32px, 6vw, 56px) 0;
+  padding: clamp(32px, 6vw, 48px) 0;
   font-size: clamp(1.125rem, 3vw, 1.25rem);
   text-wrap: pretty;
+}
+
+.about-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(16px, 4vw, 32px);
+  margin-bottom: 32px;
+}
+
+.about-portrait {
+  flex: none;
+  width: clamp(108px, 24vw, 152px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.about-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Keep the face, bow tie and cup in the square at every size. */
+  object-position: 50% 17%;
+  transform: scale(1.8);
+  filter: grayscale(80%) sepia(14%) contrast(95%) brightness(1.04);
 }
 
 #about h1 {
@@ -197,9 +224,10 @@ main { min-height: 50vh; }
 }
 
 .about-byline {
-  margin: 8px 0 32px;
+  margin: 8px 0 0;
   color: var(--muted);
   font: 0.875rem/1.5 Arial, Helvetica, sans-serif;
+  text-wrap: balance;
 }
 
 .about-promise {
