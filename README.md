@@ -49,8 +49,10 @@ page, without starting a server or watcher. Neither command calls a model.
 - `public/index.html` contains the news menu, calendar and story template.
   Saved days and the 404 page inherit its layout. `public/styles.css` styles
   the whole site.
-- The minimum supported viewport is 320 CSS pixels wide. Check the calendar,
-  menu and shared footer at that width when changing the layout.
+- Use one layout breakpoint in `public/styles.css`. At 700px and below, stack
+  the About portrait and story images with their text and center the footer.
+  Above 700px, place images beside the text and use a two-column footer.
+  Check both layouts and test the calendar, menu and footer at the 320px minimum.
 - Leave asset paths unversioned in source. The build adds a content hash to
   the CSS, logo, browser script and its imports. A new daily publication
   reuses the same URLs when those files are unchanged. If you add a browser
