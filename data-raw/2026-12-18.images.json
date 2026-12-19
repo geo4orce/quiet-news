@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "edition_date": "2026-12-18",
+  "attempts": {
+    "f1e293aa01d3c73593e1d8cd538480be14a8761511e186bc04b097f509950679": {
+      "status": "claimed",
+      "claimed_at": "2026-12-19T09:09:02.720Z",
+      "model": "gpt-image-2.6-sunburst",
+      "quality": "medium",
+      "prompt_version": "quiet-illustration-v1"
+    }
+  }
+}
