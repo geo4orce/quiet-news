@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-19",
+  "batch": 1,
+  "captured_at": "2026-12-19T11:08:12.010Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "A Delhi court on December 19 directed police to register a criminal case over allegations that Sonia Gandhi's name was entered on electoral rolls in 1980, before she acquired Indian citizenship in 1983, using forged documents. The court requested a compliance report by December 22. Gandhi has rejected the allegations as politically motivated; Congress spokesperson Jairam Ramesh said they lacked documentary support. The order initiates an investigation and does not establish the allegations.",
+        "category": "law-and-justice",
+        "title": "Delhi court orders police case over Sonia Gandhi voter-registration allegations",
+        "event_date": "2026-12-19",
+        "candidate_id": "india-sonia-gandhi-voter-registration-court-order",
+        "geography": "New Delhi, India",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/India%2Bcourt%2Btells%2Bpolice%2Bto%2Bregister%2Bcase%2Bover%2BSonia%2BGandhi%2Bvoter%2Bregistration%2Ballegations/27497738.html"
+          },
+          {
+            "name": "Press Trust of India via The Week",
+            "url": "https://www.theweek.in/wire-updates/national/2026/12/19/act-of-sheer-political-vendetta-by-pm-hm-duo-cong-after-delhi-court-orders-fir-against-sonia.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-19"
+  },
+  "metadata": {
+    "responseId": "resp_03d26f3e63b8457d006b26657ef76c87d2b264c56c24bb5102",
+    "requestId": "req_ff8cf6ede2314164a03fe6d5343cd3dd",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 720,
+    "inputTokens": 43427,
+    "outputTokens": 1045,
+    "webSearchCalls": 5,
+    "stage": "discovery",
+    "targetDate": "2026-12-19",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 32685,
+    "attemptDurationMs": 32685,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
