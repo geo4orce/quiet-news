@@ -637,13 +637,161 @@
         "request": {
           "fingerprint": "b569b6f6296f42df2fa4e794c5430fbb4c467b98016b3aba15198b7a62dd3149",
           "claimId": "b071d753-f215-4738-9c4b-d0a0ab34f615",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-19T08:07:35.388Z",
           "responseId": "resp_07651d980960035a006b263b4b4d4887d2b256f58323f7a116"
         },
-        "result": null,
-        "observedAt": "2026-12-19T08:07:35.299Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Secretary of State Marco Rubio determined on December 18 that Somali refugees without lawful permanent resident status presented adverse foreign-policy consequences, laying groundwork for removal proceedings. The White House said the action concerned more than 4,400 people. Refugee advocates disputed the administration's rationale and said government delays had prevented some refugees from obtaining green cards. The determination does not establish that removals have begun. IRAP said an existing court order restricts detention solely for lacking a green card and that affected refugees retain immigration-hearing rights.",
+                "category": "immigration",
+                "title": "Rubio determination lays groundwork for removal proceedings against Somali refugees",
+                "event_date": "2026-12-18",
+                "candidate_id": "rubio-somali-refugees-removal-determination",
+                "geography": "United States; Somalia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Rubio%2Blays%2Bgroundwork%C2%A0to%2Bdeport%2BSomali%2Brefugees%2Bfrom%2BUS/27497691.html"
+                  },
+                  {
+                    "name": "International Refugee Assistance Project",
+                    "url": "https://support.iraplegalinfo.org/hc/en-us/articles/56847981560084-Important-Information-for-Somali-Refugees-in-the-United-States"
+                  }
+                ]
+              },
+              {
+                "summary": "A partial radar outage prompted a limited ground stop at Los Angeles International Airport on December 18. An airport spokesperson told City News Service that it was lifted around 7:30 p.m. Pacific. The service also reported, citing the Los Angeles Times and an airport representative, that scheduled commercial flights were unaffected and normal operations resumed by 8 p.m. The outage involved the Southern California TRACON facility; its cause was not immediately established. This was a new incident, separate from the November telecommunications outage discussed earlier that day.",
+                "category": "transportation",
+                "title": "Limited LAX ground stop lifted after radar outage",
+                "event_date": "2026-12-18",
+                "candidate_id": "lax-partial-radar-outage-ground-stop",
+                "geography": "United States; Los Angeles, California",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/FAA%2Bimposes%2Bground%2Bstop%2Bat%2BLos%2BAngeles%2Bairport%2Bover%2Bradar%2Boutage/27497673.html"
+                  },
+                  {
+                    "name": "City News Service via MyNewsLA",
+                    "url": "https://mynewsla.com/business/2026/12/18/radar-outage-prompts-brief-ground-stop-at-lax/"
+                  }
+                ]
+              },
+              {
+                "summary": "Immigrant-rights organizations and unions filed a federal lawsuit in Massachusetts on December 18 challenging TSA sharing of airline passenger information with ICE and ICE's airport-arrest policy. Plaintiffs include the Venezuelan Association of Massachusetts, Association of Flight Attendants-CWA, American Federation of Teachers, Make the Road New York, SEIU and UndocuBlack Network. They allege the policies violate the Administrative Procedure Act and seek to block them. Homeland Security did not respond to Reuters' request for comment. Filing the complaint does not establish that the challenged practices have been enjoined.",
+                "category": "justice",
+                "title": "Unions and immigrant-rights groups sue over passenger-data use for airport arrests",
+                "event_date": "2026-12-18",
+                "candidate_id": "tsa-ice-passenger-data-airport-arrests-lawsuit",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Asian Law Caucus",
+                    "url": "https://www.asianlawcaucus.org/news-resources/news/tsa-ice-airport-arrest-lawsuit"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Trump%2Badministration%2Bsued%2Bover%2Buse%2Bof%2Bairline%2Bpassenger%2Bdata%2Bfor%2Bimmigration%2Barrests/27497611.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Anthropic announced on December 18 that, starting with its next Opus model, it would block assistance with large-language-model pretraining research. The company also described targeted training changes intended to slow improvements in publicly released models' LLM research capabilities. It said other machine-learning applications were not targeted and acknowledged that blocking could affect some unintended requests. Anthropic said its internal research models do not have these same limits. The announcement describes forthcoming product restrictions and previously undertaken safeguards, not a restriction already deployed across all Claude models that day.",
+                "category": "technology",
+                "title": "Anthropic announces pretraining-research restrictions for its next Opus model",
+                "event_date": "2026-12-18",
+                "candidate_id": "anthropic-claude-pretraining-research-safeguards",
+                "geography": "United States; International",
+                "sources": [
+                  {
+                    "name": "Anthropic",
+                    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Anthropic%2Bexpands%2BClaude%2Bsafeguards%2Bon%2BAI%2Bresearch/27497658.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Valerii Zaluzhnyi's media adviser confirmed on December 18 that he had written a resignation letter as Ukraine's ambassador to Britain. Presidential adviser Dmytro Lytvyn said President Volodymyr Zelenskyy had not received the letter and had not recently spoken with Zaluzhnyi. Reuters separately reported an official's statement that Zaluzhnyi had resigned. The available reporting does not establish presidential acceptance or completed departure from office; Zaluzhnyi's adviser said he would not comment before the president's decision.",
+                "category": "diplomacy",
+                "title": "Zaluzhnyi adviser confirms resignation letter; presidential acceptance not established",
+                "event_date": "2026-12-18",
+                "candidate_id": "zaluzhnyi-uk-ambassador-resignation-letter",
+                "geography": "Ukraine; United Kingdom",
+                "sources": [
+                  {
+                    "name": "RBC-Ukraine",
+                    "url": "https://newsukraine.rbc.ua/news/ukraine-s-ambassador-to-uk-wants-to-step-1797619856.html"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Former%2BUkrainian%2Bcommander%2BZaluzhnyi%2Bresigns%2Bas%2Bambassador%2Bto%2BBritain/27497488.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Reuters reported on December 18 that a DEA administrative law judge issued a written recommendation that recreational marijuana remain in Schedule I rather than move to Schedule III. Chief Administrative Law Judge Derek Julius concluded that the government had not established the proposed lower abuse classification. The recommendation goes to the DEA administrator and is not itself a final scheduling decision.",
+                "category": "government",
+                "title": "DEA judge recommends retaining Schedule I classification for recreational marijuana",
+                "event_date": "2026-12-18",
+                "candidate_id": "dea-judge-recreational-marijuana-scheduling-recommendation",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Cannabis%2Bstocks%2Bdrop%2Bas%2BDEA%2Bjudge%2Burges%2Brecreational%2Bmarijuana%2Bto%2Bremain%2Bin%2Bsame%2Bclassification/27497499.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The State Department said on December 18 that it had moved ahead with congressional notification of 13 proposed arms-sales cases totaling $7.775 billion for four countries. The New York Times reported that nearly $7 billion concerned Israel, citing department documents. Senator Jeanne Shaheen criticized the administration for advancing $6 billion in offensive weapons for Israel despite her objections. These figures describe differently scoped portions of the proposed transfers. Notification does not establish that weapons were delivered or that every sale completed review.",
+                "category": "security",
+                "title": "State Department advances arms-sale notifications despite congressional objections",
+                "event_date": "2026-12-18",
+                "candidate_id": "us-israel-arms-sales-congressional-notifications",
+                "geography": "United States; Israel; United Arab Emirates; El Salvador; Georgia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Trump%2Badministration%2Bmoves%2Bto%2Bsend%2BIsrael%2B%247%2Bbillion%2Bin%2Barms%2C%2BNY%2BTimes%2Breports/27497671.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-18"
+          },
+          "metadata": {
+            "responseId": "resp_07651d980960035a006b263b4b4d4887d2b256f58323f7a116",
+            "requestId": "req_93281820a42d4813bca118c94affe802",
+            "responseModel": "gpt-6.1-sol",
+            "reasoningTokens": 1388,
+            "inputTokens": 93271,
+            "outputTokens": 3516,
+            "webSearchCalls": 10,
+            "stage": "discovery",
+            "targetDate": "2026-12-18",
+            "model": "gpt-6.1-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 89106,
+            "attemptDurationMs": 89106,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-19T08:07:35.299Z",
+        "capturedAt": "2026-12-19T08:09:04.494Z"
       }
     ],
     "sift": null
