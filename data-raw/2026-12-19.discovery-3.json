@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-19",
+  "batch": 3,
+  "captured_at": "2026-12-19T23:08:49.607Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Italy’s coast guard said rescuers recovered four more bodies on December 19 and raised the confirmed death toll from the previous day’s migrant-boat wreck to 19, including nine children. Thirty-two people survived. Reuters had earlier reported that UNICEF was waiting for confirmation that the additional bodies were from the same wreck.",
+        "category": "migration",
+        "title": "Italian coast guard raises Lampedusa shipwreck death toll to 19",
+        "event_date": "2026-12-19",
+        "candidate_id": "lampedusa-four-additional-bodies-recovered",
+        "geography": "Lampedusa, Italy",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/5b3e5547f3d5e8538276685fca181c6f"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Four%2Bmore%2Bbodies%2Brecovered%2Boff%2BLampedusa%2Bisland%2Bafter%2Bmigrant%2Bshipwreck/27497750.html"
+          }
+        ]
+      },
+      {
+        "summary": "French authorities deployed about 70,000 police and gendarmes for December 19 demonstrations over the cost of living. Police dispersed groups that gathered despite restrictions in several cities. Reuters reported hundreds of arrests nationwide, and Le Monde reported confrontations in cities including Paris, Marseille, Lyon and Nantes.",
+        "category": "protests-and-civil-society",
+        "title": "Hundreds arrested during cost-of-living demonstrations in France",
+        "event_date": "2026-12-19",
+        "candidate_id": "france-cost-of-living-protests-december-19",
+        "geography": "France",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Police%2Barrest%2Bhundreds%2Bas%2Banti-government%2Bprotests%2Berupt%2Bacross%2BFrance%2Bamid%2BChristmas%2Brush/27497740.html"
+          },
+          {
+            "name": "Le Monde",
+            "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/c08e016b4dfd0b7dc234bdb1b4d6c3e7"
+          }
+        ]
+      },
+      {
+        "summary": "The Ohio Supreme Court announced on December 19 that it had reversed an appeals court ruling against a state law barring doctors from prescribing puberty blockers or hormones to minors for gender transition. The court rejected challenges under two provisions of the Ohio Constitution and sent the case back to the appeals court to consider two remaining constitutional claims.",
+        "category": "law-and-justice",
+        "title": "Ohio Supreme Court rejects two challenges to law restricting gender-transition medications for minors",
+        "event_date": "2026-12-19",
+        "candidate_id": "ohio-supreme-court-minors-gender-treatment-ruling",
+        "geography": "Ohio, United States",
+        "sources": [
+          {
+            "name": "Supreme Court of Ohio opinion",
+            "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-Ohio-5040.pdf"
+          },
+          {
+            "name": "Court News Ohio",
+            "url": "https://www.courtnewsohio.gov/cases/2026/SCO/1219/250472.asp"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Ohio%2BSupreme%2BCourt%2Bupholds%2Bban%2Bon%2Bgender-transition%2Bdrugs%2Bfor%2Bminors/27497802.html"
+          }
+        ]
+      },
+      {
+        "summary": "The U.S. military said on December 19 that three people survived a U.S. strike the previous day on a vessel in the eastern Pacific that it alleged was involved in drug trafficking. The U.S. Coast Guard said a commercial ship found the three in the water in stable condition and that they were transferred to a Coast Guard cutter. Colombia coordinated the search-and-rescue effort with U.S. Coast Guard assistance.",
+        "category": "conflict-and-security",
+        "title": "U.S. military reports three survivors of eastern Pacific vessel strike",
+        "event_date": "2026-12-19",
+        "candidate_id": "us-eastern-pacific-vessel-strike-survivors",
+        "geography": "Eastern Pacific Ocean; United States; Colombia",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/9d7dab04c8464eff230a96249c904351"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Three%2Bpeople%2Bsurvive%2Bstrike%2Bon%2Bdrug%2Bboat%2Bin%2BPacific%2C%2BUS%2Bmilitary%2Bsays/27497804.html"
+          }
+        ]
+      },
+      {
+        "summary": "Yemen’s Houthis threatened on December 19 to strike Saudi Red Sea ports after Saudi-led forces carried out an operation at Yemen’s Ras Isa port. The coalition said it had acted against three vessels it accused of entering Yemeni waters without permits and bypassing a UN inspection mechanism. The Houthi statement was a threat, not a report that the Saudi ports had been struck.",
+        "category": "conflict-and-security",
+        "title": "Houthis threaten Saudi Red Sea ports after coalition operation at Ras Isa",
+        "event_date": "2026-12-19",
+        "candidate_id": "houthis-threaten-saudi-ports-after-ras-isa-operation",
+        "geography": "Yemen; Saudi Arabia; Red Sea",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Yemen%27s%2BHouthis%2Bthreaten%2BSaudi%2Bports%2Bafter%2BRas%2BIsa%2Boperation/27497811.html"
+          }
+        ]
+      },
+      {
+        "summary": "Jordanian state media reported on December 19 that authorities would soon carry out the death sentences of three men convicted in the October 23 attack on a Greek Orthodox church in Hamoud. Jordanian authorities said nine people were killed. The report did not say the executions had taken place.",
+        "category": "law-and-justice",
+        "title": "Jordanian state media reports planned executions in church attack case",
+        "event_date": "2026-12-19",
+        "candidate_id": "jordan-state-media-planned-executions-church-attack",
+        "geography": "Karak governorate, Jordan",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Jordan%2Bto%2Bexecute%2Bthree%2Bmen%2Bover%2Bdeadly%2Bchurch%2Battack%2C%2Bstate%2Bmedia%2Bsays/27497813.html"
+          }
+        ]
+      },
+      {
+        "summary": "The UAE state news agency reported on December 19 that President Sheikh Mohamed bin Zayed Al Nahyan spoke with Israeli Prime Minister Gadi Eisenkot in their first reported call since Eisenkot took office. The agency said they discussed bilateral relations and ways to strengthen them. The call followed Israeli Foreign Minister Yair Lapid’s December 17 visit to Abu Dhabi.",
+        "category": "international-relations",
+        "title": "UAE president and Israeli prime minister hold first reported call since Eisenkot took office",
+        "event_date": "2026-12-19",
+        "candidate_id": "uae-president-eisenkot-first-reported-call",
+        "geography": "United Arab Emirates; Israel",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/UAE%2Bpresident%2C%2BIsraeli%2BPM%2Bdiscuss%2Bbilateral%2Bties%2Bin%2Bphone%2Bcall/27497816.html"
+          }
+        ]
+      },
+      {
+        "summary": "President Donald Trump said on December 19 that he had asked a White House task force examining alleged Chinese interference in the 2020 U.S. election to continue its work through January 28, 2027. He said the group had located sensitive documents but did not describe them or provide evidence for the underlying allegation in his post.",
+        "category": "government-and-politics",
+        "title": "Trump says he asked election-interference task force to continue through January",
+        "event_date": "2026-12-19",
+        "candidate_id": "trump-requests-election-interference-task-force-extension",
+        "geography": "United States; China",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Trump%2Bsays%2Bhe%2Bwants%2Bgroup%2Bprobing%2Balleged%2BChina%2Binterference%2Bto%2Bwork%2Blonger/27497819.html"
+          }
+        ]
+      },
+      {
+        "summary": "Russian shelling killed two people in separate incidents in the city of Zaporizhzhia on December 19, regional Governor Mykhailo Semikin said.",
+        "category": "conflict-and-security",
+        "title": "Zaporizhzhia governor says Russian shelling killed two people",
+        "event_date": "2026-12-19",
+        "candidate_id": "zaporizhzhia-shelling-two-deaths-december-19",
+        "geography": "Zaporizhzhia, Ukraine",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Russian%2Bshelling%2Bkills%2Btwo%2Bin%2BUkraine%27s%2BZaporizhzhia%2C%2Bgovernor%2Bsays/27497824.html"
+          }
+        ]
+      },
+      {
+        "summary": "Thousands gathered in Tel Aviv on December 19 to protest Israel’s new government. Demonstrators clashed with police, who said six officers were injured. Former Prime Minister Benjamin Netanyahu addressed the crowd by video and urged supporters to continue demonstrating against Prime Minister Gadi Eisenkot’s government.",
+        "category": "protests-and-civil-society",
+        "title": "Police report six officers injured at Tel Aviv protest against Eisenkot government",
+        "event_date": "2026-12-19",
+        "candidate_id": "tel-aviv-anti-government-protest-december-19",
+        "geography": "Tel Aviv, Israel",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Netanyahu%2Bcalls%2Bfor%2Btoppling%2Bof%2BEisenkot%27s%2Bgovernment%2C%2Bas%2BTel%2BAviv%2Bprotests%2Bagain%2Bturn%2Bviolent/27497825.html"
+          }
+        ]
+      },
+      {
+        "summary": "The administration of Kyiv’s Babyn Yar memorial said on December 19 that it would restore a mural after vandals splashed paint on it. The mural depicts a Star of David intertwined with a Ukrainian trident. Babyn Yar was the site of mass killings by Nazi forces during World War II.",
+        "category": "culture-and-heritage",
+        "title": "Babyn Yar memorial says it will restore vandalized mural",
+        "event_date": "2026-12-19",
+        "candidate_id": "babyn-yar-memorial-mural-restoration-pledge",
+        "geography": "Kyiv, Ukraine",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Vandals%2Bdaub%2Bpaint%2Bon%2Bmural%2Bat%2BUkraine%27s%2BBabyn%2BYar%2C%2Bsite%2Bof%2Bmass%2BNazi%2Bkillings/27497826.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-19"
+  },
+  "metadata": {
+    "responseId": "resp_07180bb2abf3928e006b270e3be9a487d286de83208fb37c9a",
+    "requestId": "req_e0e2965be3524424b904bde749bd7a02",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 1248,
+    "inputTokens": 56338,
+    "outputTokens": 4213,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-19",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 72862,
+    "attemptDurationMs": 72862,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
