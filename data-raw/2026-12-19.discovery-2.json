@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-19",
+  "batch": 2,
+  "captured_at": "2026-12-19T17:08:56.626Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Six people were killed and more than 50 injured in clashes between security forces and supporters of ousted prime minister Sheikh Hasina on December 19, doctors and police told Reuters. The clashes occurred in Gopalganj and neighboring Madaripur. Doctors said several injured people had bullet wounds and some were in critical condition.",
+        "category": "conflict-and-security",
+        "title": "Six killed in Bangladesh clashes between security forces and Hasina supporters",
+        "event_date": "2026-12-19",
+        "candidate_id": "bangladesh-hasina-supporters-security-forces-clashes",
+        "geography": "Gopalganj and Madaripur, Bangladesh",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Six%2Bkilled%2Bin%2BBangladesh%2Bas%2Bsupporters%2Bof%2Bformer%2BPM%2BHasina%2Bclash%2Bwith%2Bsecurity%2Bforces/27497795.html"
+          }
+        ]
+      },
+      {
+        "summary": "Syria and Nepal called on December 19 for an independent, UN-led investigation into Israeli artillery fire that killed four Nepalese peacekeepers on December 16. Their foreign ministers spoke in Damascus. Israel said a shell inadvertently struck the UN position and that it had opened an investigation. The UN peacekeeping agency said UNDOF had begun its own probe and a UN board of inquiry would be convened.",
+        "category": "international-relations",
+        "title": "Syria and Nepal call for independent UN investigation into peacekeeper deaths",
+        "event_date": "2026-12-19",
+        "candidate_id": "syria-nepal-call-un-peacekeeper-deaths-investigation",
+        "geography": "Damascus, Syria; Golan Heights",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Syria,%2BNepal%2Bpush%2Bfor%2Bindependent%2BUN%2Bprobe%2Bof%2BIsraeli%2Bfire%2Bthat%2Bkilled%2Bfour%2Bpeacekeepers/27497774.html"
+          }
+        ]
+      },
+      {
+        "summary": "Taiwan's economy ministry announced on December 19 that it would examine export data and visit Taiwanese businesses newly placed on a US trade blacklist to determine whether they violated Taiwanese trade regulations. The US list, published December 18, included 10 Taiwanese companies and two individuals. The ministry said some listed parties had already been indicted in related Taiwanese cases.",
+        "category": "trade-and-economy",
+        "title": "Taiwan announces checks on businesses added to US export blacklist",
+        "event_date": "2026-12-19",
+        "candidate_id": "taiwan-announces-checks-us-blacklisted-businesses",
+        "geography": "Taiwan; United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Taiwan%2Bto%2Binvestigate%2Bcompanies%2Bnamed%2Bin%2Bnew%2BUS%2Btech%2Bblacklist/27497773.html"
+          }
+        ]
+      },
+      {
+        "summary": "Romanian President Nicusor Dan attributed December 18 drone strikes on three merchant ships to Russia after a security briefing on December 19, citing flight paths from Crimea. Two ships were struck in Romanian waters; their crews were unharmed. A third was struck outside national waters, leaving its captain missing and one sailor injured. Russia has repeatedly denied targeting NATO states.",
+        "category": "conflict-and-security",
+        "title": "Romanian president attributes merchant-ship drone strikes to Russia",
+        "event_date": "2026-12-19",
+        "candidate_id": "romania-president-attributes-ship-strikes-russia",
+        "geography": "Romania; Black Sea",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Romanian%2Bpresident%2Bblames%2BRussia%2Bfor%2Bdrone%2Bstrikes%2Bon%2Bships%2Bin%2Bthe%2BBlack%2BSea/27497770.html"
+          }
+        ]
+      },
+      {
+        "summary": "Rescuers located eight additional bodies underwater at an eastern Indian coal mine, bringing the reported death toll to 50, Eastern Coalfields chairman Satish Chandra Jha told Reuters on December 19. Operations to recover those bodies continued, and eight other people remained missing. The mine is the Chinakuri No. 3 Colliery near Asansol in West Bengal.",
+        "category": "disasters-and-accidents",
+        "title": "India mine disaster death toll reaches 50 as rescuers locate eight more bodies",
+        "event_date": "2026-12-19",
+        "candidate_id": "india-chinakuri-mine-death-toll-fifty",
+        "geography": "Asansol, West Bengal, India",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/India%2Bcoal%2Bmine%2Bdeath%2Btoll%2Brises%2Bto%2B50,%2Beight%2Bstill%2Bmissing/27497768.html"
+          }
+        ]
+      },
+      {
+        "summary": "Yemen's Houthis said on December 19 that they had struck three power stations in Saudi Arabia's Jazan region, including a station in Al Madaya that they claimed to have hit a second time. There was no immediate Saudi confirmation of the newly claimed strikes. Saudi Arabia had separately confirmed a December 18 projectile strike at the Al Madaya station that caused a transformer fire and a brief power disruption.",
+        "category": "conflict-and-security",
+        "title": "Houthis claim strikes on three Saudi power stations; no immediate Saudi confirmation",
+        "event_date": "2026-12-19",
+        "candidate_id": "houthis-claim-three-jazan-power-station-strikes",
+        "geography": "Jazan, Saudi Arabia; Yemen",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Yemen's%2BHouthis%2Bsay%2Bthey%2Bhit%2Bpower%2Bstations%2Bin%2BSaudi%2BArabia's%2BJazan%2Bregion/27497767.html"
+          }
+        ]
+      },
+      {
+        "summary": "Rescuers recovered four more bodies off Lampedusa on December 19, following a December 18 migrant-boat wreck in which authorities initially recovered 15 bodies and brought 32 people ashore alive. Firefighters reported recovering three of the additional bodies; Italian media reported a fourth recovered by the coastguard. UNICEF said it was awaiting official confirmation that the additional deaths belonged to the same wreck rather than another incident.",
+        "category": "migration",
+        "title": "Four more bodies recovered off Lampedusa after migrant-boat wreck",
+        "event_date": "2026-12-19",
+        "candidate_id": "lampedusa-four-additional-bodies-recovered",
+        "geography": "Lampedusa, Italy",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Four%2Bmore%2Bbodies%2Brecovered%2Boff%2BLampedusa%2Bisland%2Bafter%2Bmigrant%2Bshipwreck/27497750.html"
+          }
+        ]
+      },
+      {
+        "summary": "A fire broke out on December 19 at Safran's aerospace plant in Molsheim, eastern France, injuring four people slightly, authorities said. It affected storage for acids, oils and chemicals used in painting. Authorities later said the fire was under control, no toxic fumes had been detected, and precautionary restrictions on nearby residents had been lifted. The cause was not immediately known.",
+        "category": "disasters-and-accidents",
+        "title": "Fire at Safran plant in eastern France brought under control",
+        "event_date": "2026-12-19",
+        "candidate_id": "france-safran-molsheim-plant-fire",
+        "geography": "Molsheim, France",
+        "sources": [
+          {
+            "name": "Reuters via TimesLIVE",
+            "url": "https://www.timeslive.co.za/news/world/2026-12-19-fire-at-safran-aero-plant-in-eastern-france-is-under-control-authorities-say/"
+          },
+          {
+            "name": "Associated Press via iNFOnews",
+            "url": "https://infonews.ca/news/8014405/fire-contained-at-a-major-aviation-and-defense-company-in-eastern-france/"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-19"
+  },
+  "metadata": {
+    "responseId": "resp_0e8e017d1cab0b1e006b26b9ec78d887d2b64625780c15888f",
+    "requestId": "req_d52cea6a74004539b603d6434cae7ccf",
+    "responseModel": "gpt-6.1-sol",
+    "reasoningTokens": 706,
+    "inputTokens": 55575,
+    "outputTokens": 2762,
+    "webSearchCalls": 6,
+    "stage": "discovery",
+    "targetDate": "2026-12-19",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 65195,
+    "attemptDurationMs": 65195,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
