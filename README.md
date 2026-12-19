@@ -24,8 +24,10 @@ for the full distinction and remaining work.
 
 ## Local Dev
 
-Use Node.js 24: `npm ci`, `npm run check`, then
-`npm run dev` at <http://localhost:4173/>.
+Use Node.js 24. Run `npm ci` on first setup, then `npm test` and
+`npm run dev` at <http://localhost:4173/>. The test command calls
+`npm run check`, the same publication validation, image validation and
+mocked tests used by CI, DigitalOcean and the publisher.
 
 `npm run dev` first generates the site into ignored `dist/`, including every saved `/YYYY-MM-DD/`
 page, then serves that output. `npm run build` regenerates it without starting
