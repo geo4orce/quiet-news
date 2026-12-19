@@ -850,12 +850,166 @@
       "request": {
         "fingerprint": "196f557c373b527a0ec8db4b0d027d51284a2a91f48f1144356ce51e4491d1b2",
         "claimId": "2e1d3393-29c0-464f-b1db-afd5c29127a4",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-19T09:07:43.517Z",
         "responseId": "resp_045349e49dd7c2c4006b264963451487d2a1759a5c68c4d772"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "anthropic-claude-pretraining-research-safeguards",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "boj-ueda-december-policy-briefing",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "canada-october-retail-sales-release",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "cdc-december-18-measles-surveillance-update",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "dea-judge-recreational-marijuana-scheduling-recommendation",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "doj-oig-professional-responsibility-capacity-review",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "faa-telecom-outage-oversight-changes-statement",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "france-2027-budget-final-parliamentary-passage",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "great-britain-november-retail-sales-release",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "japan-dupixent-children-csu-announcement",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "lax-partial-radar-outage-ground-stop",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "mauritius-britain-chagos-roadmap-statement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "michigan-december-final-consumer-sentiment",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "oklahoma-doj-epstein-records-lawsuit",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "openai-human-oversight-research-study-release",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "rubio-somali-refugees-removal-determination",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "russia-december-central-bank-rate-hold",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "senate-five-year-farm-bill-passage",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "shikotan-hokkaido-earthquake-tsunami-threat-passes",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "tsa-ice-passenger-data-airport-arrests-lawsuit",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-israel-arms-sales-congressional-notifications",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-maniac-murder-cult-terrorist-designation",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "us-small-importer-tariff-refund-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "zaluzhnyi-uk-ambassador-resignation-letter",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": [
+            {
+              "body": "A federal judge set aside the administration’s policy of using Guantanamo Bay to hold noncitizens with deportation orders. U.S. District Judge Sparkle Sooknanan ruled that federal immigration law does not authorize using the base as a general immigration-detention site.\n\nThe case was certified as a class action. The judge also found that the government had not adequately explained its choice of the facility. Homeland Security’s general counsel criticized the ruling.\n\nThe decision concerns immigration detention, not the base’s separate detention of terrorism suspects.",
+              "candidate_id": "guantanamo-immigration-detention-policy-ruling",
+              "headline": "Judge blocks immigration detention at Guantanamo",
+              "sources": [
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://new.streetinsider.com/Reuters/US%2Bjudge%2Bstrikes%2Bdown%2BTrump%2Bpolicy%2Bof%2Bholding%2Bmigrants%2Bat%2BGuantanamo%2BBay/27495890.html"
+                },
+                {
+                  "name": "Associated Press via ABC News",
+                  "url": "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658"
+                }
+              ]
+            },
+            {
+              "body": "The EPA finalized amendments that retain shorter emissions-warranty periods for heavy-duty engines and delay longer regulatory useful-life requirements until model year 2031. Those useful-life requirements govern how long engines must meet emissions standards.\n\nThe rule also allows certain noncompliant engines to be sold subject to penalties beginning in model year 2027. On newly manufactured vehicles and equipment, it will replace engine slowdowns and speed restrictions tied to diesel exhaust fluid with audible and visible warnings.\n\nThe rule’s finalization does not mean every provision took effect December 18.",
+              "candidate_id": "epa-heavy-duty-engine-emissions-final-rule",
+              "headline": "EPA finalizes relaxed heavy-duty engine emissions rules",
+              "sources": [
+                {
+                  "name": "Environmental Protection Agency",
+                  "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model"
+                },
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://new.streetinsider.com/Reuters/US%2BEPA%2Bfinalizes%2Brules%2Beasing%2BBiden-era%2Bheavy-truck%2Brequirements/27495916.html"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_045349e49dd7c2c4006b264963451487d2a1759a5c68c4d772",
+          "requestId": "req_374602655c2c4790a329c6016edd4461",
+          "responseModel": "gpt-6.1-sol",
+          "reasoningTokens": 2830,
+          "inputTokens": 7573,
+          "outputTokens": 4202,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-18",
+          "model": "gpt-6.1-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 73705,
+          "attemptDurationMs": 73705,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v7"
+        }
+      }
     }
   }
 }
