@@ -375,9 +375,24 @@ footer a:focus-visible,
   .has-illustration { display: flex; flex-direction: column; }
   .story-illustration { width: 100%; margin-bottom: 20px; }
   .has-illustration .sources { align-self: flex-end; }
-  footer { display: block; }
-  .credit { margin-top: 12px; text-align: left; }
-  .footer-copy { max-width: none; }
+  footer {
+    display: block;
+    text-align: center;
+    font-size: clamp(0.6rem, 3vw, 0.72rem);
+    text-wrap: balance;
+  }
+  .footer-copy { max-width: none; margin-inline: -12px; }
+  .credit { margin-top: 4px; text-align: inherit; white-space: normal; }
+  .footer-copy span, .credit span { display: inline; }
+}
+
+@media (max-width: 400px) {
+  .footer-copy { letter-spacing: -0.03em; }
+}
+
+/* Leave room for classic scrollbars at a 320px viewport. */
+@media (width < 320px) {
+  body { min-width: 320px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
