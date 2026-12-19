@@ -44,6 +44,10 @@ and reload the preview. There are no new dependencies or model calls.
 - `public/index.html` contains the news menu, calendar and story template.
   Saved days and the 404 page inherit its layout. `public/styles.css` styles
   the whole site.
+- Leave asset paths unversioned in source. The build adds a content hash to
+  the CSS, logo, browser script and its imports. A new daily publication
+  reuses the same URLs when those files are unchanged. If you add a browser
+  module, include it in `siteAssets` in `lib/site.mjs`.
 
 Dated JSON remains the content source of truth. Never edit generated HTML
 directly. See [permanent pages](docs/permanent-pages.md) for details.

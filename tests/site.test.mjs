@@ -31,6 +31,9 @@ async function fixture(t) {
   await write("index.html", template);
   for (const name of infoPages) await write(name, await readFile(new URL(`../public/${name}`, import.meta.url), "utf8"));
   await cp(new URL("../templates/", import.meta.url), path.join(root, "templates"), { recursive: true });
+  for (const name of ["app.js", "date-route.js", "image-manifest.js", "illustrations.js", "quiet-news.svg"]) {
+    await cp(new URL(`../public/${name}`, import.meta.url), path.join(directory, name));
+  }
   await write("styles.css", "body { color: blue; }");
   await write("data/index.json", { updated_at: "2026-09-13T08:00:00.000Z", dates });
   const publications = dates.map((date, index) => ({ edition_date: date,
@@ -70,6 +73,35 @@ test("page routes supply matching metadata and share the information header", as
       assert.match(html, /<a class="header-toggle" href="\/" [^>]*>&lt; Back<\/a>/);
     }
   }
+});
+
+test("asset versions follow file contents, including changes to app imports", async (t) => {
+  const { directory, write } = await fixture(t);
+  const versions = async () => {
+    const pages = await generatePages(directory, { now });
+    const home = pages.get("index.html");
+    const css = home.match(/href="(\/styles\.css\?v=[a-f0-9]+)"/)[1];
+    const logo = home.match(/src="(\/quiet-news\.svg\?v=[a-f0-9]+)"/)[1];
+    const app = home.match(/src="(\/app\.js\?v=[a-f0-9]+)"/)[1];
+    const route = pages.get("app.js").match(/date-route\.js\?v=[a-f0-9]+/)[0];
+    for (const [name, html] of pages) {
+      if (!name.endsWith(".html")) continue;
+      assert.ok(html.includes(css) && html.includes(logo), name);
+      if (!infoPages.includes(name)) assert.ok(html.includes(app), name);
+    }
+    return { css, logo, app, route };
+  };
+  const initial = await versions();
+  assert.deepEqual(await versions(), initial);
+  await write("styles.css", "body { color: green; }");
+  const restyled = await versions();
+  assert.notEqual(restyled.css, initial.css);
+  assert.equal(restyled.app, initial.app);
+  await write("date-route.js", "// changed module");
+  const revised = await versions();
+  assert.notEqual(revised.route, initial.route);
+  assert.notEqual(revised.app, initial.app);
+  assert.equal(revised.css, restyled.css);
 });
 
 test("saved HTML contains escaped full stories, source links and its own metadata after expiry", async (t) => {
