@@ -277,6 +277,22 @@ function renderArchiveCalendar({ dates, selectedDate, month, today }) {
   calendar.replaceChildren(...cells);
 }
 
+function setupSiteMenu() {
+  const menu = document.querySelector("#site-menu");
+  const toggle = menu.querySelector("summary");
+
+  document.addEventListener("click", (event) => {
+    if (menu.open && !menu.contains(event.target)) menu.open = false;
+  });
+
+  menu.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menu.open) {
+      menu.open = false;
+      toggle.focus();
+    }
+  });
+}
+
 function setupArchive({ dates, selectedDate, today }) {
   const archive = document.querySelector("#archive");
   const toggle = document.querySelector("#archive-toggle");
@@ -378,6 +394,7 @@ async function loadPage(selectedDate, today) {
 }
 
 if (typeof window !== "undefined") {
+  setupSiteMenu();
   const selectedDate = dateFromPath(location.pathname);
   if (selectedDate && location.hostname === "quietnews.dev") {
     // DEV code can predate new publications. Refresh from main, including on its 404 page.
