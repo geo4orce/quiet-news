@@ -204,7 +204,6 @@ main { min-height: 50vh; }
 
 .about-promise {
   margin-bottom: 0;
-  color: var(--accent);
   font-size: clamp(1rem, 4.5vw, 1.25rem);
 }
 

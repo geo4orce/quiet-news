@@ -32,8 +32,10 @@ page, then serves that output. `npm run build` regenerates it without starting
 a server. After editing templates, CSS or saved content, run `npm run build`
 and reload the preview. There are no new dependencies or model calls.
 
-`public/index.html` is the shared page and story template; `public/styles.css`
-styles every date. Dated JSON remains the content source of truth. Never edit
+`public/index.html` is the shared page and story template. Edit the footer once in
+`templates/footer.html`. The build fills `<!-- site-footer -->` on the homepage,
+About, Privacy and Support. Saved days and the 404 page inherit it from the homepage.
+`public/styles.css` styles every date. Dated JSON remains the content source of truth. Never edit
 generated HTML directly. See [permanent pages](docs/permanent-pages.md) for
 generation, routing and deployment behavior.
 

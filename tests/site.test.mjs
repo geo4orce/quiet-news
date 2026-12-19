@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mkdtemp, mkdir, writeFile, readFile, rm } from "node:fs/promises";
+import { cp, mkdtemp, mkdir, writeFile, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { once } from "node:events";
@@ -11,6 +11,7 @@ import { dateFromPath } from "../public/date-route.js";
 import { storyImageId } from "../public/image-manifest.js";
 
 const template = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
+const infoPages = ["about/index.html", "app/privacy/index.html", "app/support/index.html"];
 const dates = ["2026-09-12", "2026-09-11", "2026-09-10"];
 const now = new Date("2026-09-26T12:00:00Z");
 const story = { headline: 'A <script>alert("x")</script> & headline', body: 'Saved text.\n\n<img src=x onerror="alert(1)">',
@@ -27,6 +28,8 @@ async function fixture(t) {
     await writeFile(target, typeof value === "string" ? value : JSON.stringify(value));
   };
   await write("index.html", template);
+  for (const name of infoPages) await write(name, await readFile(new URL(`../public/${name}`, import.meta.url), "utf8"));
+  await cp(new URL("../templates/footer.html", import.meta.url), path.join(root, "templates/footer.html"));
   await write("styles.css", "body { color: blue; }");
   await write("data/index.json", { updated_at: "2026-09-13T08:00:00.000Z", dates });
   const publications = dates.map((date, index) => ({ edition_date: date,
@@ -36,6 +39,18 @@ async function fixture(t) {
   await write("data/current.json", publications[0]);
   return { root, directory, write, publications };
 }
+
+test("one footer is shared by the home, information, saved and missing pages", async (t) => {
+  const { root, directory } = await fixture(t);
+  const footer = "<footer>Updated footer</footer>";
+  await writeFile(path.join(root, "templates/footer.html"), footer);
+  const pages = await generatePages(directory, { now });
+  for (const name of ["index.html", ...infoPages, ...dates.map(date => `${date}/index.html`), "404.html"]) {
+    const html = pages.get(name);
+    assert.deepEqual(html.match(/<footer>[\s\S]*?<\/footer>/g), [footer], name);
+    assert.doesNotMatch(html, /<!-- site-footer -->/);
+  }
+});
 
 test("saved HTML contains escaped full stories, source links and its own metadata after expiry", async (t) => {
   const { directory } = await fixture(t);
@@ -140,6 +155,7 @@ test("missing or duplicate template slots fail safely even when every saved day 
   const output = path.join(directory, dates[0], "index.html");
   const previous = await readFile(output, "utf8");
   for (const broken of [
+    template.replace('<!-- site-footer -->', ''),
     template.replace('<!-- story-image -->', ''),
     template.replace('<!-- saved-stories -->', '<!-- saved-stories --><!-- saved-stories -->'),
     template.replace('data-story-body', 'data-incorrect-body')
