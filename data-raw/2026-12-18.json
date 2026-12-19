@@ -637,10 +637,10 @@
         "request": {
           "fingerprint": "b569b6f6296f42df2fa4e794c5430fbb4c467b98016b3aba15198b7a62dd3149",
           "claimId": "b071d753-f215-4738-9c4b-d0a0ab34f615",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-19T08:07:35.388Z",
-          "responseId": null
+          "responseId": "resp_07651d980960035a006b263b4b4d4887d2b256f58323f7a116"
         },
         "result": null,
         "observedAt": "2026-12-19T08:07:35.299Z"
