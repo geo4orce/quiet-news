@@ -357,8 +357,9 @@ footer a:focus-visible,
 .footer-copy { max-width: 420px; }
 .footer-copy span { display: block; }
 .credit { flex: 0 0 auto; text-align: right; white-space: nowrap; }
-.credit span,
+.credit > span,
 .credit > a { display: block; }
+.mobile-period { display: none; }
 .hidden { display: none !important; }
 
 .saved-date { margin: 24px 4px 0; color: var(--muted); font: 0.8rem Arial, Helvetica, sans-serif; }
@@ -383,7 +384,7 @@ footer a:focus-visible,
   }
   .footer-copy { max-width: none; margin-inline: -12px; }
   .credit { margin-top: 4px; text-align: inherit; white-space: normal; }
-  .footer-copy span, .credit span { display: inline; }
+  .footer-copy span, .credit > span, .mobile-period { display: inline; }
 }
 
 @media (max-width: 400px) {
