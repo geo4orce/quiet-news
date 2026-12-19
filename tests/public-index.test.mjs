@@ -8,6 +8,7 @@ import {
 } from "../public/app.js";
 
 const html = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
+const head = await readFile(new URL("../templates/head.html", import.meta.url), "utf8");
 const styles = await readFile(new URL("../public/styles.css", import.meta.url), "utf8");
 const app = await readFile(new URL("../public/app.js", import.meta.url), "utf8");
 const sitemap = await readFile(new URL("../public/sitemap.xml", import.meta.url), "utf8");
@@ -90,14 +91,14 @@ test("the browser rejects stale or malformed publications", () => {
 });
 
 test("there is no mock, Function, database, or secret path in public artifacts", () => {
-  const publicSource = `${html}\n${styles}\n${app}`;
+  const publicSource = `${head}\n${html}\n${styles}\n${app}`;
   assert.doesNotMatch(publicSource, /\?mock|current-edition\/quiet-news|DATABASE_URL|OPENAI_API_KEY/);
   assert.doesNotMatch(publicSource, /sk-[A-Za-z0-9_-]{20,}/);
   assert.doesNotMatch(publicSource, /postgres(?:ql)?:\/\/[^\s"']+@/i);
 });
 
 test("the source sitemap is a homepage template; generated archives are tested separately", () => {
-  const canonical = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
+  const canonical = head.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
   const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 
   assert.equal(canonical, "https://quietnews.ai/");

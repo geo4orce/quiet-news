@@ -5,6 +5,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { once } from "node:events";
 import { generatePages } from "../lib/site.mjs";
+import { escapeHtml } from "../lib/site-template.mjs";
 import { buildSite } from "../scripts/build-site.mjs";
 import { createSiteServer } from "../scripts/serve.mjs";
 import { dateFromPath } from "../public/date-route.js";
@@ -29,7 +30,7 @@ async function fixture(t) {
   };
   await write("index.html", template);
   for (const name of infoPages) await write(name, await readFile(new URL(`../public/${name}`, import.meta.url), "utf8"));
-  await cp(new URL("../templates/footer.html", import.meta.url), path.join(root, "templates/footer.html"));
+  await cp(new URL("../templates/", import.meta.url), path.join(root, "templates"), { recursive: true });
   await write("styles.css", "body { color: blue; }");
   await write("data/index.json", { updated_at: "2026-09-13T08:00:00.000Z", dates });
   const publications = dates.map((date, index) => ({ edition_date: date,
@@ -49,6 +50,25 @@ test("one footer is shared by the home, information, saved and missing pages", a
     const html = pages.get(name);
     assert.deepEqual(html.match(/<footer>[\s\S]*?<\/footer>/g), [footer], name);
     assert.doesNotMatch(html, /<!-- site-footer -->/);
+  }
+});
+
+test("page routes supply matching metadata and share the information header", async (t) => {
+  const { root, directory } = await fixture(t);
+  const routes = JSON.parse(await readFile(path.join(root, "templates/pages.json"), "utf8"));
+  const pages = await generatePages(directory, { now });
+  for (const [route, { title, description }] of Object.entries(routes)) {
+    const html = pages.get(`${route.slice(1)}index.html`);
+    assert.ok(html.includes(`<title>${escapeHtml(title)}</title>`));
+    assert.ok(html.includes(`<link rel="canonical" href="https://quietnews.ai${route}">`));
+    assert.ok(html.includes(`property="og:url" content="https://quietnews.ai${route}"`));
+    assert.ok(html.includes(`property="og:title" content="${escapeHtml(title)}"`));
+    assert.ok(html.includes(`name="twitter:description" content="${escapeHtml(description)}"`));
+    assert.doesNotMatch(html, /<!-- (site-head|info-header) -->/);
+    if (route !== "/") {
+      assert.match(html, /<meta name="robots" content="noindex">/);
+      assert.match(html, /<a class="header-toggle" href="\/" [^>]*>&lt; Back<\/a>/);
+    }
   }
 });
 
@@ -125,11 +145,13 @@ test("future publications and incomplete archives fail generation", async (t) =>
 });
 
 test("shared template slots survive wrappers, extra classes, reordered attributes and single quotes", async (t) => {
-  const { directory, write } = await fixture(t);
+  const { root, directory, write } = await fixture(t);
+  const head = path.join(root, "templates/head.html");
+  await writeFile(head, (await readFile(head, "utf8"))
+    .replace('<link rel="canonical" href="https://quietnews.ai/">', "<link href='https://quietnews.ai/' rel='canonical'>"));
   const redesigned = template
     .replace('<html lang="en">', "<html class='updated-layout' lang='en'>")
     .replace('<meta name="robots" content="index,follow">', "<meta content='index,follow' data-note='keep' name='robots'>")
-    .replace('<link rel="canonical" href="https://quietnews.ai/">', "<link href='https://quietnews.ai/' rel='canonical'>")
     .replace('<div id="stories" class="hidden" data-news-state>', "<div data-news-state class='reading hidden' id='stories'>")
     .replace('<template id="story-template">', "<template data-note='keep'\n id='story-template'>")
     .replace('<h2 data-story-headline>', '<h2 class="headline" data-story-headline>')

@@ -1,0 +1,18 @@
+{
+  "/": {
+    "title": "Quiet News",
+    "description": "An AI-powered daily news filter: only the few things worth interrupting your day, with no filler, clickbait, or endless scroll. Some days, nothing."
+  },
+  "/about/": {
+    "title": "About Quiet News",
+    "description": "A note from the president of Web-Opt Studio on why we built Quiet News, a short morning digest for busy people."
+  },
+  "/app/privacy/": {
+    "title": "Quiet News privacy policy | Quiet News",
+    "description": "How Quiet News handles reader information, offline copies and email requests."
+  },
+  "/app/support/": {
+    "title": "Quiet News support | Quiet News",
+    "description": "Contact Web-Opt LLC for help with the Quiet News website or app, or suggest a news correction."
+  }
+}

@@ -32,12 +32,21 @@ page, then serves that output. `npm run build` regenerates it without starting
 a server. After editing templates, CSS or saved content, run `npm run build`
 and reload the preview. There are no new dependencies or model calls.
 
-`public/index.html` is the shared page and story template. Edit the footer once in
-`templates/footer.html`. The build fills `<!-- site-footer -->` on the homepage,
-About, Privacy and Support. Saved days and the 404 page inherit it from the homepage.
-`public/styles.css` styles every date. Dated JSON remains the content source of truth. Never edit
-generated HTML directly. See [permanent pages](docs/permanent-pages.md) for
-generation, routing and deployment behavior.
+### Editing the site
+
+- Edit each page's body in its `public/.../index.html` file. Keep the
+  `/app/privacy/` and `/app/support/` paths used by the mobile app.
+- `templates/pages.json` lists the routes, titles and descriptions. The build
+  uses these for page titles, social previews and production canonical URLs.
+- `templates/head.html` and `templates/footer.html` fill the `site-head` and
+  `site-footer` comment slots on every page. The three information pages also
+  share `templates/info-header.html` with the logo and Back link.
+- `public/index.html` contains the news menu, calendar and story template.
+  Saved days and the 404 page inherit its layout. `public/styles.css` styles
+  the whole site.
+
+Dated JSON remains the content source of truth. Never edit generated HTML
+directly. See [permanent pages](docs/permanent-pages.md) for details.
 
 The live DEV site reads published news from `main` through GitHub's public raw
 file endpoint so it stays current between DEV deployments. Local development
