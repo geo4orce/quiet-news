@@ -191,24 +191,13 @@ main { min-height: 50vh; }
 }
 
 .about-portrait {
+  display: block;
   grid-column: 2;
   grid-row: 1 / 3;
   align-self: center;
-  position: relative;
   width: 100%;
-  aspect-ratio: 3 / 4;
-  overflow: hidden;
-  border-radius: 14px;
-}
-
-.about-portrait img {
-  /* Center the frame between the eyes and the coffee cup. */
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 180%;
   height: auto;
-  transform: translate(-50%, -42%);
+  border-radius: 14px;
 }
 
 #about h1 {
@@ -365,8 +354,12 @@ footer a:focus-visible,
   header { gap: 10px; }
   .mark { width: 36px; height: 36px; }
   #about { display: block; }
-  .about-portrait { aspect-ratio: 4 / 3; margin: 24px 0; }
-  .about-portrait img { width: 135%; transform: translate(-43%, -42%); }
+  .about-portrait {
+    max-width: 320px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    margin: 24px auto;
+  }
   #stories { padding-top: 12px; }
   h2 { padding: 19px 2px; }
   .story-details { padding: 0 2px 19px; }
