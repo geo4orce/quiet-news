@@ -181,38 +181,34 @@ button.calendar-day:disabled { color: var(--muted); cursor: default; }
 main { min-height: 50vh; }
 
 #about {
-  max-width: 38rem;
-  margin: 0 auto;
-  padding: clamp(32px, 6vw, 48px) 0;
-  font-size: clamp(1.125rem, 3vw, 1.25rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 39%;
+  align-content: center;
+  gap: 28px clamp(24px, 4vw, 40px);
+  padding: clamp(32px, 6vw, 44px) 0;
+  font-size: clamp(1.125rem, 2.6vw, 1.25rem);
   text-wrap: pretty;
 }
 
-.about-intro {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: clamp(16px, 4vw, 32px);
-  margin-bottom: 32px;
-}
-
 .about-portrait {
-  flex: none;
-  width: clamp(108px, 24vw, 152px);
-  aspect-ratio: 1;
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
   overflow: hidden;
   border-radius: 14px;
 }
 
 .about-portrait img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  /* Keep the face, bow tie and cup in the square at every size. */
-  object-position: 50% 17%;
-  transform: scale(1.8);
-  filter: grayscale(80%) sepia(14%) contrast(95%) brightness(1.04);
+  /* Center the frame between the eyes and the coffee cup. */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 180%;
+  height: auto;
+  transform: translate(-50%, -42%);
 }
 
 #about h1 {
@@ -230,9 +226,17 @@ main { min-height: 50vh; }
   text-wrap: balance;
 }
 
+.about-note p:first-child { margin-top: 0; }
+
 .about-promise {
   margin-bottom: 0;
   font-size: clamp(1rem, 4.5vw, 1.25rem);
+}
+
+@media (max-width: 44rem) {
+  #about { display: block; }
+  .about-portrait { aspect-ratio: 4 / 3; margin: 24px 0; }
+  .about-portrait img { width: 135%; transform: translate(-43%, -42%); }
 }
 
 #stories { padding: 18px 0 32px; }
