@@ -443,10 +443,10 @@
         "request": {
           "fingerprint": "59ebfa7352c64a13435c6912778c66407b0e69002d925dc3320ff65185d16321",
           "claimId": "22a786af-0bf9-4e16-ac1c-05e379ecdfc5",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-20T23:07:36.310Z",
-          "responseId": null
+          "responseId": "resp_059a7fdf74682b70006b285fbc49cc87d280da6f88ae6a6d65"
         },
         "result": null,
         "observedAt": "2026-12-20T23:07:36.243Z"
