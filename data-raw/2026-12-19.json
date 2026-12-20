@@ -740,6 +740,54 @@
         "capturedAt": "2026-12-20T08:09:10.071Z"
       }
     ],
-    "sift": null
+    "sift": {
+      "inputFingerprint": "6335e1e31214ce1cf7383bd735438aee018b983af272b4ef62e3dd77f44506d2",
+      "priorStories": [
+        {
+          "headline": "Judge blocks immigration detention at Guantanamo",
+          "body": "A federal judge set aside the administration’s policy of using Guantanamo Bay to hold noncitizens with deportation orders. U.S. District Judge Sparkle Sooknanan ruled that federal immigration law does not authorize using the base as a general immigration-detention site.\n\nThe case was certified as a class action. The judge also found that the government had not adequately explained its choice of the facility. Homeland Security’s general counsel criticized the ruling.\n\nThe decision concerns immigration detention, not the base’s separate detention of terrorism suspects.",
+          "sources": [
+            {
+              "name": "Reuters via StreetInsider",
+              "url": "https://new.streetinsider.com/Reuters/US%2Bjudge%2Bstrikes%2Bdown%2BTrump%2Bpolicy%2Bof%2Bholding%2Bmigrants%2Bat%2BGuantanamo%2BBay/27495890.html"
+            },
+            {
+              "name": "Associated Press via ABC News",
+              "url": "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658"
+            }
+          ]
+        },
+        {
+          "headline": "EPA finalizes relaxed heavy-duty engine emissions rules",
+          "body": "The EPA finalized amendments that retain shorter emissions-warranty periods for heavy-duty engines and delay longer regulatory useful-life requirements until model year 2031. Those useful-life requirements govern how long engines must meet emissions standards.\n\nThe rule also allows certain noncompliant engines to be sold subject to penalties beginning in model year 2027. On newly manufactured vehicles and equipment, it will replace engine slowdowns and speed restrictions tied to diesel exhaust fluid with audible and visible warnings.\n\nThe rule’s finalization does not mean every provision took effect December 18.",
+          "sources": [
+            {
+              "name": "Environmental Protection Agency",
+              "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model"
+            },
+            {
+              "name": "Reuters via StreetInsider",
+              "url": "https://new.streetinsider.com/Reuters/US%2BEPA%2Bfinalizes%2Brules%2Beasing%2BBiden-era%2Bheavy-truck%2Brequirements/27495916.html"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "successfulBatches": 4,
+        "expectedBatches": 4,
+        "coveredThroughHour": 24,
+        "missingIntervals": []
+      },
+      "request": {
+        "fingerprint": "1f2dd45b0d95966cfc5ff1533b69d8680004156a01009918589ee6024b420497",
+        "claimId": "7c69a8a6-3743-485c-9630-8c49cbf7681c",
+        "status": "submitting",
+        "attempts": 1,
+        "startedAt": "2026-12-20T09:07:38.922Z",
+        "responseId": null
+      },
+      "result": null
+    }
   }
 }
