@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-20",
+  "runs": [],
+  "collection": {
+    "version": 1,
+    "batches": [
+      {
+        "slot": 6,
+        "fromHour": 0,
+        "priorStories": [
+          {
+            "headline": "Romania blames Russia for Black Sea ship strikes",
+            "body": "Romanian President Nicusor Dan said after a security briefing that Russia was behind the drone strikes that hit three merchant ships in the Black Sea the previous day. He cited drone flight paths from Crimea.\n\nTwo of the ships were hit in Romanian waters, and neither crew was harmed. The third was struck outside national waters. Its captain was missing, and one sailor was injured.",
+            "sources": [
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/Romanian%2Bpresident%2Bblames%2BRussia%2Bfor%2Bdrone%2Bstrikes%2Bon%2Bships%2Bin%2Bthe%2BBlack%2BSea/27497770.html"
+              }
+            ]
+          },
+          {
+            "headline": "France reports 662 arrests at cost-of-living protests",
+            "body": "France’s interior minister reported 662 arrests in an evening tally after nationwide demonstrations over the cost of living. The Interior Ministry counted about 73,000 participants; the student union Union étudiante estimated 100,000.\n\nAuthorities deployed about 70,000 police officers and gendarmes across the country. Police dispersed some gatherings that went ahead despite restrictions.",
+            "sources": [
+              {
+                "name": "Le Monde",
+                "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html"
+              },
+              {
+                "name": "Reuters via Zonebourse",
+                "url": "https://www.zonebourse.com/actualite-bourse/plus-de-70-000-manifestants-en-france-quelques-corteges-sauvages-ce7850d2df89f627"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/c08e016b4dfd0b7dc234bdb1b4d6c3e7"
+              }
+            ]
+          },
+          {
+            "headline": "U.S. says Caribbean boat strike killed four",
+            "body": "U.S. Southern Command said a military strike on a boat in the Caribbean killed four people. The command alleged the boat was involved in drug trafficking; that claim was not independently confirmed in the reports.\n\nIt was a separate strike from the one the previous day in the eastern Pacific, which left three survivors.",
+            "sources": [
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/US%2Bstrike%2Bon%2Balleged%2Bdrug%2Bboat%2Bin%2BCaribbean%2Bkills%2Bfour/27497838.html"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/9d7dab04c8464eff230a96249c904351"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "23a2f479eef1a131e1b32f416c9b9b9d0efeb9b8ea9089f786b7f661fc72ffc6",
+          "claimId": "801b6734-00e9-4042-bfc7-e525f6cd32bc",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-20T11:07:38.308Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-20T11:07:38.282Z"
+      }
+    ],
+    "sift": null
+  }
+}
