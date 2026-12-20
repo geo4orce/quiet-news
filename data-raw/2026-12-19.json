@@ -782,10 +782,10 @@
       "request": {
         "fingerprint": "1f2dd45b0d95966cfc5ff1533b69d8680004156a01009918589ee6024b420497",
         "claimId": "7c69a8a6-3743-485c-9630-8c49cbf7681c",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-20T09:07:38.922Z",
-        "responseId": null
+        "responseId": "resp_066df2af67cd2e68006b279ade98f887d298b1a78757ddb33b"
       },
       "result": null
     }
