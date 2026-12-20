@@ -575,13 +575,169 @@
         "request": {
           "fingerprint": "06e9f22489df2f97fda9a05af718914cff9f3593e813c6c800070f396ecc3cf8",
           "claimId": "342a485c-3775-41b3-98a7-2c55744fb345",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-20T08:07:39.659Z",
           "responseId": "resp_0cea252c670ab06a006b278cd01e6487d2a4e19802e7497e7c"
         },
-        "result": null,
-        "observedAt": "2026-12-20T08:07:39.553Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Jordanian state media reported that authorities executed three men convicted in the October 23 attack on a Greek Orthodox church in Hamoud, which authorities said killed nine people. The executions took place early December 20 in Jordan, while it was still December 19 in New York. State media said six other people convicted in separate terrorism-related cases were executed at the same time.",
+                "category": "law-and-justice",
+                "title": "Jordanian state media reports executions of three men convicted in church attack",
+                "event_date": "2026-12-19",
+                "candidate_id": "jordan-state-media-planned-executions-church-attack",
+                "geography": "Jordan",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Jordan%2Bexecutes%2Bthree%2Bmen%2Bover%2Bdeadly%2Bchurch%2Battack%2C%2Bstate%2Bmedia%2Bsays/27497813.html"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Jordan%2Bexecutes%2Bperpetrators%2Bof%2Bdeadly%2Bchurch%2Battack%2C%2Bstate%2BTV%2Bsays/27497837.html"
+                  }
+                ]
+              },
+              {
+                "summary": "U.S. Southern Command said a December 19 strike on a boat in the Caribbean killed four people. The command alleged the boat was involved in drug trafficking. This was separate from the December 18 strike in the eastern Pacific that left three survivors.",
+                "category": "conflict-and-security",
+                "title": "U.S. military says Caribbean boat strike killed four",
+                "event_date": "2026-12-19",
+                "candidate_id": "us-caribbean-vessel-strike-four-deaths-december-19",
+                "geography": "Caribbean Sea; United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/US%2Bstrike%2Bon%2Balleged%2Bdrug%2Bboat%2Bin%2BCaribbean%2Bkills%2Bfour/27497838.html"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/9d7dab04c8464eff230a96249c904351"
+                  }
+                ]
+              },
+              {
+                "summary": "Australia’s Department of Home Affairs disclosed a cyber incident affecting a limited number of non-core online services on December 20 in Australia, while it was still December 19 in New York. The department took some forms and portals offline as a precaution while it investigated and said it had made alternative arrangements where possible.",
+                "category": "cybersecurity",
+                "title": "Australia’s Home Affairs department takes some online services offline after cyber incident",
+                "event_date": "2026-12-19",
+                "candidate_id": "australia-home-affairs-cyber-incident-disclosure",
+                "geography": "Australia",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Australia%E2%80%99s%2BHome%2BAffairs%2Bhit%2Bby%2Bcyber%2Battack%2Bon%2Bonline%2Bservices/27497834.html"
+                  },
+                  {
+                    "name": "ABC News Australia",
+                    "url": "https://www.youtube.com/watch?v=uI1C2mYUYEg"
+                  }
+                ]
+              },
+              {
+                "summary": "Eastern Coalfields chairman Satish Chandra Jha said rescuers located eight additional bodies underwater at Chinakuri No. 3 Colliery, bringing the reported death toll to 50, with eight other people still missing at the time of that account. In a subsequent report before midnight in New York, Reuters said Indian army divers had joined the operation on December 20 local time. Reuters reported that 34 bodies had been recovered and that flooding was still hampering access to the deepest parts of the mine.",
+                "category": "disasters-and-accidents",
+                "title": "Army divers join India coal mine operation as reported death toll stays at 50",
+                "event_date": "2026-12-19",
+                "candidate_id": "india-chinakuri-mine-death-toll-fifty",
+                "geography": "Asansol, West Bengal, India",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/India%2Bcoal%2Bmine%2Bdeath%2Btoll%2Brises%2Bto%2B50,%2Beight%2Bstill%2Bmissing/27497768.html"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Army%2Bdivers%2Bjoin%2BIndia%2Bcoal%2Bmine%2Brescue%2C%2Bscant%2Bhope%2Bof%2Bsurvivors%2Ba%2Bweek%2Bon/27497839.html"
+                  }
+                ]
+              },
+              {
+                "summary": "French Interior Minister Laurent Nuñez reported 662 arrests nationwide in an evening tally after December 19 cost-of-living demonstrations. The Interior Ministry counted about 73,000 participants, while the student union Union étudiante estimated 100,000. Authorities deployed about 70,000 police and gendarmes, and police dispersed some gatherings held despite restrictions.",
+                "category": "protests-and-civil-society",
+                "title": "French interior minister reports 662 arrests during cost-of-living demonstrations",
+                "event_date": "2026-12-19",
+                "candidate_id": "france-cost-of-living-protests-december-19",
+                "geography": "France",
+                "sources": [
+                  {
+                    "name": "Le Monde",
+                    "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html"
+                  },
+                  {
+                    "name": "Reuters via Zonebourse",
+                    "url": "https://www.zonebourse.com/actualite-bourse/plus-de-70-000-manifestants-en-france-quelques-corteges-sauvages-ce7850d2df89f627"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/c08e016b4dfd0b7dc234bdb1b4d6c3e7"
+                  }
+                ]
+              },
+              {
+                "summary": "The Earthshot Prize announced that it had selected Sydney as the host city for its 2027 environmental awards, the first time it has selected an Australian city. Prince William confirmed the decision in a video released by the organization.",
+                "category": "environment",
+                "title": "Earthshot Prize names Sydney as its 2027 host city",
+                "event_date": "2026-12-19",
+                "candidate_id": "earthshot-prize-names-sydney-2027-host",
+                "geography": "Sydney, Australia",
+                "sources": [
+                  {
+                    "name": "The Earthshot Prize",
+                    "url": "https://earthshotprize.org/news/the-earthshot-prize-announces-sydney-australia-as-host-city-for-2027/"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/UK%27s%2BPrince%2BWilliam%2Btakes%2Bhis%2BEarthshot%2BPrize%2Bto%2BAustralia%2Bin%2B2027/27497832.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.S. Senate voted 51–47 on the evening of December 19 to confirm Brian S. Meyers as a judge on the U.S. District Court for the Eastern District of North Carolina.",
+                "category": "law-and-justice",
+                "title": "U.S. Senate confirms Brian Meyers to federal court in eastern North Carolina",
+                "event_date": "2026-12-19",
+                "candidate_id": "senate-confirms-brian-meyers-north-carolina",
+                "geography": "North Carolina; Washington, D.C., United States",
+                "sources": [
+                  {
+                    "name": "U.S. Senate roll-call vote",
+                    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00330.htm"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-19"
+          },
+          "metadata": {
+            "responseId": "resp_0cea252c670ab06a006b278cd01e6487d2a4e19802e7497e7c",
+            "requestId": "req_6987f7cdb9ce42f5a595f3b64fb2be17",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 2099,
+            "inputTokens": 91142,
+            "outputTokens": 4072,
+            "webSearchCalls": 11,
+            "stage": "discovery",
+            "targetDate": "2026-12-19",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 90411,
+            "attemptDurationMs": 90411,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-20T08:07:39.553Z",
+        "capturedAt": "2026-12-20T08:09:10.071Z"
       }
     ],
     "sift": null
