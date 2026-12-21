@@ -169,10 +169,10 @@
         "request": {
           "fingerprint": "5233576b12b678a79663a31e5c9b15a1d6aac9409ec062c6a4f46b447d69b330",
           "claimId": "de1ad196-fbcd-430b-bf11-074f38486483",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-21T17:07:46.298Z",
-          "responseId": null
+          "responseId": "resp_0d6c14c418b3cd28006b295ce6ff9487d2b840b6e288cb83d2"
         },
         "result": null,
         "observedAt": "2026-12-21T17:07:46.253Z"
