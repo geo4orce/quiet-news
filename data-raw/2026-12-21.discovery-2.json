@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-21",
+  "batch": 2,
+  "captured_at": "2026-12-21T17:09:16.831Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The Department of Health and Human Services announced a proposal on December 21 to let some married couples with a stay-at-home parent receive payments from the Child Care and Development Fund, which subsidizes child care for low-income working families. The Washington Post reported that the draft would require the other parent to work at least 35 hours a week and would provide about $9,000 per child. The proposal was not in effect.",
+        "category": "Social policy",
+        "title": "HHS proposes extending child care subsidies to some stay-at-home parents",
+        "event_date": "2026-12-21",
+        "candidate_id": "hhs-stay-at-home-child-care-proposal",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Associated Press via WDBJ7",
+            "url": "https://www.wdbj7.com/2026/12/21/trump-administration-wants-pay-some-parents-stay-home-with-their-children/"
+          },
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/politics/2026/12/21/administration-expand-chlld-care-program-stay-at-home-parents/"
+          }
+        ]
+      },
+      {
+        "summary": "MyNorthwest reported that nearly 270,000 Puget Sound Energy customers remained without power on Monday morning. The utility said restoration could take days in many areas because fallen trees, debris and blocked roads were keeping crews from reaching damaged equipment. An earlier Outage Pro snapshot at 12:33 a.m. Eastern time showed about 423,000 customers without power statewide, including about 282,000 Puget Sound Energy customers.",
+        "category": "Weather and infrastructure",
+        "title": "Puget Sound Energy says storm repairs could take days in many areas",
+        "event_date": "2026-12-21",
+        "candidate_id": "washington-storm-outages-overnight-count",
+        "geography": "Washington, United States",
+        "sources": [
+          {
+            "name": "MyNorthwest",
+            "url": "https://mynorthwest.com/local/power-pse-wa/4314628"
+          },
+          {
+            "name": "Outage Pro",
+            "url": "https://outage-pro.com/outages/washington"
+          }
+        ]
+      },
+      {
+        "summary": "Gaza Civil Defence told Reuters that a man, a woman and a child were killed on Monday when Israeli shells struck an out-of-service UNRWA facility sheltering displaced Palestinians in eastern Gaza City. The Associated Press initially placed the strike in Tuffah, but UNRWA told Reuters that checks on the ground showed a different building had been hit. An Israeli military official said the strike targeted two militants.",
+        "category": "Armed conflict",
+        "title": "Gaza Civil Defence reports three killed at UN facility sheltering displaced people",
+        "event_date": "2026-12-21",
+        "candidate_id": "gaza-city-tuffah-strike",
+        "geography": "Gaza City, Gaza Strip",
+        "sources": [
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://sa.marketscreener.com/news/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says-ce7850d3d98df32c"
+          },
+          {
+            "name": "Associated Press via Audacy",
+            "url": "https://www.audacy.com/kdkaradio/news/world/israel-eisenkot-trump-gaza-december-21-2026-b10a84fb9b0d4e5a3e0a7d70a3e9bfd7"
+          }
+        ]
+      },
+      {
+        "summary": "Commuter trains resumed crossing the Kerch Bridge on Monday after a Ukrainian strike the previous day, according to Sergei Aksyonov, the Russian-installed head of occupied Crimea. He said passengers on long-distance trains to and from Crimea were being taken across the strait by ferry.",
+        "category": "Transport and armed conflict",
+        "title": "Commuter trains resume on Kerch Bridge while long-distance passengers take ferries",
+        "event_date": "2026-12-21",
+        "candidate_id": "kerch-bridge-commuter-rail-resumes",
+        "geography": "Kerch Strait, Russian-occupied Crimea and Russia",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/5eb09f378176d3773f8dfd20aa4b684d"
+          },
+          {
+            "name": "Sky News",
+            "url": "https://news.sky.com/story/ukraine-war-latest-russia-accused-of-breaking-ceasefire-three-times-in-matter-of-hours-12541713"
+          }
+        ]
+      },
+      {
+        "summary": "IG Metall's bargaining committee voted unanimously on Monday to clear the way for warning strikes at Volkswagen from early January. The vote followed stalled collective bargaining over pay and working hours. A provision barring strikes during negotiations runs through the end of December; no walkout began on Monday.",
+        "category": "Labor",
+        "title": "IG Metall clears way for warning strikes at Volkswagen",
+        "event_date": "2026-12-21",
+        "candidate_id": "ig-metall-volkswagen-warning-strike-vote",
+        "geography": "Germany",
+        "sources": [
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://ca.marketscreener.com/news/volkswagen-faces-potential-union-warning-strikes-in-new-year-ce7850d3db8af420"
+          },
+          {
+            "name": "dpa via MarketScreener",
+            "url": "https://in.marketscreener.com/news/workers-clear-the-way-for-warning-strikes-at-volkswagen-ce7850d3db8df222"
+          }
+        ]
+      },
+      {
+        "summary": "Two Sudanese government officials told Reuters that more than 30 people were killed in a gold mine collapse in eastern Sudan. The Sudanese Mineral Resources Company said the collapse occurred in Kassala state and that all miners who had been trapped had been rescued. Two mine workers told AFP that the collapse occurred on Monday and put the death toll at 43.",
+        "category": "Mining and worker safety",
+        "title": "Gold mine collapse kills more than 30 people in eastern Sudan",
+        "event_date": "2026-12-21",
+        "candidate_id": "eastern-sudan-gold-mine-collapse",
+        "geography": "Kassala state, Sudan",
+        "sources": [
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://au.marketscreener.com/news/more-than-30-gold-miners-killed-by-collapse-in-eastern-sudan-ce7850d3db8bf02c"
+          },
+          {
+            "name": "Agence France-Presse via Bangladesh Sangbad Sangstha",
+            "url": "https://www.bssnews.net/international/459050"
+          }
+        ]
+      },
+      {
+        "summary": "DuPont announced on Monday that it had signed an agreement to buy healthcare packaging maker Nelipak from private equity firm Kohlberg for $1.625 billion in cash. The announcement was of a signed agreement, not a completed acquisition.",
+        "category": "Business",
+        "title": "DuPont agrees to buy Nelipak for $1.625 billion",
+        "event_date": "2026-12-21",
+        "candidate_id": "dupont-nelipak-acquisition-agreement",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "DuPont",
+            "url": "https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html"
+          }
+        ]
+      },
+      {
+        "summary": "Israeli Prime Minister Gadi Eisenkot met with Nickolay Mladenov and former British Prime Minister Tony Blair in Jerusalem on Monday to discuss the Gaza plan. Eisenkot also discussed Gaza with Egyptian President Abdel Fattah al-Sisi on Monday, according to statements from the two leaders reported by Reuters.",
+        "category": "Diplomacy",
+        "title": "Eisenkot holds Gaza talks with Board of Peace officials and Egypt's president",
+        "event_date": "2026-12-21",
+        "candidate_id": "eisenkot-gaza-talks-board-of-peace-egypt",
+        "geography": "Jerusalem; Egypt; Gaza Strip",
+        "sources": [
+          {
+            "name": "El País",
+            "url": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html"
+          },
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://sa.marketscreener.com/news/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says-ce7850d3d98df32c"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-21"
+  },
+  "metadata": {
+    "responseId": "resp_0d6c14c418b3cd28006b295ce6ff9487d2b840b6e288cb83d2",
+    "requestId": "req_494e5901c85c4e828ea82e139babbb92",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 1477,
+    "inputTokens": 55865,
+    "outputTokens": 3521,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-21",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 90532,
+    "attemptDurationMs": 90532,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
