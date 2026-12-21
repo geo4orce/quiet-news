@@ -657,10 +657,10 @@
         "request": {
           "fingerprint": "98846960efe6a8ebc6aa473639b1d8f87346029a496da04c5b20d4ec9ddf9b1b",
           "claimId": "f0b17f15-37d7-4966-9b8c-8df0cdf42e15",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-21T08:07:36.812Z",
-          "responseId": null
+          "responseId": "resp_0df199f4429690a1006b28de4c73f087d29b58e3aef041ade8"
         },
         "result": null,
         "observedAt": "2026-12-21T08:07:36.766Z"
