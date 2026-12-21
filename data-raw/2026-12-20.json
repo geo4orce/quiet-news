@@ -890,6 +890,50 @@
         "capturedAt": "2026-12-21T08:09:26.576Z"
       }
     ],
-    "sift": null
+    "sift": {
+      "inputFingerprint": "d96dbcb53fe70d3d1208f82e473a09ee6a55b1dbdc04ff902d16f21ba4f4479e",
+      "priorStories": [
+        {
+          "body": "Romanian President Nicusor Dan said after a security briefing that Russia was behind the drone strikes that hit three merchant ships in the Black Sea the previous day. He cited drone flight paths from Crimea.\n\nTwo of the ships were hit in Romanian waters, and neither crew was harmed. The third was struck outside national waters. Its captain was missing, and one sailor was injured.",
+          "headline": "Romania blames Russia for Black Sea ship strikes",
+          "sources": [
+            {
+              "name": "Reuters via StreetInsider",
+              "url": "https://www.streetinsider.com/Reuters/Romanian%2Bpresident%2Bblames%2BRussia%2Bfor%2Bdrone%2Bstrikes%2Bon%2Bships%2Bin%2Bthe%2BBlack%2BSea/27497770.html"
+            }
+          ]
+        },
+        {
+          "body": "U.S. Southern Command said a military strike on a boat in the Caribbean killed four people. The command alleged the boat was involved in drug trafficking; that claim was not independently confirmed in the reports.\n\nIt was a separate strike from the one the previous day in the eastern Pacific, which left three survivors.",
+          "headline": "U.S. says Caribbean boat strike killed four",
+          "sources": [
+            {
+              "name": "Reuters via StreetInsider",
+              "url": "https://www.streetinsider.com/Reuters/US%2Bstrike%2Bon%2Balleged%2Bdrug%2Bboat%2Bin%2BCaribbean%2Bkills%2Bfour/27497838.html"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/9d7dab04c8464eff230a96249c904351"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "successfulBatches": 4,
+        "expectedBatches": 4,
+        "coveredThroughHour": 24,
+        "missingIntervals": []
+      },
+      "request": {
+        "fingerprint": "80a785a8ddb7c5904d0a42f75db9e5a52d5a1bc2e72ba38665ca78f40de35e02",
+        "claimId": "9caf75a6-c78e-41fc-bc2a-cf6322840956",
+        "status": "submitting",
+        "attempts": 1,
+        "startedAt": "2026-12-21T09:07:46.582Z",
+        "responseId": null
+      },
+      "result": null
+    }
   }
 }
