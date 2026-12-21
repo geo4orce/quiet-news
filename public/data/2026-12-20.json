@@ -4,8 +4,8 @@
   "expires_at": "2026-12-22T10:00:00.000Z",
   "stories": [
     {
-      "headline": "Snow cuts power across western Washington",
       "body": "Snow and ice left nearly 300,000 utility customers in western Washington without power Sunday evening, Axios reported. The Federal Aviation Administration temporarily halted arrivals at Seattle-Tacoma International Airport that afternoon because of the conditions.",
+      "headline": "Snow cuts power across western Washington",
       "sources": [
         {
           "name": "Axios Seattle",
@@ -14,34 +14,6 @@
         {
           "name": "KIRO 7",
           "url": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/"
-        }
-      ]
-    },
-    {
-      "headline": "Russian shelling kills four in Zaporizhzhia",
-      "body": "Ukraine's emergency service reported Sunday that Russian shelling in Zaporizhzhia had killed four people and wounded 65, including two children, over the previous 24 hours. President Volodymyr Zelenskyy said damage to a substation in the region left more than 40,000 families without electricity.",
-      "sources": [
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd"
-        },
-        {
-          "name": "Reuters via The Indian Express",
-          "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-tehran-widens-shipping-attacks-trump-netanyahu-hormuz-indian-oil-prices-today-11013192/lite/"
-        }
-      ]
-    },
-    {
-      "headline": "Rail service stops on the Kerch Bridge",
-      "body": "Russia's Transport Ministry said Sunday that trains would remain suspended on the bridge linking Russia and occupied Crimea pending a full safety inspection. The road section was already out of service after an earlier attack, so neither trains nor road vehicles could use the bridge.\n\nUkraine's military said an attack had damaged the rail section. The Associated Press could not independently verify that account.",
-      "sources": [
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd"
-        },
-        {
-          "name": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/New%2BUkrainian%2Bstrikes%2Bfully%2Bhalt%2Btransport%2Bacross%2BCrimean%2BBridge%2C%2BKyiv%2Bsays/27497884.html"
         }
       ]
     }
