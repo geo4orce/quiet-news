@@ -55,13 +55,97 @@
         "request": {
           "fingerprint": "6e97e38ebe7ffd7fdec06a6b6ab311aecf2f8782ba4fd6cae18d1724a860b0c7",
           "claimId": "87d910d1-8b8d-430d-9196-09d118152a91",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-21T11:07:36.569Z",
           "responseId": "resp_003d1a804e8bf2f8006b29087ccadc87d2b738e87053b2c3ff"
         },
-        "result": null,
-        "observedAt": "2026-12-21T11:07:36.484Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "French Foreign Minister Jean-Noël Barrot briefly entered Gaza at the Kerem Shalom crossing on Monday, accompanying seven trucks carrying tents supplied by France. French officials said the delivery was coordinated with the European Union and Ireland’s aid agency. Israel continued to restrict access to Gaza.",
+                "category": "Diplomacy and humanitarian aid",
+                "title": "French foreign minister accompanies aid trucks into Gaza",
+                "event_date": "2026-12-21",
+                "candidate_id": "barrot-kerem-shalom-aid-delivery",
+                "geography": "Kerem Shalom crossing, Gaza Strip and Israel",
+                "sources": [
+                  {
+                    "name": "Agence France-Presse via The Straits Times",
+                    "url": "https://www.straitstimes.com/world/middle-east/frances-jean-noel-barrot-enters-gaza-briefly-first-for-a-foreign-minister-since-war"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7"
+                  }
+                ]
+              },
+              {
+                "summary": "An Israeli strike in Gaza City’s Tuffah neighborhood on Monday morning killed three people, including a woman and a child, according to Shifa Hospital, as reported by the Associated Press. Alaraby TV also reported three deaths in the neighborhood.",
+                "category": "Armed conflict",
+                "title": "Hospital reports three killed in Gaza City’s Tuffah neighborhood",
+                "event_date": "2026-12-21",
+                "candidate_id": "gaza-city-tuffah-strike",
+                "geography": "Gaza City, Gaza Strip",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7"
+                  },
+                  {
+                    "name": "Alaraby TV",
+                    "url": "https://www.alaraby.com/news/%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%8A-%D8%AD%D9%8A-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%8A%D8%B1%D8%A7%D8%AA-%D9%88%D8%AD%D9%8A-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%AD"
+                  }
+                ]
+              },
+              {
+                "summary": "Outage Pro recorded about 423,000 electricity customers without power across Washington at 12:33 a.m. Eastern time on December 21, or 9:33 p.m. Pacific time on December 20. Puget Sound Energy accounted for about 282,000 of the outages in that snapshot. MyNorthwest had reported about 396,000 customers without power statewide at 8:30 p.m. Pacific, citing a different tracker.",
+                "category": "Weather and infrastructure",
+                "title": "Washington outage tracker records more than 420,000 customers without power",
+                "event_date": "2026-12-21",
+                "candidate_id": "washington-storm-outages-overnight-count",
+                "geography": "Washington, United States",
+                "sources": [
+                  {
+                    "name": "Outage Pro",
+                    "url": "https://outage-pro.com/outages/washington"
+                  },
+                  {
+                    "name": "MyNorthwest",
+                    "url": "https://mynorthwest.com/pacific-northwest-weather/power-washington/4314493"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-21"
+          },
+          "metadata": {
+            "responseId": "resp_003d1a804e8bf2f8006b29087ccadc87d2b738e87053b2c3ff",
+            "requestId": "req_6accc80dbbc3468084ee108697acc9ee",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1167,
+            "inputTokens": 48097,
+            "outputTokens": 2138,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-21",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 58831,
+            "attemptDurationMs": 58831,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-21T11:07:36.484Z",
+        "capturedAt": "2026-12-21T11:08:35.400Z"
       }
     ],
     "sift": null
