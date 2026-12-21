@@ -928,10 +928,10 @@
       "request": {
         "fingerprint": "80a785a8ddb7c5904d0a42f75db9e5a52d5a1bc2e72ba38665ca78f40de35e02",
         "claimId": "9caf75a6-c78e-41fc-bc2a-cf6322840956",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-21T09:07:46.582Z",
-        "responseId": null
+        "responseId": "resp_0a470a714d3ab195006b28ec66b43c87d286813a690677fd3c"
       },
       "result": null
     }
