@@ -369,13 +369,191 @@
         "request": {
           "fingerprint": "8b82a8500b7bf89df14ace04c2249d22ca14dd2dfeff6e730dae0f17929fafbd",
           "claimId": "7ee31eac-041d-49b6-8a17-3f32102bd185",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-21T23:07:41.168Z",
           "responseId": "resp_0e39224012e02763006b29b140a11c87d2910919487bec0fc4"
         },
-        "result": null,
-        "observedAt": "2026-12-21T23:07:41.098Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The U.N. Security Council adopted a resolution by acclamation on Monday recommending Catherine Pollard, the U.N. official who oversees its budget, as caretaker secretary-general from January 1 through February 28, 2027. The council had been unable to agree on a permanent successor to António Guterres. The recommendation still required General Assembly approval.",
+                "category": "International institutions",
+                "title": "UN Security Council recommends Catherine Pollard as caretaker secretary-general",
+                "event_date": "2026-12-21",
+                "candidate_id": "un-security-council-pollard-caretaker",
+                "geography": "United Nations headquarters, New York, United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/un-caretaker-secretary-general-catherine-pollard-guterres-fbb80c64c40c1ef6858bf903caf2fe25"
+                  },
+                  {
+                    "name": "Security Council Report",
+                    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.S. House voted 331–0 on Monday to pass the Export Controls Modernization Act, which would tighten controls on exports of advanced computer chips to countries of concern, including China. The Senate had already passed the measure. It went to President Donald Trump for approval and was not yet law.",
+                "category": "Trade and technology policy",
+                "title": "House passes bill to tighten advanced chip export controls",
+                "event_date": "2026-12-21",
+                "candidate_id": "house-passes-advanced-chip-export-controls",
+                "geography": "United States; China",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+                  },
+                  {
+                    "name": "Axios",
+                    "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.S. House passed a bill by voice vote on Monday that would bar federally regulated prediction markets from offering bets on deaths, assassinations, wars and other events that depend largely on a person's death. The Senate passed the measure unanimously in November. It still required presidential approval.",
+                "category": "Financial regulation",
+                "title": "Congress passes bill to bar prediction market bets on deaths and wars",
+                "event_date": "2026-12-21",
+                "candidate_id": "congress-prediction-market-death-bets-bill",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/prediction-markets-bets-war-assassination-congress-6aca06ef931f6f0e6226e7f50007e0e9"
+                  }
+                ]
+              },
+              {
+                "summary": "President Donald Trump announced Monday that two shares of SpaceX stock had been deposited in each of 9.2 million children's Trump Accounts. SpaceX said it contributed one Class A share per account and CEO Elon Musk matched the donation personally. The first distribution covered accounts claimed by December 17.",
+                "category": "Business and personal finance",
+                "title": "SpaceX and Elon Musk contribute shares to 9.2 million children's accounts",
+                "event_date": "2026-12-21",
+                "candidate_id": "spacex-musk-trump-accounts-share-distribution",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "SpaceX",
+                    "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
+                  },
+                  {
+                    "name": "Axios",
+                    "url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.S. State Department announced Monday that it revoked visas for nine people from Belize, Jamaica, Panama and Trinidad and Tobago, alleging they helped advance Chinese interests at the expense of U.S. interests. Fitzgerald Hinds, a former national security minister of Trinidad and Tobago, denied the bribery allegation against him at a news conference.",
+                "category": "Diplomacy and immigration",
+                "title": "US announces visa revocations for nine people from four countries",
+                "event_date": "2026-12-21",
+                "candidate_id": "us-visa-revocations-caribbean-central-america",
+                "geography": "United States; Belize; Jamaica; Panama; Trinidad and Tobago",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/us-latin-america-china-rubio-visa-revocations-d07918131159a310632bc87cfeb375f2"
+                  },
+                  {
+                    "name": "U.S. Embassy in Trinidad and Tobago",
+                    "url": "https://tt.usembassy.gov/visa-restrictions-for-trinidad-and-tobago-officials-acting-on-behalf-of-chinese-transnational-criminal-organizations/"
+                  }
+                ]
+              },
+              {
+                "summary": "Natig Javadli, a 55-year-old journalist with independent outlet Meydan TV, died Monday in pretrial detention in Baku, his lawyer and Azerbaijan's Justice Ministry said. The ministry cited acute cardiovascular failure as a preliminary finding and said an investigation and forensic examination would determine the cause. Reporters Without Borders said his lawyers had repeatedly raised concerns about chest pain and requested house arrest.",
+                "category": "Press freedom",
+                "title": "Azerbaijani journalist Natig Javadli dies in pretrial detention",
+                "event_date": "2026-12-21",
+                "candidate_id": "azerbaijan-journalist-natig-javadli-death",
+                "geography": "Baku, Azerbaijan",
+                "sources": [
+                  {
+                    "name": "APA",
+                    "url": "https://en.apa.az/media/azerbaijani-journalist-natig-javadli-dies-investigation-underway-updated-543454"
+                  },
+                  {
+                    "name": "Reporters Without Borders",
+                    "url": "https://rsf.org/en/azerbaijani-journalist-natig-javadli-dies-detention-rsf-calls-authorities-hold-those-responsible"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/azerbaijan-journalist-death-crackdown-prison-meydan-javadli-016a3a97c2aaabb11148af7432edd70f"
+                  }
+                ]
+              },
+              {
+                "summary": "About 350,000 customers remained without power across the Puget Sound area on Monday afternoon after Sunday's snowstorm, the Associated Press reported. MyNorthwest reported that nearly 270,000 Puget Sound Energy customers alone were without power Monday morning. The utility said restoration could take days in many areas because fallen trees, debris and blocked roads kept crews from reaching damaged equipment.",
+                "category": "Weather and infrastructure",
+                "title": "About 350,000 customers remain without power in Puget Sound area Monday afternoon",
+                "event_date": "2026-12-21",
+                "candidate_id": "washington-storm-outages-overnight-count",
+                "geography": "Puget Sound area, Washington, United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-885be61e6c0e074468f9e9383ce9c439"
+                  },
+                  {
+                    "name": "MyNorthwest",
+                    "url": "https://mynorthwest.com/local/power-pse-wa/4314628"
+                  }
+                ]
+              },
+              {
+                "summary": "Two Sudanese government officials told Reuters that more than 30 people were killed in a gold mine collapse in Kassala state. The Sudanese Mineral Resources Company said all trapped miners had been rescued. The Kassala collapse was reported Monday at the Al-Karkara mine. In a report naming a different mine, Al-Wahsh, two workers told AFP that 43 people died in a Monday collapse, and a medical source said 47 were injured. It was not clear whether the two reports referred to the same site.",
+                "category": "Mining and worker safety",
+                "title": "Officials report more than 30 killed in Kassala gold mine collapse",
+                "event_date": "2026-12-21",
+                "candidate_id": "eastern-sudan-gold-mine-collapse",
+                "geography": "Kassala state, Sudan",
+                "sources": [
+                  {
+                    "name": "Reuters via MarketScreener",
+                    "url": "https://au.marketscreener.com/news/more-than-30-gold-miners-killed-by-collapse-in-eastern-sudan-ce7850d3db8bf02c"
+                  },
+                  {
+                    "name": "Al Jazeera",
+                    "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people"
+                  },
+                  {
+                    "name": "Agence France-Presse via Ahram Online",
+                    "url": "https://english.ahram.org.eg/NewsContentP/2/586435/World/-dead-in-Sudan-gold-mine-collapse-Witnesses-to-AFP.aspx"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-21"
+          },
+          "metadata": {
+            "responseId": "resp_0e39224012e02763006b29b140a11c87d2910919487bec0fc4",
+            "requestId": "req_54f359508bf44f5285f9e2839f660528",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1219,
+            "inputTokens": 56646,
+            "outputTokens": 3455,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-21",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 73552,
+            "attemptDurationMs": 73552,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-21T23:07:41.098Z",
+        "capturedAt": "2026-12-21T23:08:54.721Z"
       }
     ],
     "sift": null
