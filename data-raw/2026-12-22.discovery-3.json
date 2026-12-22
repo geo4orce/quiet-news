@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-22",
+  "batch": 3,
+  "captured_at": "2026-12-22T23:08:49.526Z",
+  "coverage": {
+    "from_hour": 12,
+    "through_hour": 18
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "U.S. President Donald Trump and Israeli Prime Minister Gadi Eisenkot began their first in-person talks at Mar-a-Lago in Palm Beach, Florida. Eisenkot, who took office on December 10, said before the meeting that Iran would top the agenda. Gaza, Syria and Lebanon were also on the agenda. No agreement was reported at the start of the talks.",
+        "category": "Diplomacy",
+        "title": "Trump and Israeli Prime Minister Eisenkot begin their first in-person talks",
+        "event_date": "2026-12-22",
+        "candidate_id": "trump-eisenkot-first-meeting",
+        "geography": "United States, Israel",
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/world-news/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda-5099551"
+          },
+          {
+            "name": "Israeli Ministry of Foreign Affairs",
+            "url": "https://www.gov.il/en/pages/pm-eisenkot-departs-for-a-meeting-with-us-president-donald-trump-22-dec-2026"
+          }
+        ]
+      },
+      {
+        "summary": "The International Monetary Fund's executive board completed the second and third reviews of Ukraine's four-year lending program, approving about $1.6 billion in additional funding. The IMF said the decision brought total disbursements under the program to about $3.9 billion.",
+        "category": "Economy",
+        "title": "IMF approves about $1.6 billion in additional funding for Ukraine",
+        "event_date": "2026-12-22",
+        "candidate_id": "imf-ukraine-second-third-reviews",
+        "geography": "Ukraine",
+        "sources": [
+          {
+            "name": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/imf-approves-16-billion-ukraine-russian-attacks-strain-economy"
+          },
+          {
+            "name": "RBC-Ukraine",
+            "url": "https://newsukraine.rbc.ua/news/mf-allocates-nearly-1-6-billion-to-ukraine-1797970059.html"
+          }
+        ]
+      },
+      {
+        "summary": "The European Commission said it disbursed nearly €10 billion under the Ukraine Support Loan, including €8.37 billion for defense support and €1.45 billion in macro-financial assistance. The payment brought 2026 disbursements under the loan to more than €44.7 billion of the €45 billion planned for the year.",
+        "category": "International Finance",
+        "title": "European Commission disburses nearly €10 billion to Ukraine",
+        "event_date": "2026-12-22",
+        "candidate_id": "eu-ukraine-support-loan-december-disbursement",
+        "geography": "European Union, Ukraine",
+        "sources": [
+          {
+            "name": "European Commission",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en?prefLang=hu"
+          }
+        ]
+      },
+      {
+        "summary": "The Centers for Disease Control and Prevention released a framework for regaining U.S. measles elimination status. It calls for earlier detection, stronger outbreak response and expanded access to routine and catch-up vaccination, particularly where coverage is low. The CDC said a detailed action plan with milestones would follow in February.",
+        "category": "Public Health",
+        "title": "CDC publishes framework to regain U.S. measles elimination status",
+        "event_date": "2026-12-22",
+        "candidate_id": "cdc-measles-elimination-framework",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Centers for Disease Control and Prevention",
+            "url": "https://www.cdc.gov/media/releases/2026/cdc-releases-plan-to-regain-u-s-measles-elimination-status.html"
+          }
+        ]
+      },
+      {
+        "summary": "New York's health department reported 501 measles cases for 2026, an increase of 52 from the previous week's reported count. The department's data showed 56 measles-related hospitalizations for the year.",
+        "category": "Public Health",
+        "title": "New York reports 501 measles cases in 2026",
+        "event_date": "2026-12-22",
+        "candidate_id": "new-york-measles-cases-pass-500",
+        "geography": "New York, United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/New%2BYork%2Bmeasles%2Bcases%2Bsurpass%2B500%2Bamid%2Bgrowing%2Boutbreak/27506197.html"
+          }
+        ]
+      },
+      {
+        "summary": "The U.S. Court of Appeals for the District of Columbia Circuit set aside the Transportation Department's 2024 allocation of 10 takeoff and landing exemptions for five daily round trips at Reagan National Airport. The court found that Frontier Airlines qualified for consideration in the limited-incumbent category and Alaska Airlines did not. It returned the matter to the department for a new allocation without awarding any slots itself.",
+        "category": "Transportation",
+        "title": "Appeals court sets aside Reagan National Airport slot awards",
+        "event_date": "2026-12-22",
+        "candidate_id": "dc-circuit-reagan-national-slot-awards",
+        "geography": "Washington, D.C. area, United States",
+        "sources": [
+          {
+            "name": "U.S. Court of Appeals for the District of Columbia Circuit",
+            "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/25-1002-2209656.pdf"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/court-orders-us-to-reconsider-2024-washington-dc-flight-award-to-alaska-airlines-5100800"
+          }
+        ]
+      },
+      {
+        "summary": "Gilead said the U.S. Food and Drug Administration granted accelerated approval to Zenddmya, a single-infusion CAR T-cell therapy for adults with relapsed or refractory multiple myeloma after at least three prior lines of treatment that included specified drug classes. Continued approval may depend on a confirmatory trial verifying clinical benefit.",
+        "category": "Health Regulation",
+        "title": "FDA grants accelerated approval to a CAR T-cell therapy for multiple myeloma",
+        "event_date": "2026-12-22",
+        "candidate_id": "fda-zenddmya-multiple-myeloma-approval",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Gilead Sciences",
+            "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"
+          }
+        ]
+      },
+      {
+        "summary": "Brazilian prosecutors announced charges against four police officers over alleged body-camera violations during a 2025 operation in Rio de Janeiro that killed 122 people. Prosecutors alleged that the officers deliberately obstructed or removed their cameras, preventing parts of the operation from being recorded.",
+        "category": "Justice",
+        "title": "Rio prosecutors announce charges over body-camera violations in deadly 2025 raid",
+        "event_date": "2026-12-22",
+        "candidate_id": "rio-raid-body-camera-charges",
+        "geography": "Rio de Janeiro, Brazil",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Brazil%2Bprosecutors%2Bcharge%2Bfour%2Bpolice%2Bofficers%2Bover%2Bbody%2Bcamera%2Bviolations%2Bduring%2Bdeadly%2Braid/27506498.html"
+          }
+        ]
+      },
+      {
+        "summary": "President Donald Trump appointed Jarrod Agen as White House communications director, a White House official told Reuters. Agen was executive director of the National Energy Dominance Council and will replace Steven Cheung, who previously announced his departure.",
+        "category": "Government",
+        "title": "Trump names Jarrod Agen White House communications director",
+        "event_date": "2026-12-22",
+        "candidate_id": "white-house-communications-director-agen",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Trump%2Bappoints%2BJarrod%2BAgen%2Bas%2BWhite%2BHouse%2Bcommunications%2Bdirector/27507047.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-22"
+  },
+  "metadata": {
+    "responseId": "resp_0e0ab3cde1bc49f5006b2b02c046b487d2888549e476277b9c",
+    "requestId": "req_478958181cd64384871d066131dec628",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 1075,
+    "inputTokens": 57413,
+    "outputTokens": 3164,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-22",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 69395,
+    "attemptDurationMs": 69395,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 18
+  }
+}
