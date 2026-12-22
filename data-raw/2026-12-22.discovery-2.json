@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-22",
+  "batch": 2,
+  "captured_at": "2026-12-22T17:08:58.598Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The Conference Board reported that its U.S. consumer confidence index fell 10.2 points to 92.2 in December from 102.4 in November. Both the measure of current business and labor conditions and the measure of short-term expectations declined. The preliminary results are based on a survey conducted December 1–16.",
+        "category": "Economy",
+        "title": "U.S. consumer confidence fell to 92.2 in December",
+        "event_date": "2026-12-22",
+        "candidate_id": "us-december-consumer-confidence",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "The Conference Board",
+            "url": "https://www.conference-board.org/topics/consumer-confidence/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/e581fc0c4543d232c2475d5ab2a6a493"
+          }
+        ]
+      },
+      {
+        "summary": "Preliminary Mastercard SpendingPulse data showed that U.S. retail sales excluding gasoline and autos rose 5.7% from November 1 through December 20 compared with the same period a year earlier. The estimate covers in-store and online purchases across payment types and is not adjusted for inflation. Visa separately estimated 5.0% growth for the period.",
+        "category": "Economy",
+        "title": "Early estimates show U.S. holiday retail spending rose through December 20",
+        "event_date": "2026-12-22",
+        "candidate_id": "us-holiday-retail-spending-preliminary-december",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/company-news/us-holiday-retail-sales-rise-57-with-electronics-leading-gains-93CH-5100249"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/holiday-sales-inflation-92b5e74a89c5ac9f01c9c49f797cea67"
+          }
+        ]
+      },
+      {
+        "summary": "Ukrainian President Volodymyr Zelenskyy proposed Oleksii Havrysh, Ukraine’s ambassador to Norway, to lead its embassy in Washington. The U.S. ambassador post has been vacant since August, and the mission is currently led by a chargé d’affaires. Zelenskyy also proposed Andrii Yanevskyi, ambassador to Denmark, to lead the embassy in the United Kingdom. The announcements were proposals, not confirmation that either envoy had taken up the new post.",
+        "category": "Diplomacy",
+        "title": "Zelenskyy proposes new ambassadors to the United States and United Kingdom",
+        "event_date": "2026-12-22",
+        "candidate_id": "ukraine-proposes-us-uk-ambassadors",
+        "geography": "Ukraine, United States, United Kingdom",
+        "sources": [
+          {
+            "name": "The Kyiv Independent",
+            "url": "https://kyivindependent.com/zelensky-announces-new-us-envoy-after-months-of-uncertainty/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/ukraine-russia-war-fp-7-ballistic-missile-6780ecf6eed37dc81bbe8c2d88cee46b"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-22"
+  },
+  "metadata": {
+    "responseId": "resp_0d7783d31e912d2d006b2aae6e234087d29c00cc26760e9f73",
+    "requestId": "req_fb44e64591504a7f8bbece568f7cb010",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 1320,
+    "inputTokens": 51173,
+    "outputTokens": 2124,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-22",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 65111,
+    "attemptDurationMs": 65111,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
