@@ -69,13 +69,75 @@
         "request": {
           "fingerprint": "2dfd40e0c2136f4db19942519f1bc77c49de7b8f0a919172152dc89602b121f5",
           "claimId": "6c2253dd-0f68-4aac-bc2b-0eb53fd37740",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-22T11:07:45.118Z",
           "responseId": "resp_091b3d78e8dead21006b2a5a04e2d487d2b26d15ee01983eaf"
         },
-        "result": null,
-        "observedAt": "2026-12-22T11:07:45.048Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The Office for National Statistics revised its estimate of real GDP growth for July through September 2026 to 0.6% from 0.7%. The estimate for the previous quarter was unchanged at 0.5%.",
+                "category": "Economy",
+                "title": "UK revises third-quarter GDP growth down to 0.6%",
+                "event_date": "2026-12-22",
+                "candidate_id": "uk-third-quarter-gdp-revision",
+                "geography": "United Kingdom",
+                "sources": [
+                  {
+                    "name": "Office for National Statistics",
+                    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026"
+                  }
+                ]
+              },
+              {
+                "summary": "Australian cybersecurity officials said their assessment was that overseas criminal groups, rather than foreign governments, were behind most of the publicly reported cyberattacks in a recent wave affecting Australian businesses and institutions. Officials said the groups were seeking sensitive information for financial gain. The National Cabinet received briefings on the attacks and on coordination among federal, state and territory governments.",
+                "category": "Cybersecurity",
+                "title": "Australian officials attribute most recent cyberattacks to overseas criminal groups",
+                "event_date": "2026-12-22",
+                "candidate_id": "australia-cyberattack-attribution",
+                "geography": "Australia",
+                "sources": [
+                  {
+                    "name": "Prime Minister of Australia",
+                    "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/33311f8b8e126ef10139a608d335f9f8"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-22"
+          },
+          "metadata": {
+            "responseId": "resp_091b3d78e8dead21006b2a5a04e2d487d2b26d15ee01983eaf",
+            "requestId": "req_c08280c97c344a47aefc6baf9934c5d1",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1135,
+            "inputTokens": 54180,
+            "outputTokens": 1584,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-22",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 53143,
+            "attemptDurationMs": 53143,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-22T11:07:45.048Z",
+        "capturedAt": "2026-12-22T11:08:38.261Z"
       }
     ],
     "sift": null
