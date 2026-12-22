@@ -577,13 +577,277 @@
         "request": {
           "fingerprint": "285ccec2d125c56c1868c770fb55b50d75c9ffc1cb5d1c9bc82aa370ced6857b",
           "claimId": "f4a5e05f-e7ae-419b-aa1f-e8667267c10f",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-22T08:07:58.612Z",
           "responseId": "resp_05f0630bac3c44f2006b2a2fe34b5487d2af2bd193f6079f6f"
         },
-        "result": null,
-        "observedAt": "2026-12-22T08:07:58.508Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "The International Monetary Fund’s executive board approved a three-year Extended Credit Facility for Senegal on December 21, making $365.6 million available for immediate disbursement. The program totals 1.5371 billion in special drawing rights, worth about $2 billion at the time of approval. The board also granted waivers related to earlier misreporting of debt and fiscal data, meaning Senegal would not have to repay the affected disbursements ahead of schedule.",
+                "category": "International finance",
+                "title": "IMF approves three-year lending program for Senegal",
+                "event_date": "2026-12-21",
+                "candidate_id": "imf-senegal-lending-program-approval",
+                "geography": "Senegal; Washington, D.C., United States",
+                "sources": [
+                  {
+                    "name": "Reuters via WTAQ",
+                    "url": "https://wtaq.com/2026/12/21/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting/"
+                  },
+                  {
+                    "name": "SocialNetLink",
+                    "url": "https://www.socialnetlink.org/2026/12/22/imf-senegal-programme-approved-sdr-275-million/"
+                  }
+                ]
+              },
+              {
+                "summary": "The General Services Administration told The Washington Post it agreed on December 21 to sell the federally owned complex that houses the American Red Cross headquarters to President Donald Trump’s library foundation for $25 million. The transaction had not closed. The agency said the agreement preserves the site’s statutory designation as the Red Cross headquarters. Red Cross President Cliff Holtz disputed that the property could legally be sold and said the organization was arranging meetings with the agency and the White House.",
+                "category": "Federal property",
+                "title": "US agency agrees to sell Red Cross headquarters complex to Trump library foundation",
+                "event_date": "2026-12-21",
+                "candidate_id": "red-cross-headquarters-library-foundation-sale-agreement",
+                "geography": "Washington, D.C., United States",
+                "sources": [
+                  {
+                    "name": "The Washington Post",
+                    "url": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645"
+                  }
+                ]
+              },
+              {
+                "summary": "A Ninth Circuit panel dismissed as moot the Justice Department’s appeal in a civil case that sought to block certification of Democrat Mary Peltola’s U.S. Senate victory in Alaska. The panel declined to vacate the lower court’s dismissal and denied a request to initiate sanctions proceedings. The lawsuit concerned the presence on the ballot of a second candidate named Dan Sullivan, the same name as the Republican incumbent.",
+                "category": "Elections and courts",
+                "title": "Appeals court dismisses Justice Department challenge to Alaska Senate certification",
+                "event_date": "2026-12-21",
+                "candidate_id": "ninth-circuit-alaska-senate-certification-appeal",
+                "geography": "Alaska, United States",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/alaska-senate-peltola-sullivan-lawsuit-certification-852dbef17a2251a3d5ecc9dc0ee06f36"
+                  },
+                  {
+                    "name": "Bloomberg Law",
+                    "url": "https://news.bloomberglaw.com/litigation/justice-department-avoids-sanctions-on-alaska-senate-lawsuit"
+                  },
+                  {
+                    "name": "Washington Examiner",
+                    "url": "https://www.washingtonexaminer.com/news/justice/4842225/alaska-senate-dan-sullivan-election-doj-appeal/"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.S. Department of Energy announced that seven oil refineries would receive a combined $26 million in Defense Production Act funding to expand fuel output. The recipients included facilities operated by Delek and PBF. The announcement did not mean the additional capacity was already online.",
+                "category": "Energy policy",
+                "title": "US Energy Department announces $26 million for seven refineries",
+                "event_date": "2026-12-21",
+                "candidate_id": "energy-department-refinery-capacity-awards",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://www.streetinsider.com/Reuters/Delek%2C%2BPBF%2Brefineries%2Bget%2B%2426%2Bmillion%2Bin%2BUS%2BDefense%2BProduction%2BAct%2Bfunds%2Bto%2Bexpand%2Bfuel%2Boutput/27503222.html"
+                  }
+                ]
+              },
+              {
+                "summary": "U.S. District Judge Deborah Boardman ruled that new federal priorities for Title X family planning grants conflicted with federal law. The Maryland court barred the Department of Health and Human Services from using or imposing the invalidated priorities in the 2027 grant cycle. Twenty-three states challenged the conditions.",
+                "category": "Health policy and courts",
+                "title": "Federal court blocks new conditions on Title X family planning grants",
+                "event_date": "2026-12-21",
+                "candidate_id": "maryland-court-title-x-grant-conditions",
+                "geography": "Maryland, United States",
+                "sources": [
+                  {
+                    "name": "U.S. District Court for the District of Maryland, via the New York Attorney General",
+                    "url": "https://ag.ny.gov/sites/default/files/decisions/new-york-et-al-v-u.s-department-of-health-human-services-et-al-memorandum-opinion-2026.pdf"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/US%2Bjudge%2Bblocks%2BTrump%2Befforts%2Bto%2Brestrict%2Bfamily%2Bplanning%2Bfunding/27503026.html"
+                  }
+                ]
+              },
+              {
+                "summary": "President Donald Trump signed a proclamation setting a 100% tariff on covered anthracite coal imports under Section 232 of the Trade Expansion Act. The proclamation cites a Commerce Department national security investigation. The new duty was set to apply to covered imports entered for consumption from January 11, 2027, subject to the proclamation’s exceptions.",
+                "category": "Trade policy",
+                "title": "Trump signs proclamation setting 100% tariff on covered anthracite coal imports",
+                "event_date": "2026-12-21",
+                "candidate_id": "us-anthracite-coal-tariff-proclamation",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "The White House",
+                    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/"
+                  }
+                ]
+              },
+              {
+                "summary": "Erie Indemnity disclosed in a December 21 SEC filing that it believed an unauthorized party had accessed and taken data from its network. The data may include private or confidential information related to Erie Insurance Exchange and its subsidiaries’ policies and claims. The company said it had engaged outside experts and law enforcement and had not yet determined the full scope or impact. The filing date was the date of disclosure, not an established date of intrusion.",
+                "category": "Data privacy",
+                "title": "Erie Indemnity discloses suspected theft of insurance data",
+                "event_date": "2026-12-21",
+                "candidate_id": "erie-indemnity-data-incident-disclosure",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "Erie Indemnity SEC filing",
+                    "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm"
+                  }
+                ]
+              },
+              {
+                "summary": "Interior Secretary Doug Burgum issued two orders directing organizational changes at the Bureau of Land Management, the Office of Surface Mining Reclamation and Enforcement, the National Park Service and the U.S. Fish and Wildlife Service. The land management order directs changes to field oversight and consolidation of headquarters functions. The orders set out changes to be implemented; they did not establish that all changes had already been made.",
+                "category": "Public lands and federal administration",
+                "title": "Interior Department orders reorganization of four agencies",
+                "event_date": "2026-12-21",
+                "candidate_id": "interior-department-bureau-reorganization-orders",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "U.S. Department of the Interior, Secretarial Order 3458",
+                    "url": "https://www.doi.gov/sites/default/files/document_secretarys_orders/so_blm-osmre_508_final-signed_0.pdf"
+                  },
+                  {
+                    "name": "U.S. Department of the Interior, Secretarial Order 3459",
+                    "url": "https://www.doi.gov/document-library/secretary-order/so-3459-organizational-changes-within-national-park-service-and-us"
+                  }
+                ]
+              },
+              {
+                "summary": "Judge Tarek Bitar unsealed the indictment in the 2020 Beirut port explosion investigation on December 21. Lebanese officials told the Associated Press that nine former military and security officials were arrested. Bitar also issued warrants for former Prime Minister Hassan Diab and three former ministers, and referred former President Michel Aoun’s case to parliament for consideration.",
+                "category": "Courts and accountability",
+                "title": "Lebanon unseals Beirut port blast indictment and arrests nine former officials",
+                "event_date": "2026-12-21",
+                "candidate_id": "beirut-port-blast-indictment-arrests",
+                "geography": "Beirut, Lebanon",
+                "sources": [
+                  {
+                    "name": "Associated Press via the Los Angeles Times",
+                    "url": "https://www.latimes.com/world-nation/story/2026-12-21/lebanon-arrests-9-former-security-officials-as-indictment-is-unsealed-in-2020-beirut-port-blast"
+                  },
+                  {
+                    "name": "LBCI",
+                    "url": "https://v7cdn.lbcgroup.tv/news/news-bulletin-reports/973729/a-new-chapter-in-beirut-port-blast-case-arrest-warrants-issued-as-case/en"
+                  }
+                ]
+              },
+              {
+                "summary": "Libya’s eastern-based House of Representatives approved Saddam Haftar as commander of the Libyan National Army on December 21, replacing his father, Khalifa Haftar, the chamber’s spokesperson said. The force controls much of eastern and southern Libya. The appointment did not change the leadership of the internationally recognized government in Tripoli.",
+                "category": "Governance",
+                "title": "Eastern Libyan lawmakers appoint Saddam Haftar to succeed his father as military chief",
+                "event_date": "2026-12-21",
+                "candidate_id": "eastern-libya-saddam-haftar-appointment",
+                "geography": "Benghazi, Libya",
+                "sources": [
+                  {
+                    "name": "Reuters via Investing.com",
+                    "url": "https://www.investing.com/news/commodities-news/saddam-haftar-to-take-over-from-his-father-as-libyas-eastern-military-chief-lawmakers-and-local-media-say-5098562"
+                  },
+                  {
+                    "name": "Associated Press via The Washington Post",
+                    "url": "https://www.washingtonpost.com/world/2026/12/21/libya-khalifa-hifter-saddam-benghazi-parliament/10317b94-fd5e-11f1-80de-af242cb53285_story.html"
+                  }
+                ]
+              },
+              {
+                "summary": "The World Food Programme, UNICEF and the Food and Agriculture Organization warned on December 21 that famine was projected in Nyirol, Uror and Akobo West in Jonglei State by the end of March 2027. The agencies called for funding and unhindered humanitarian access. The Integrated Food Security Phase Classification estimated that nearly 7.3 million people nationwide would face crisis levels of acute food insecurity or worse between December and March.",
+                "category": "Humanitarian aid and food security",
+                "title": "UN agencies warn of projected famine in three areas of South Sudan",
+                "event_date": "2026-12-21",
+                "candidate_id": "south-sudan-jonglei-un-famine-warning",
+                "geography": "Jonglei State, South Sudan",
+                "sources": [
+                  {
+                    "name": "World Food Programme",
+                    "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
+                  },
+                  {
+                    "name": "Integrated Food Security Phase Classification",
+                    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/"
+                  }
+                ]
+              },
+              {
+                "summary": "The Sudanese Mineral Resources Company reported on December 21 that 35 miners had died and nine were injured after a shaft collapsed at the Karkara gold mine in Kassala state. It said all trapped miners had been rescued and sent a team to investigate. Sudan Tribune dated the collapse to Monday; local sources told Ultra Sudan it occurred on Saturday, December 19. AFP separately reported that workers at a mine it named Al-Wahsh put the death toll from a Monday collapse at 43. It remains unclear whether the reports describe the same site.",
+                "category": "Mining and worker safety",
+                "title": "Sudanese mining agency reports 35 deaths in Kassala mine collapse",
+                "event_date": "2026-12-21",
+                "candidate_id": "eastern-sudan-gold-mine-collapse",
+                "geography": "Kassala state, Sudan",
+                "sources": [
+                  {
+                    "name": "Sudan Tribune",
+                    "url": "https://sudantribune.com/article/322603"
+                  },
+                  {
+                    "name": "Radio Dabanga",
+                    "url": "https://www.dabangasudan.org/en/all-news/article/sudan-35-miners-killed-in-kassala-shaft-collapse"
+                  },
+                  {
+                    "name": "Ultra Sudan",
+                    "url": "https://ultrasudan.ultrasawt.com/%D9%88%D9%81%D8%A7%D8%A9-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%91%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D9%85%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D9%83%D8%B1%D9%83%D8%A7%D8%B1%D8%A9-%D8%A8%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D9%83%D8%B3%D9%84%D8%A7/%D8%B9%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D9%85%D8%B6%D9%88%D9%8A/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1"
+                  },
+                  {
+                    "name": "Agence France-Presse via Arab News",
+                    "url": "https://arabnews-pk.maestronewsroom.com/middle-east/43-dead-in-sudan-goldmine-collapse-witnesses-to-afp-3010668"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.N. Security Council adopted Resolution 2846 by acclamation on December 21, recommending that the General Assembly appoint Catherine Pollard as caretaker secretary-general from January 1 through February 28, 2027. The council had not agreed on a permanent successor to António Guterres. The resolution says Pollard cannot be considered for the permanent post. The caretaker appointment still required General Assembly approval.",
+                "category": "International institutions",
+                "title": "UN Security Council recommends Catherine Pollard as caretaker secretary-general",
+                "event_date": "2026-12-21",
+                "candidate_id": "un-security-council-pollard-caretaker",
+                "geography": "United Nations headquarters, New York, United States",
+                "sources": [
+                  {
+                    "name": "President of the U.N. General Assembly",
+                    "url": "https://www.un.org/pga/wp-content/uploads/sites/111/2026/12/PGA81-Letter-Caretaker-Secretary-General-21-December-2026.pdf"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/un-caretaker-secretary-general-catherine-pollard-guterres-fbb80c64c40c1ef6858bf903caf2fe25"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-21"
+          },
+          "metadata": {
+            "responseId": "resp_05f0630bac3c44f2006b2a2fe34b5487d2af2bd193f6079f6f",
+            "requestId": "req_0eb5de1eb1bf4eb9a26112211a127a63",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1880,
+            "inputTokens": 91119,
+            "outputTokens": 5773,
+            "webSearchCalls": 11,
+            "stage": "discovery",
+            "targetDate": "2026-12-21",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 127175,
+            "attemptDurationMs": 127175,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-22T08:07:58.508Z",
+        "capturedAt": "2026-12-22T08:10:05.789Z"
       }
     ],
     "sift": null
