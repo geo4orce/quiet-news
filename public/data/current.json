@@ -1,19 +1,61 @@
 {
-  "edition_date": "2026-12-20",
-  "published_at": "2026-12-21T09:08:23.301Z",
-  "expires_at": "2026-12-22T10:00:00.000Z",
+  "edition_date": "2026-12-21",
+  "published_at": "2026-12-22T09:08:33.754Z",
+  "expires_at": "2026-12-23T10:00:00.000Z",
   "stories": [
     {
-      "body": "Snow and ice left nearly 300,000 utility customers in western Washington without power Sunday evening, Axios reported. The Federal Aviation Administration temporarily halted arrivals at Seattle-Tacoma International Airport that afternoon because of the conditions.",
-      "headline": "Snow cuts power across western Washington",
+      "headline": "UN projects famine in parts of South Sudan",
+      "body": "Three UN agencies said Monday that famine was projected by the end of March in Nyirol, Uror and Akobo West, all in South Sudan’s Jonglei State. That is a projection, not a finding that famine has already begun there.\n\nA food security assessment estimated that nearly 7.3 million people across South Sudan would face crisis levels of acute food insecurity or worse between December and March. The agencies called for more funding and for aid workers to be able to reach people without restrictions.",
       "sources": [
         {
-          "name": "Axios Seattle",
-          "url": "https://www.axios.com/local/seattle/2026/12/21/western-washington-snow-storm-christmas-week-2026"
+          "name": "World Food Programme",
+          "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
         },
         {
-          "name": "KIRO 7",
-          "url": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/"
+          "name": "Integrated Food Security Phase Classification",
+          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/"
+        }
+      ]
+    },
+    {
+      "headline": "Court blocks new family planning grant rules",
+      "body": "A federal judge in Maryland ruled Monday that new priorities for awarding Title X family planning grants conflicted with federal law. The ruling bars the Department of Health and Human Services from using those priorities to decide who receives grants in the 2027 funding cycle. Twenty-three states challenged the conditions.",
+      "sources": [
+        {
+          "name": "U.S. District Court for the District of Maryland, via the New York Attorney General",
+          "url": "https://ag.ny.gov/sites/default/files/decisions/new-york-et-al-v-u.s-department-of-health-human-services-et-al-memorandum-opinion-2026.pdf"
+        },
+        {
+          "name": "Reuters via StreetInsider",
+          "url": "https://new.streetinsider.com/Reuters/US%2Bjudge%2Bblocks%2BTrump%2Befforts%2Bto%2Brestrict%2Bfamily%2Bplanning%2Bfunding/27503026.html"
+        }
+      ]
+    },
+    {
+      "headline": "IMF approves $2 billion loan program for Senegal",
+      "body": "The International Monetary Fund approved a three-year lending program worth about $2 billion for Senegal on Monday, making $365.6 million available immediately.\n\nThe IMF also granted waivers for earlier misreporting of debt and fiscal data. Senegal will not have to repay the affected disbursements ahead of schedule.",
+      "sources": [
+        {
+          "name": "Reuters via WTAQ",
+          "url": "https://wtaq.com/2026/12/21/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting/"
+        },
+        {
+          "name": "SocialNetLink",
+          "url": "https://www.socialnetlink.org/2026/12/22/imf-senegal-programme-approved-sdr-275-million/"
+        }
+      ]
+    },
+    {
+      "headline": "9.2 million children receive SpaceX shares",
+      "body": "Two shares of SpaceX stock were deposited into each of 9.2 million children’s Trump Accounts, President Donald Trump said Monday. SpaceX said it contributed one Class A share per account and CEO Elon Musk personally matched the donation with a second share. The first distribution covered accounts claimed by December 17.",
+      "sources": [
+        {
+          "name": "SpaceX",
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
         }
       ]
     }
