@@ -878,12 +878,188 @@
       "request": {
         "fingerprint": "4a3b9808f5c6d6b101225390f9939dc66d33b28efabef3d0d5910851d5a02a1d",
         "claimId": "386bb812-316c-4ccd-b7cf-a1faa108e760",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-22T09:07:48.262Z",
         "responseId": "resp_0d4a08fc85ecb471006b2a3de834c487d2a743d0b4644d2b61"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "azerbaijan-journalist-natig-javadli-death",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "barrot-kerem-shalom-aid-delivery",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "beirut-port-blast-indictment-arrests",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "congress-prediction-market-death-bets-bill",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "dupont-nelipak-acquisition-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eastern-libya-saddam-haftar-appointment",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "eastern-sudan-gold-mine-collapse",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "eisenkot-gaza-talks-board-of-peace-egypt",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "energy-department-refinery-capacity-awards",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "erie-indemnity-data-incident-disclosure",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "gaza-city-tuffah-strike",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "hhs-stay-at-home-child-care-proposal",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "house-passes-advanced-chip-export-controls",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "ig-metall-volkswagen-warning-strike-vote",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "interior-department-bureau-reorganization-orders",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "kerch-bridge-commuter-rail-resumes",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "ninth-circuit-alaska-senate-certification-appeal",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "red-cross-headquarters-library-foundation-sale-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "un-security-council-pollard-caretaker",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-anthracite-coal-tariff-proclamation",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "us-visa-revocations-caribbean-central-america",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "washington-storm-outages-overnight-count",
+              "code": "prior_day_repetition"
+            }
+          ],
+          "stories": [
+            {
+              "body": "Three UN agencies said Monday that famine was projected by the end of March in Nyirol, Uror and Akobo West, all in South Sudan’s Jonglei State. That is a projection, not a finding that famine has already begun there.\n\nA food security assessment estimated that nearly 7.3 million people across South Sudan would face crisis levels of acute food insecurity or worse between December and March. The agencies called for more funding and for aid workers to be able to reach people without restrictions.",
+              "candidate_id": "south-sudan-jonglei-un-famine-warning",
+              "headline": "UN projects famine in parts of South Sudan",
+              "sources": [
+                {
+                  "name": "World Food Programme",
+                  "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
+                },
+                {
+                  "name": "Integrated Food Security Phase Classification",
+                  "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/"
+                }
+              ]
+            },
+            {
+              "body": "A federal judge in Maryland ruled Monday that new priorities for awarding Title X family planning grants conflicted with federal law. The ruling bars the Department of Health and Human Services from using those priorities to decide who receives grants in the 2027 funding cycle. Twenty-three states challenged the conditions.",
+              "candidate_id": "maryland-court-title-x-grant-conditions",
+              "headline": "Court blocks new family planning grant rules",
+              "sources": [
+                {
+                  "name": "U.S. District Court for the District of Maryland, via the New York Attorney General",
+                  "url": "https://ag.ny.gov/sites/default/files/decisions/new-york-et-al-v-u.s-department-of-health-human-services-et-al-memorandum-opinion-2026.pdf"
+                },
+                {
+                  "name": "Reuters via StreetInsider",
+                  "url": "https://new.streetinsider.com/Reuters/US%2Bjudge%2Bblocks%2BTrump%2Befforts%2Bto%2Brestrict%2Bfamily%2Bplanning%2Bfunding/27503026.html"
+                }
+              ]
+            },
+            {
+              "body": "The International Monetary Fund approved a three-year lending program worth about $2 billion for Senegal on Monday, making $365.6 million available immediately.\n\nThe IMF also granted waivers for earlier misreporting of debt and fiscal data. Senegal will not have to repay the affected disbursements ahead of schedule.",
+              "candidate_id": "imf-senegal-lending-program-approval",
+              "headline": "IMF approves $2 billion loan program for Senegal",
+              "sources": [
+                {
+                  "name": "Reuters via WTAQ",
+                  "url": "https://wtaq.com/2026/12/21/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting/"
+                },
+                {
+                  "name": "SocialNetLink",
+                  "url": "https://www.socialnetlink.org/2026/12/22/imf-senegal-programme-approved-sdr-275-million/"
+                }
+              ]
+            },
+            {
+              "body": "Two shares of SpaceX stock were deposited into each of 9.2 million children’s Trump Accounts, President Donald Trump said Monday. SpaceX said it contributed one Class A share per account and CEO Elon Musk personally matched the donation with a second share. The first distribution covered accounts claimed by December 17.",
+              "candidate_id": "spacex-musk-trump-accounts-share-distribution",
+              "headline": "9.2 million children receive SpaceX shares",
+              "sources": [
+                {
+                  "name": "SpaceX",
+                  "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
+                },
+                {
+                  "name": "Axios",
+                  "url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_0d4a08fc85ecb471006b2a3de834c487d2a743d0b4644d2b61",
+          "requestId": "req_8ae532c44bbc459bb738d46dbb9b9568",
+          "responseModel": "gpt-6.2-sol",
+          "reasoningTokens": 1343,
+          "inputTokens": 7312,
+          "outputTokens": 2974,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-21",
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 43195,
+          "attemptDurationMs": 43195,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v8"
+        }
+      }
     }
   }
 }
