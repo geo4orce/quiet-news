@@ -878,10 +878,10 @@
       "request": {
         "fingerprint": "4a3b9808f5c6d6b101225390f9939dc66d33b28efabef3d0d5910851d5a02a1d",
         "claimId": "386bb812-316c-4ccd-b7cf-a1faa108e760",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-22T09:07:48.262Z",
-        "responseId": null
+        "responseId": "resp_0d4a08fc85ecb471006b2a3de834c487d2a743d0b4644d2b61"
       },
       "result": null
     }
