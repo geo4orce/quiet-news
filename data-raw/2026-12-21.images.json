@@ -3,11 +3,12 @@
   "edition_date": "2026-12-21",
   "attempts": {
     "435043d70eec2571900c3e69e466f7a2cd168e6dbfeb280a66c0b3b62ccfecd7": {
-      "status": "claimed",
+      "status": "completed",
       "claimed_at": "2026-12-22T09:08:36.666Z",
       "model": "gpt-image-2.6-sunburst",
       "quality": "medium",
-      "prompt_version": "quiet-illustration-v1"
+      "prompt_version": "quiet-illustration-v1",
+      "completed_at": "2026-12-22T09:09:00.033Z"
     }
   }
 }
