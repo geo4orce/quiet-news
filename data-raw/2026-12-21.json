@@ -850,6 +850,40 @@
         "capturedAt": "2026-12-22T08:10:05.789Z"
       }
     ],
-    "sift": null
+    "sift": {
+      "inputFingerprint": "7748e92ea101487b3274230ad96f836f5d2a525bc0482333c088caa229213532",
+      "priorStories": [
+        {
+          "body": "Snow and ice left nearly 300,000 utility customers in western Washington without power Sunday evening, Axios reported. The Federal Aviation Administration temporarily halted arrivals at Seattle-Tacoma International Airport that afternoon because of the conditions.",
+          "headline": "Snow cuts power across western Washington",
+          "sources": [
+            {
+              "name": "Axios Seattle",
+              "url": "https://www.axios.com/local/seattle/2026/12/21/western-washington-snow-storm-christmas-week-2026"
+            },
+            {
+              "name": "KIRO 7",
+              "url": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "successfulBatches": 4,
+        "expectedBatches": 4,
+        "coveredThroughHour": 24,
+        "missingIntervals": []
+      },
+      "request": {
+        "fingerprint": "4a3b9808f5c6d6b101225390f9939dc66d33b28efabef3d0d5910851d5a02a1d",
+        "claimId": "386bb812-316c-4ccd-b7cf-a1faa108e760",
+        "status": "submitting",
+        "attempts": 1,
+        "startedAt": "2026-12-22T09:07:48.262Z",
+        "responseId": null
+      },
+      "result": null
+    }
   }
 }
