@@ -577,10 +577,10 @@
         "request": {
           "fingerprint": "285ccec2d125c56c1868c770fb55b50d75c9ffc1cb5d1c9bc82aa370ced6857b",
           "claimId": "f4a5e05f-e7ae-419b-aa1f-e8667267c10f",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-22T08:07:58.612Z",
-          "responseId": null
+          "responseId": "resp_05f0630bac3c44f2006b2a2fe34b5487d2af2bd193f6079f6f"
         },
         "result": null,
         "observedAt": "2026-12-22T08:07:58.508Z"
