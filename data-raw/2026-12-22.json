@@ -203,10 +203,10 @@
         "request": {
           "fingerprint": "bce94a1b37165309a97402a6220c8f28f98fa112f8738917f9c693aa42417f9b",
           "claimId": "8532383b-afe7-4d90-a665-e1d3ad83c299",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-22T17:07:53.487Z",
-          "responseId": null
+          "responseId": "resp_0d7783d31e912d2d006b2aae6e234087d29c00cc26760e9f73"
         },
         "result": null,
         "observedAt": "2026-12-22T17:07:53.398Z"
