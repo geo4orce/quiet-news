@@ -1,61 +1,57 @@
 {
-  "edition_date": "2026-12-21",
-  "published_at": "2026-12-22T09:08:33.754Z",
-  "expires_at": "2026-12-23T10:00:00.000Z",
+  "edition_date": "2026-12-22",
+  "published_at": "2026-12-23T09:08:33.442Z",
+  "expires_at": "2026-12-24T10:00:00.000Z",
   "stories": [
     {
-      "headline": "UN projects famine in parts of South Sudan",
-      "body": "Three UN agencies said Monday that famine was projected by the end of March in Nyirol, Uror and Akobo West, all in South Sudan’s Jonglei State. That is a projection, not a finding that famine has already begun there.\n\nA food security assessment estimated that nearly 7.3 million people across South Sudan would face crisis levels of acute food insecurity or worse between December and March. The agencies called for more funding and for aid workers to be able to reach people without restrictions.",
+      "headline": "EU sends Ukraine nearly €10 billion",
+      "body": "The European Commission said it paid out €8.37 billion for Ukraine’s defense and €1.45 billion in broader financial assistance on Tuesday. The payment brought this year’s disbursements under the EU’s Ukraine Support Loan to more than €44.7 billion of the €45 billion planned for 2026.",
       "sources": [
         {
-          "name": "World Food Programme",
-          "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
-        },
-        {
-          "name": "Integrated Food Security Phase Classification",
-          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/"
+          "name": "European Commission",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en?prefLang=hu"
         }
       ]
     },
     {
-      "headline": "Court blocks new family planning grant rules",
-      "body": "A federal judge in Maryland ruled Monday that new priorities for awarding Title X family planning grants conflicted with federal law. The ruling bars the Department of Health and Human Services from using those priorities to decide who receives grants in the 2027 funding cycle. Twenty-three states challenged the conditions.",
-      "sources": [
-        {
-          "name": "U.S. District Court for the District of Maryland, via the New York Attorney General",
-          "url": "https://ag.ny.gov/sites/default/files/decisions/new-york-et-al-v-u.s-department-of-health-human-services-et-al-memorandum-opinion-2026.pdf"
-        },
-        {
-          "name": "Reuters via StreetInsider",
-          "url": "https://new.streetinsider.com/Reuters/US%2Bjudge%2Bblocks%2BTrump%2Befforts%2Bto%2Brestrict%2Bfamily%2Bplanning%2Bfunding/27503026.html"
-        }
-      ]
-    },
-    {
-      "headline": "IMF approves $2 billion loan program for Senegal",
-      "body": "The International Monetary Fund approved a three-year lending program worth about $2 billion for Senegal on Monday, making $365.6 million available immediately.\n\nThe IMF also granted waivers for earlier misreporting of debt and fiscal data. Senegal will not have to repay the affected disbursements ahead of schedule.",
-      "sources": [
-        {
-          "name": "Reuters via WTAQ",
-          "url": "https://wtaq.com/2026/12/21/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting/"
-        },
-        {
-          "name": "SocialNetLink",
-          "url": "https://www.socialnetlink.org/2026/12/22/imf-senegal-programme-approved-sdr-275-million/"
-        }
-      ]
-    },
-    {
-      "headline": "9.2 million children receive SpaceX shares",
-      "body": "Two shares of SpaceX stock were deposited into each of 9.2 million children’s Trump Accounts, President Donald Trump said Monday. SpaceX said it contributed one Class A share per account and CEO Elon Musk personally matched the donation with a second share. The first distribution covered accounts claimed by December 17.",
+      "headline": "SpaceX recovers both Starship stages for first time",
+      "body": "SpaceX caught Starship’s upper stage at its Starbase launch site in Texas on Tuesday after the spacecraft returned from orbit. The Super Heavy booster had been caught at the same site shortly after liftoff on Monday. It was the first time SpaceX recovered both stages from a single Starship flight.",
       "sources": [
         {
           "name": "SpaceX",
-          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
+          "url": "https://www.spacex.com/launches/starship-flight-16/"
         },
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d"
+        }
+      ]
+    },
+    {
+      "headline": "Iowa closes stretches of I-80 and I-35",
+      "body": "Iowa transportation officials shut down I-80 between the Council Bluffs and West Des Moines areas and I-35 between Ames and the Minnesota state line on Tuesday night ahead of expected blizzard conditions. Officials advised travelers not to use parallel state or local roads as detours.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-7e24e5f5c2de77f16d7f3a91ca08c9a8"
+        },
+        {
+          "name": "KCCI",
+          "url": "https://www.kcci.com/article/iowa-dot-closes-i-35-i-80-ahead-of-blizzard/74775856"
+        }
+      ]
+    },
+    {
+      "headline": "Actor and director Clint Eastwood dies at 96",
+      "body": "Clint Eastwood died at his ranch in Carmel, California, a family spokesperson said. He starred in *Dirty Harry* and won Academy Awards for directing *Unforgiven* and *Million Dollar Baby*.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/clint-eastwood-died-71c7109f48464406a64c1347ecdfbb63"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/local/obituaries/2026/12/22/clint-eastwood-died/76fba278-fe7b-11f1-80de-af242cb53285_story.html"
         }
       ]
     }
