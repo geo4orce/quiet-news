@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-23",
+  "batch": 1,
+  "captured_at": "2026-12-23T11:08:48.035Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Both chambers of the Philippine Congress confirmed Senator Vicente “Tito” Sotto III as vice president. President Ferdinand Marcos Jr. nominated Sotto after an impeachment court removed Sara Duterte from office on December 17. Sotto said he would take his oath on December 24.",
+        "category": "Government",
+        "title": "Philippine Congress confirms Vicente Sotto as vice president",
+        "event_date": "2026-12-23",
+        "candidate_id": "philippines-sotto-vice-president-confirmation",
+        "geography": "Philippines",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/da28c4cb3c5ddf58817cbd51cd6d2111"
+          },
+          {
+            "name": "GMA News",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/1013502/house-confirms-tito-sotto-s-nomination-as-vice-president/story/"
+          }
+        ]
+      },
+      {
+        "summary": "The Philippine Senate and House of Representatives ratified the bicameral conference report on the proposed ₱7.2 trillion national budget for 2027. The measure still awaited presidential action.",
+        "category": "Government",
+        "title": "Philippine Congress ratifies proposed 2027 national budget",
+        "event_date": "2026-12-23",
+        "candidate_id": "philippines-2027-budget-ratification",
+        "geography": "Philippines",
+        "sources": [
+          {
+            "name": "GMA News",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/1013503/house-ratifies-proposed-p7-2-trillion-national-budget-for-2027/story/"
+          },
+          {
+            "name": "The Philippine Star",
+            "url": "https://www.philstar.com/headlines/2026/12/23/2578686/bicam-signs-report-p72-trillion-2027-budget"
+          }
+        ]
+      },
+      {
+        "summary": "China’s Ministry of Commerce disclosed fines of about 445 million yuan for Shin-Etsu (Changting) Technology and 73.55 million yuan for Ganzhou Santoku Rare Earth Industries. The ministry said the two Japanese-invested companies in China had exported gallium without the required licenses. It said it ordered both firms to stop the violations and confiscated the proceeds.",
+        "category": "Trade",
+        "title": "China discloses fines over unlicensed gallium exports",
+        "event_date": "2026-12-23",
+        "candidate_id": "china-gallium-export-fines-announced",
+        "geography": "China; Japan",
+        "sources": [
+          {
+            "name": "China Ministry of Commerce",
+            "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_ab3ef3ab357b4dfeb4eafbeacdf9ee71.html"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/china-japan-companies-fines-export-minerals-export-8fa1e64f36344bad9ff340311be7bb66"
+          }
+        ]
+      },
+      {
+        "summary": "Kyiv came under renewed Russian missile attack Wednesday morning. Ukrainian officials said police halted bridge traffic during the air raid alert and the city temporarily suspended trams and trolleybuses amid power disruptions. Ukraine’s National Police reported two deaths and 20 injuries from the overnight attack that began Tuesday, not from the morning wave alone.",
+        "category": "War",
+        "title": "Renewed Russian missile attack disrupts transport in Kyiv",
+        "event_date": "2026-12-23",
+        "candidate_id": "kyiv-morning-strikes-transport-disruption",
+        "geography": "Kyiv, Ukraine",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-kyiv-missiles-attack-16ed459d78e231239a6012df8f8ef2d6"
+          },
+          {
+            "name": "Interfax-Ukraine",
+            "url": "https://en.interfax.com.ua/news/general/1256733-amp.html"
+          },
+          {
+            "name": "Hromadske",
+            "url": "https://hromadske.ua/en/war/276403-russian-ballistic-missile-attacks-halt-electric-public-transport-in-kyiv-kill-at-least-two"
+          }
+        ]
+      },
+      {
+        "summary": "Hezbollah supporters blocked roads in and around Beirut on Wednesday morning, including routes to the main airport. The roadblocks were part of protests over government decisions including the referral of a case involving a seized shipment of explosives to Lebanon’s Judicial Council.",
+        "category": "Protests",
+        "title": "Hezbollah supporters block roads in and around Beirut",
+        "event_date": "2026-12-23",
+        "candidate_id": "lebanon-hezbollah-morning-roadblocks",
+        "geography": "Beirut, Lebanon",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50"
+          },
+          {
+            "name": "L’Orient Today",
+            "url": "https://today.lorientlejour.com/article/1558686/hezbollah-supporters-stage-surprise-early-road-blocks-in-beirut-and-other-regions-martyrs-square-christmas-tree-set-ablaze-live.html"
+          }
+        ]
+      },
+      {
+        "summary": "A commercial flight departed René Moawad Airport in Qlayaat for Cairo on Wednesday, marking the resumption of commercial service at the northern Lebanese airport after decades without it. The departure followed an international test flight on December 20.",
+        "category": "Transportation",
+        "title": "Commercial flights resume at northern Lebanon’s Qlayaat airport",
+        "event_date": "2026-12-23",
+        "candidate_id": "lebanon-qlayaat-commercial-flight-cairo",
+        "geography": "Qlayaat, Lebanon; Cairo, Egypt",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50"
+          },
+          {
+            "name": "Waradana",
+            "url": "https://waradana.com/english/article/280580-lebanon-reopens-qlayaat-airport-after-36-years-with-flight-to-cairo"
+          },
+          {
+            "name": "L’Orient Today",
+            "url": "https://today.lorientlejour.com/article/1558345/qleiaat-airport-is-ready-rasamny-says-pledges-lower-ticket-prices-for-lebanese-passengers.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-23"
+  },
+  "metadata": {
+    "responseId": "resp_05dc4e9b7b023001006b2bab8976c087d28d0f458b4b3aeb1d",
+    "requestId": "req_482d95b835484e0ca02756cc0104c7b6",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 819,
+    "inputTokens": 46104,
+    "outputTokens": 2446,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-23",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 58866,
+    "attemptDurationMs": 58866,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
