@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-22",
+  "batch": 4,
+  "captured_at": "2026-12-23T08:10:10.366Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "U.S. President Donald Trump and Israeli Prime Minister Gadi Eisenkot held their first in-person meeting at Mar-a-Lago. Afterward, Trump said there was no immediate plan for renewed strikes on Iran. He said they also discussed trade, Hamas and Hezbollah. The two leaders did not announce an agreement.",
+        "category": "Diplomacy",
+        "title": "Trump says there is no immediate plan for Iran strikes after meeting Eisenkot",
+        "event_date": "2026-12-22",
+        "candidate_id": "trump-eisenkot-first-meeting",
+        "geography": "United States, Israel",
+        "sources": [
+          {
+            "name": "Associated Press via WDBJ",
+            "url": "https://www.wdbj7.com/2026/12/23/trump-israels-eisenkot-discuss-iran-gaza-syria-their-first-face-to-face-talks/"
+          },
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/trump-no-immediate-plan-to-attack-iran-unexpected-topics-came-up-in-eisenkot-meeting/"
+          },
+          {
+            "name": "Israeli Ministry of Foreign Affairs",
+            "url": "https://www.gov.il/en/pages/pm-eisenkot-departs-for-a-meeting-with-us-president-donald-trump-22-dec-2026"
+          }
+        ]
+      },
+      {
+        "summary": "U.S. Secretary of State Marco Rubio and Brazilian Foreign Minister Mauro Vieira agreed that Brazil would grant formal approval and issue a visa for U.S. ambassador-designate Daniel Perez, and that the United States would restore the visa of Brazilian Ambassador Maria Luiza Ribeiro Viotti. The announcements described steps the two governments agreed to take, not confirmation that they had already been completed.",
+        "category": "Diplomacy",
+        "title": "United States and Brazil agree on steps to resolve ambassador dispute",
+        "event_date": "2026-12-22",
+        "candidate_id": "us-brazil-ambassador-visa-agreement",
+        "geography": "United States, Brazil",
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/world-news/brazil-to-grant-approval-for-us-ambassador-us-to-restore-brazilian-diplomats-visa-5101661"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/6dc42d4ec23950dbf3b37c54bdb45a45"
+          }
+        ]
+      },
+      {
+        "summary": "President Donald Trump publicly identified his presidential library foundation as the buyer in a proposed $25 million sale of the American Red Cross headquarters. He said the property would be used to expand White House facilities and later said he would donate it back to the federal government if the sale closed. The Red Cross questioned the legal basis for a sale, while the General Services Administration said it had followed applicable law. The sale had not closed.",
+        "category": "Government",
+        "title": "Trump says library foundation is buying Red Cross headquarters for White House expansion",
+        "event_date": "2026-12-22",
+        "candidate_id": "trump-red-cross-headquarters-sale-announcement",
+        "geography": "Washington, D.C., United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645"
+          },
+          {
+            "name": "Office of U.S. Senator Maggie Hassan",
+            "url": "https://www.hassan.senate.gov/imo/media/doc/senator_hassan_letter_to_gsa_on_red_cross.pdf"
+          },
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+          }
+        ]
+      },
+      {
+        "summary": "Two cars of a Keisei Oshiage Line commuter train derailed in eastern Tokyo at about 8:40 a.m. on December 23 local time, or 6:40 p.m. on December 22 in New York. The operator said five passengers were taken to hospital, one with serious injuries, and more than 130 passengers were evacuated. Service was partly suspended, and the cause was under investigation.",
+        "category": "Transportation",
+        "title": "Tokyo commuter train derailment injures five passengers",
+        "event_date": "2026-12-22",
+        "candidate_id": "tokyo-keisei-commuter-train-derailment",
+        "geography": "Tokyo, Japan",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/japan-tokyo-train-derailment-injuries-29daca18d9ffca2a9829b2743cac7e1d"
+          },
+          {
+            "name": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/keisei-train-derailment/"
+          }
+        ]
+      },
+      {
+        "summary": "Actor and filmmaker Clint Eastwood died at his ranch in Carmel, California, at age 96, a family spokesperson said. His acting roles included the lead in Dirty Harry. He won Academy Awards for directing Unforgiven and Million Dollar Baby.",
+        "category": "Arts and Culture",
+        "title": "Actor and Oscar-winning director Clint Eastwood dies at 96",
+        "event_date": "2026-12-22",
+        "candidate_id": "clint-eastwood-death",
+        "geography": "California, United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/clint-eastwood-died-71c7109f48464406a64c1347ecdfbb63"
+          },
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/local/obituaries/2026/12/22/clint-eastwood-died/76fba278-fe7b-11f1-80de-af242cb53285_story.html"
+          }
+        ]
+      },
+      {
+        "summary": "Iowa transportation officials closed stretches of Interstate 80 between the Council Bluffs and West Des Moines areas and Interstate 35 between Ames and the Minnesota state line on Tuesday night ahead of expected blizzard conditions. Officials advised travelers not to divert onto parallel state or local roads.",
+        "category": "Weather and Transportation",
+        "title": "Iowa closes sections of Interstates 80 and 35 ahead of winter storm",
+        "event_date": "2026-12-22",
+        "candidate_id": "iowa-winter-storm-interstate-closures",
+        "geography": "Iowa, United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-7e24e5f5c2de77f16d7f3a91ca08c9a8"
+          },
+          {
+            "name": "KCCI",
+            "url": "https://www.kcci.com/article/iowa-dot-closes-i-35-i-80-ahead-of-blizzard/74775856"
+          }
+        ]
+      },
+      {
+        "summary": "Authorities reported that a tornado killed at least one person in Jasper County, Texas. The person had been critically injured at a paper mill in Evadale. The sheriff’s office estimated that 100 to 150 homes were damaged and said another person was in critical but stable condition.",
+        "category": "Weather and Disasters",
+        "title": "East Texas tornado kills at least one person and damages more than 100 homes",
+        "event_date": "2026-12-22",
+        "candidate_id": "texas-evadale-tornado",
+        "geography": "Jasper County, Texas, United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-7e24e5f5c2de77f16d7f3a91ca08c9a8"
+          }
+        ]
+      },
+      {
+        "summary": "Bolivia’s vice minister for civil defense said flooding in northern La Paz department had killed six people and left 35 workers trapped in a mine in the municipality of Sorata. He said the armed forces had been mobilized and a rescue team had been sent to the area.",
+        "category": "Disasters",
+        "title": "Bolivia reports six flood deaths and 35 miners trapped",
+        "event_date": "2026-12-22",
+        "candidate_id": "bolivia-la-paz-floods-trapped-miners",
+        "geography": "La Paz department, Bolivia",
+        "sources": [
+          {
+            "name": "Agencia de Noticias Fides",
+            "url": "https://noticiasfides.com/nacional/sociedad/gobierno-reporta-seis-muertos-en-el-norte-de-la-paz-y-35-mineros-atrapados-en-una-mina-en-sorata"
+          },
+          {
+            "name": "ANSA",
+            "url": "https://www.ansalatina.com/americalatina/noticia/ultimo_momento/2026/12/23/seis-muertos-por-inundaciones-en-el-norte-de-la-paz-y-35-mineros-atrapados_87ba29a8-01b2-40d2-91e6-092df0ef8582.html"
+          }
+        ]
+      },
+      {
+        "summary": "Ukrainian officials said Russian missile strikes hit infrastructure and residential buildings in Kyiv late Tuesday. Initial reports put the toll in the capital at at least one person killed and six injured. Emergency services separately reported six people killed in an attack on Zaporizhzhia.",
+        "category": "Conflict",
+        "title": "Ukrainian officials report deaths in Russian strikes on Kyiv and Zaporizhzhia",
+        "event_date": "2026-12-22",
+        "candidate_id": "russian-strikes-kyiv-zaporizhzhia-december-22",
+        "geography": "Kyiv and Zaporizhzhia, Ukraine",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Russian%2Bforces%2Battack%2BKyiv%2Bwith%2Bballistic%2Bmissiles%2C%2Bhit%2Binfrastructure%2Band%2Bhomes/27506242.html"
+          }
+        ]
+      },
+      {
+        "summary": "The International Monetary Fund’s executive board completed the second and third reviews of Ukraine’s four-year Extended Fund Facility, unlocking access to about $1.6 billion. Ukraine’s Finance Ministry said the money had not yet been transferred to the state budget and that disbursement would bring total financing under the arrangement to about $3.9 billion.",
+        "category": "Economy",
+        "title": "IMF reviews unlock about $1.6 billion in financing for Ukraine",
+        "event_date": "2026-12-22",
+        "candidate_id": "imf-ukraine-second-third-reviews",
+        "geography": "Ukraine",
+        "sources": [
+          {
+            "name": "Ministry of Finance of Ukraine",
+            "url": "https://mof.gov.ua/en/news/rada_vikonavchikh_direktoriv_mvf_zatverdila_drugii_ta_tretii_peregliadi_programi_eff_ukraina_otrimaie_blizko_16_mlrd_dolariv_ssha-6100"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875"
+          }
+        ]
+      },
+      {
+        "summary": "Rio de Janeiro state prosecutors disclosed charges against four military police officers accused of deliberately removing or obstructing their body cameras during an October 2025 operation that killed 122 people. The court had accepted the charges on December 10, according to Folha de S.Paulo. The December 22 development was the prosecutors’ public disclosure, not the filing or acceptance of the charges.",
+        "category": "Justice",
+        "title": "Rio prosecutors disclose body-camera charges against four officers in 2025 raid",
+        "event_date": "2026-12-22",
+        "candidate_id": "rio-raid-body-camera-charges",
+        "geography": "Rio de Janeiro, Brazil",
+        "sources": [
+          {
+            "name": "Folha de S.Paulo",
+            "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/justica-torna-reus-quatro-pms-do-bope-acusados-de-obstruir-cameras-na-operacao-mais-letal-do-pais.shtml"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/world-news/brazil-prosecutors-charge-four-police-officers-over-body-camera-violations-during-deadly-raid-5100828"
+          }
+        ]
+      },
+      {
+        "summary": "SpaceX caught the Starship upper stage at its launch site in Starbase, Texas, after the spacecraft returned from orbit. The Super Heavy booster had been caught at the same site shortly after liftoff the previous day. It was the first time SpaceX recovered both stages from the same Starship flight.",
+        "category": "Spaceflight",
+        "title": "SpaceX recovers both Starship stages on the same flight for the first time",
+        "event_date": "2026-12-22",
+        "candidate_id": "spacex-starship-flight-16-double-catch",
+        "geography": "Starbase, Texas, United States",
+        "sources": [
+          {
+            "name": "SpaceX",
+            "url": "https://www.spacex.com/launches/starship-flight-16/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d"
+          }
+        ]
+      },
+      {
+        "summary": "An Argentine court convicted six health care professionals over their roles in Diego Maradona’s 2020 death. The court imposed sentences ranging from three to 10 years, including two suspended three-year sentences. Neurosurgeon Leopoldo Luque received the longest sentence. The verdict followed a retrial after the original proceedings were annulled in 2025.",
+        "category": "Justice",
+        "title": "Argentine court convicts six health care professionals over Maradona’s death",
+        "event_date": "2026-12-22",
+        "candidate_id": "argentina-maradona-death-retrial-verdict",
+        "geography": "San Isidro, Buenos Aires province, Argentina",
+        "sources": [
+          {
+            "name": "Buenos Aires Province Judiciary",
+            "url": "https://www.scba.gov.ar/includes/descarga.asp?id=60734&n=ver+veredicto+y+sentencia.pdf"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/36aa61797e8e021e82eb826890570b71"
+          }
+        ]
+      },
+      {
+        "summary": "The Texas attorney general announced that a Travis County judge had found TikTok’s parental verification and supervision features did not comply with the state’s SCOPE Act. The judge signed the order on December 20, granting in part the state’s motion for partial summary judgment and denying the other relief requested in the motions.",
+        "category": "Justice",
+        "title": "Texas attorney general announces ruling on TikTok parental controls",
+        "event_date": "2026-12-22",
+        "candidate_id": "texas-announces-tiktok-parental-controls-ruling",
+        "geography": "Texas, United States",
+        "sources": [
+          {
+            "name": "Travis County District Court via the Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/TikTok%20MSJ.pdf"
+          },
+          {
+            "name": "Office of the Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-historic-legal-victory-against-tiktok-protect-children-and"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [
+      {
+        "candidate_id": "australia-cyberattack-attribution",
+        "code": "outside_target_day",
+        "replacement_id": null
+      },
+      {
+        "candidate_id": "fda-zenddmya-multiple-myeloma-approval",
+        "code": "outside_target_day",
+        "replacement_id": null
+      }
+    ],
+    "target_date": "2026-12-22"
+  },
+  "metadata": {
+    "responseId": "resp_07cbb4a86be6d13d006b2b815ddcd487d2a58a69a4b03ba984",
+    "requestId": "req_aeab6e92dd7e4d2bb16e62094fcf38ca",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 2631,
+    "inputTokens": 83007,
+    "outputTokens": 6330,
+    "webSearchCalls": 11,
+    "stage": "discovery",
+    "targetDate": "2026-12-22",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 136843,
+    "attemptDurationMs": 136843,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
