@@ -65,10 +65,10 @@
         "request": {
           "fingerprint": "fa6f5bf6734af237c6c6b2f7c470ca0a83444d624db52995bdccdde337237096",
           "claimId": "f697c26b-646b-43de-8661-c0b4e077d8df",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-23T11:07:49.168Z",
-          "responseId": null
+          "responseId": "resp_05dc4e9b7b023001006b2bab8976c087d28d0f458b4b3aeb1d"
         },
         "result": null,
         "observedAt": "2026-12-23T11:07:49.125Z"
