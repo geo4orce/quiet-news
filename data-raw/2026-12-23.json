@@ -543,13 +543,177 @@
         "request": {
           "fingerprint": "ae796c10f2b007ebc53cb51f8bd709ae5974fdf852a01ff81b6b2354a1564acb",
           "claimId": "3483b7cc-af1a-45fe-8873-73c742d3dfac",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-23T23:07:45.347Z",
           "responseId": "resp_0a6fb9c788461674006b2c5445b6f487d28d005a8de14c2dc8"
         },
-        "result": null,
-        "observedAt": "2026-12-23T23:07:45.240Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "U.S. District Judge Myong Joun in Massachusetts issued an administrative stay blocking implementation of a Trump administration directive targeting Somali refugees who had not obtained permanent residency. The stay runs through January 8, 2027, unless the court orders otherwise. It does not decide the merits of the challenge filed by three refugee and immigrant organizations.",
+                "category": "Immigration",
+                "title": "Federal judge temporarily blocks Somali refugee deportation directive",
+                "event_date": "2026-12-23",
+                "candidate_id": "us-court-stays-somali-refugee-removal-directive",
+                "geography": "United States; Massachusetts",
+                "sources": [
+                  {
+                    "name": "International Refugee Assistance Project",
+                    "url": "https://refugeerights.org/news-resources/federal-court-blocks-trump-vance-administrations-directive-targeting-somali-refugees-for-mass-deportation"
+                  },
+                  {
+                    "name": "CBS News",
+                    "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/"
+                  }
+                ]
+              },
+              {
+                "summary": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced that the United States and China had agreed to extend their trade truce by six months, through July 10, 2027. The extension maintains existing tariff concessions and a pause on some Chinese rare-earth export restrictions. It is separate from the advanced-chip export bill that Congress passed and that had not become law.",
+                "category": "Trade",
+                "title": "U.S. announces six-month extension of trade truce with China",
+                "event_date": "2026-12-23",
+                "candidate_id": "us-china-trade-truce-extended-through-july",
+                "geography": "United States; China",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+                  },
+                  {
+                    "name": "Axios",
+                    "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+                  }
+                ]
+              },
+              {
+                "summary": "President Donald Trump signed a five-year farm bill at Mar-a-Lago, the first comprehensive farm bill since 2018. The law updates farm subsidies and loan limits, allows year-round sales of gasoline containing 15% ethanol, and delays until October 2029 a requirement that states share the cost of Supplemental Nutrition Assistance Program benefits.",
+                "category": "Agriculture",
+                "title": "Trump signs five-year farm bill",
+                "event_date": "2026-12-23",
+                "candidate_id": "us-trump-signs-five-year-farm-bill",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "The White House",
+                    "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+                  },
+                  {
+                    "name": "CBS News",
+                    "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
+                  },
+                  {
+                    "name": "Reuters via MarketScreener",
+                    "url": "https://uk.marketscreener.com/news/trump-to-sign-first-farm-bill-since-2018-at-mar-a-lago-ce7959dadc89ff20"
+                  }
+                ]
+              },
+              {
+                "summary": "The first of three U.S.-brokered, 48-hour holiday ceasefire periods between Ukraine and Russia began around 11 p.m. Kyiv time, or 4 p.m. in New York. Both countries' defense ministries said they would observe the agreement, while both sides reserved the right to respond to violations. Those statements did not establish whether fighting had stopped across the front.",
+                "category": "War",
+                "title": "First Russia–Ukraine holiday ceasefire period begins",
+                "event_date": "2026-12-23",
+                "candidate_id": "ukraine-russia-christmas-ceasefire-period-begins",
+                "geography": "Ukraine; Russia",
+                "sources": [
+                  {
+                    "name": "Office of the President of Ukraine",
+                    "url": "https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945"
+                  },
+                  {
+                    "name": "BBC News via AOL",
+                    "url": "https://www.aol.com/articles/ukraine-russia-two-day-christmas-210705000.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Nigeria's Court of Appeal upheld a lower court ruling invalidating the leadership of the opposition African Democratic Congress and actions it took, including the nomination of former Vice President Atiku Abubakar for the January 16 presidential election, according to Channels Television and Reuters. The party's campaign said it would appeal to the Supreme Court and disputed that the ruling directly decided Atiku's candidacy.",
+                "category": "Elections",
+                "title": "Nigerian appeals court upholds ruling against opposition party leadership",
+                "event_date": "2026-12-23",
+                "candidate_id": "nigeria-appeals-court-adc-leadership-atiku-nomination",
+                "geography": "Abuja, Nigeria",
+                "sources": [
+                  {
+                    "name": "Channels Television",
+                    "url": "https://www.channelstv.com/2026/12/23/appeal-court-upholds-judgement-sacking-mark-led-adc-exco-voiding-atikus-candidacy/"
+                  },
+                  {
+                    "name": "Reuters via KTWB",
+                    "url": "https://ktwb.com/2026/12/23/nigerian-appeals-court-upholds-annulment-of-atikus-presidential-nomination/"
+                  },
+                  {
+                    "name": "TheCable",
+                    "url": "https://www.thecable.ng/adc-heads-to-supreme-court-over-appeal-court-judgment-nullifying-mark-led-leadership-insists-atiku-remains-candidate/"
+                  }
+                ]
+              },
+              {
+                "summary": "Irish President Catherine Connolly referred Section 21 of the Defence (Amendment) Bill 2026 to the Supreme Court for constitutional review. The bill would remove the requirement for a United Nations mandate for certain overseas deployments of Irish troops. The bill has not taken effect, and the court scheduled a hearing for January 27 and 28.",
+                "category": "Government",
+                "title": "Irish president refers troop deployment bill to Supreme Court",
+                "event_date": "2026-12-23",
+                "candidate_id": "ireland-president-refers-triple-lock-bill-to-supreme-court",
+                "geography": "Ireland",
+                "sources": [
+                  {
+                    "name": "RTÉ News",
+                    "url": "https://www.rte.ie/news/ireland/2026/1223/1603865-president-triple-lock/"
+                  },
+                  {
+                    "name": "The Irish Times",
+                    "url": "https://www.irishtimes.com/politics/2026/12/23/president-decides-to-refer-triple-lock-bill-to-supreme-court/"
+                  }
+                ]
+              },
+              {
+                "summary": "U.S. Rep. Grace Meng outlined a proposed federal public safety agenda at a news conference in Flushing with New York City Mayor Zohran Mamdani. The framework calls for investment in youth violence prevention, hate-crime prevention, and transit infrastructure and staffing. Meng said she plans to pursue it in the next Congress. The announcement followed the fatal subway attack on Jacky Liang.",
+                "category": "Public safety",
+                "title": "Rep. Grace Meng outlines federal transit and public safety proposals",
+                "event_date": "2026-12-23",
+                "candidate_id": "grace-meng-announces-get-home-safe-agenda",
+                "geography": "Queens, New York City, United States",
+                "sources": [
+                  {
+                    "name": "Office of U.S. Rep. Grace Meng",
+                    "url": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/3f7d722257857b44b1a557e3f91c2c0d"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-23"
+          },
+          "metadata": {
+            "responseId": "resp_0a6fb9c788461674006b2c5445b6f487d28d005a8de14c2dc8",
+            "requestId": "req_40b1e29ea32b4d9a9b16007498446944",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 965,
+            "inputTokens": 50937,
+            "outputTokens": 2915,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-23",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 59474,
+            "attemptDurationMs": 59474,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-23T23:07:45.240Z",
+        "capturedAt": "2026-12-23T23:08:44.822Z"
       }
     ],
     "sift": null
