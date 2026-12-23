@@ -971,10 +971,10 @@
       "request": {
         "fingerprint": "8d7defa6b72cf3a8f42d32598cedffc0a341ff8944cec6acc579014fd82e31db",
         "claimId": "a5c00088-f126-4c86-8850-bf402be62e71",
-        "status": "submitting",
+        "status": "in_progress",
         "attempts": 1,
         "startedAt": "2026-12-23T09:07:47.572Z",
-        "responseId": null
+        "responseId": "resp_01b9d1b5a7757c31006b2b8f67b81087d291c30490792765e2"
       },
       "result": null
     }
