@@ -543,10 +543,10 @@
         "request": {
           "fingerprint": "ae796c10f2b007ebc53cb51f8bd709ae5974fdf852a01ff81b6b2354a1564acb",
           "claimId": "3483b7cc-af1a-45fe-8873-73c742d3dfac",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-23T23:07:45.347Z",
-          "responseId": null
+          "responseId": "resp_0a6fb9c788461674006b2c5445b6f487d28d005a8de14c2dc8"
         },
         "result": null,
         "observedAt": "2026-12-23T23:07:45.240Z"
