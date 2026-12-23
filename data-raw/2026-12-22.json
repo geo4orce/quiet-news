@@ -971,12 +971,172 @@
       "request": {
         "fingerprint": "8d7defa6b72cf3a8f42d32598cedffc0a341ff8944cec6acc579014fd82e31db",
         "claimId": "a5c00088-f126-4c86-8850-bf402be62e71",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-23T09:07:47.572Z",
         "responseId": "resp_01b9d1b5a7757c31006b2b8f67b81087d291c30490792765e2"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "argentina-maradona-death-retrial-verdict",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "bolivia-la-paz-floods-trapped-miners",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "cdc-measles-elimination-framework",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "dc-circuit-reagan-national-slot-awards",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "imf-ukraine-second-third-reviews",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "new-york-measles-cases-pass-500",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "rio-raid-body-camera-charges",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "russian-strikes-kyiv-zaporizhzhia-december-22",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "texas-announces-tiktok-parental-controls-ruling",
+              "code": "outside_target_day"
+            },
+            {
+              "candidate_id": "texas-evadale-tornado",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "tokyo-keisei-commuter-train-derailment",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "trump-eisenkot-first-meeting",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "trump-red-cross-headquarters-sale-announcement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "uk-third-quarter-gdp-revision",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "ukraine-proposes-us-uk-ambassadors",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-brazil-ambassador-visa-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-december-consumer-confidence",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-holiday-retail-spending-preliminary-december",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "white-house-communications-director-agen",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": [
+            {
+              "body": "The European Commission said it paid out €8.37 billion for Ukraine’s defense and €1.45 billion in broader financial assistance on Tuesday. The payment brought this year’s disbursements under the EU’s Ukraine Support Loan to more than €44.7 billion of the €45 billion planned for 2026.",
+              "candidate_id": "eu-ukraine-support-loan-december-disbursement",
+              "headline": "EU sends Ukraine nearly €10 billion",
+              "sources": [
+                {
+                  "name": "European Commission",
+                  "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en?prefLang=hu"
+                }
+              ]
+            },
+            {
+              "body": "SpaceX caught Starship’s upper stage at its Starbase launch site in Texas on Tuesday after the spacecraft returned from orbit. The Super Heavy booster had been caught at the same site shortly after liftoff on Monday. It was the first time SpaceX recovered both stages from a single Starship flight.",
+              "candidate_id": "spacex-starship-flight-16-double-catch",
+              "headline": "SpaceX recovers both Starship stages for first time",
+              "sources": [
+                {
+                  "name": "SpaceX",
+                  "url": "https://www.spacex.com/launches/starship-flight-16/"
+                },
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d"
+                }
+              ]
+            },
+            {
+              "body": "Iowa transportation officials shut down I-80 between the Council Bluffs and West Des Moines areas and I-35 between Ames and the Minnesota state line on Tuesday night ahead of expected blizzard conditions. Officials advised travelers not to use parallel state or local roads as detours.",
+              "candidate_id": "iowa-winter-storm-interstate-closures",
+              "headline": "Iowa closes stretches of I-80 and I-35",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-7e24e5f5c2de77f16d7f3a91ca08c9a8"
+                },
+                {
+                  "name": "KCCI",
+                  "url": "https://www.kcci.com/article/iowa-dot-closes-i-35-i-80-ahead-of-blizzard/74775856"
+                }
+              ]
+            },
+            {
+              "body": "Clint Eastwood died at his ranch in Carmel, California, a family spokesperson said. He starred in *Dirty Harry* and won Academy Awards for directing *Unforgiven* and *Million Dollar Baby*.",
+              "candidate_id": "clint-eastwood-death",
+              "headline": "Actor and director Clint Eastwood dies at 96",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/clint-eastwood-died-71c7109f48464406a64c1347ecdfbb63"
+                },
+                {
+                  "name": "The Washington Post",
+                  "url": "https://www.washingtonpost.com/local/obituaries/2026/12/22/clint-eastwood-died/76fba278-fe7b-11f1-80de-af242cb53285_story.html"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_01b9d1b5a7757c31006b2b8f67b81087d291c30490792765e2",
+          "requestId": "req_5adb23f1d80f41d4933588dcd173419d",
+          "responseModel": "gpt-6.2-sol",
+          "reasoningTokens": 1268,
+          "inputTokens": 6546,
+          "outputTokens": 2660,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-22",
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 43407,
+          "attemptDurationMs": 43407,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v8"
+        }
+      }
     }
   }
 }
