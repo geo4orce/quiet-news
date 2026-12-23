@@ -279,13 +279,209 @@
         "request": {
           "fingerprint": "edfb8774f4b0da8f48b7c1b2377822440800d236c5f32dcc3e583fafc663176b",
           "claimId": "f6676683-1e14-42a2-9c36-ec3bf2760bf7",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-23T17:07:47.956Z",
           "responseId": "resp_0aa050b98edb2f27006b2bffe7da3487d282384fd788e38613"
         },
-        "result": null,
-        "observedAt": "2026-12-23T17:07:47.873Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Russian missiles and drones struck Kyiv and other parts of Ukraine from Tuesday night into Wednesday. Ukrainian officials reported at least 17 deaths nationwide across the full barrage, not from the Wednesday morning wave alone. Kyiv authorities said the renewed strikes damaged the Podilskyi Bridge and forced traffic restrictions. The city also temporarily suspended trams and trolleybuses amid power disruptions.",
+                "category": "War",
+                "title": "Russian barrage damages Kyiv bridge; officials report 17 deaths across Ukraine",
+                "event_date": "2026-12-23",
+                "candidate_id": "kyiv-morning-strikes-transport-disruption",
+                "geography": "Ukraine",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/russia-ukraine-war-kyiv-missiles-attack-16ed459d78e231239a6012df8f8ef2d6"
+                  },
+                  {
+                    "name": "Interfax-Ukraine",
+                    "url": "https://en.interfax.com.ua/news/general/1256733-amp.html"
+                  },
+                  {
+                    "name": "Hromadske",
+                    "url": "https://hromadske.ua/en/war/276403-russian-ballistic-missile-attacks-halt-electric-public-transport-in-kyiv-kill-at-least-two"
+                  }
+                ]
+              },
+              {
+                "summary": "Hezbollah supporters blocked roads in and around Beirut on Wednesday morning, including routes to the main airport, to protest government decisions on disarmament and the referral of a seized explosives shipment case to the Judicial Council. Lebanese media reported that the army reopened blocked roads around midday. The state-run National News Agency reported that Prime Minister Nawaf Salam held two emergency meetings and called for tougher measures against rioting and road obstruction.",
+                "category": "Protests",
+                "title": "Lebanese army reopens roads after Hezbollah supporters block Beirut routes",
+                "event_date": "2026-12-23",
+                "candidate_id": "lebanon-hezbollah-morning-roadblocks",
+                "geography": "Beirut and surrounding areas, Lebanon",
+                "sources": [
+                  {
+                    "name": "L’Orient Today",
+                    "url": "https://today.lorientlejour.com/article/1558686/hezbollah-supporters-stage-surprise-early-road-blocks-in-beirut-and-other-regions-martyrs-square-christmas-tree-set-ablaze-live.html"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50"
+                  }
+                ]
+              },
+              {
+                "summary": "Myanmar’s military-backed president, Min Aung Hlaing, announced a unilateral 36-hour Christmas ceasefire in a state television address. He said the military would suspend offensive operations from 6 p.m. December 24 to 6 a.m. December 26 local time but would retain the right to defend itself. A spokesperson for the opposition National Unity Government questioned whether the military would honor the announcement.",
+                "category": "War",
+                "title": "Myanmar’s military-backed leader announces unilateral Christmas ceasefire",
+                "event_date": "2026-12-23",
+                "candidate_id": "myanmar-announces-christmas-ceasefire",
+                "geography": "Myanmar",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/myanmar-ceasefire-civil-war-president-c5b60b7011517c03617dc274fab1e07c"
+                  },
+                  {
+                    "name": "Agence France-Presse via Bangladesh Sangbad Sangstha",
+                    "url": "https://www.bssnews.net/international/459824"
+                  }
+                ]
+              },
+              {
+                "summary": "University students rallied in Seoul and marched to the National Assembly to oppose the impeachment of Supreme Court Chief Justice Jo Hee-de. Organizers said more than 5,000 people attended. The National Assembly voted to impeach Jo on December 11; the Constitutional Court has yet to decide whether to remove or reinstate him.",
+                "category": "Protests",
+                "title": "South Korean students march against chief justice’s impeachment",
+                "event_date": "2026-12-23",
+                "candidate_id": "south-korea-student-chief-justice-impeachment-protest",
+                "geography": "Seoul, South Korea",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/south-korea-supreme-court-jo-students-protest-966c9a4afaa5dc53b0c4e234d7953c83"
+                  },
+                  {
+                    "name": "Korea JoongAng Daily",
+                    "url": "https://www.koreajoongangdaily.com/korea/university-students-rally-against-chief-justices-impeachment-in-seoul-in-pictures/13037667"
+                  }
+                ]
+              },
+              {
+                "summary": "Spain’s newly elected parliament held its first sessions since the November 29 election. The conservative People’s Party and far-right Vox secured majorities on the governing boards of both chambers. The lower house elected People’s Party lawmaker Cayetana Álvarez de Toledo as speaker with 186 votes, and Pedro Rollán retained the Senate presidency. The parties were still negotiating over forming a government.",
+                "category": "Government",
+                "title": "Spain’s new parliament elects leaders in both chambers",
+                "event_date": "2026-12-23",
+                "candidate_id": "spain-new-parliament-elects-chamber-leaders",
+                "geography": "Spain",
+                "sources": [
+                  {
+                    "name": "Congress of Deputies",
+                    "url": "https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=400&codSesion=1&i=780465&idLegislaturaElegida=16"
+                  },
+                  {
+                    "name": "Reuters via MarketScreener",
+                    "url": "https://uk.marketscreener.com/news/spain-s-right-takes-charge-of-both-houses-of-new-parliament-ce7959dadf81f322"
+                  },
+                  {
+                    "name": "La Repubblica",
+                    "url": "https://www.repubblica.it/en/world/2026/12/23/news/spain_the_cortes_convene__a_dress_rehearsal_for_a_pp-vox_government_but_abascal_remains_the_wild_card-425821025/"
+                  }
+                ]
+              },
+              {
+                "summary": "In a follow-up message to The Wall Street Journal early Wednesday, President Donald Trump warned that proposed U.S. restrictions on advanced chip exports to China could trigger a trade war. Congress had already passed the Export Controls Modernization Act, but it had not become law. Reuters separately reported, citing two people familiar with the matter, that Beijing was weighing broader rare-earth export restrictions; no decision was confirmed.",
+                "category": "Trade",
+                "title": "Trump warns of trade retaliation over pending chip export bill",
+                "event_date": "2026-12-23",
+                "candidate_id": "trump-warning-pending-china-chip-export-bill",
+                "geography": "United States; China",
+                "sources": [
+                  {
+                    "name": "The Wall Street Journal",
+                    "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a"
+                  },
+                  {
+                    "name": "Axios",
+                    "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+                  },
+                  {
+                    "name": "Reuters via Investing.com",
+                    "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+                  }
+                ]
+              },
+              {
+                "summary": "The U.S. Bureau of Economic Analysis left its third-quarter real GDP growth estimate unchanged at a 4.3% annual rate, up from 2.2% in the second quarter. In a separate release, the bureau reported that personal spending rose 0.4% in November from October and that the personal consumption expenditures price index rose 0.1%.",
+                "category": "Economy",
+                "title": "U.S. confirms 4.3% third-quarter GDP growth; November consumer prices rise 0.1%",
+                "event_date": "2026-12-23",
+                "candidate_id": "us-gdp-third-estimate-november-pce-releases",
+                "geography": "United States",
+                "sources": [
+                  {
+                    "name": "U.S. Bureau of Economic Analysis: GDP release",
+                    "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf"
+                  },
+                  {
+                    "name": "U.S. Bureau of Economic Analysis: personal income and outlays",
+                    "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+                  }
+                ]
+              },
+              {
+                "summary": "Palestinian health officials said Israeli strikes killed three people in central Gaza on Wednesday. The Associated Press reported strikes in the Maghazi and Nuseirat refugee camps and in Zawaida.",
+                "category": "War",
+                "title": "Palestinian health officials report three killed in central Gaza strikes",
+                "event_date": "2026-12-23",
+                "candidate_id": "central-gaza-strikes-three-deaths",
+                "geography": "Central Gaza Strip",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50"
+                  }
+                ]
+              },
+              {
+                "summary": "Drones struck two oil tankers off Iraq’s southern coast on Wednesday while an Iraqi committee was in Basra investigating recent attacks on tankers. Iraq’s Security Media Cell reported no injuries. No group had claimed responsibility.",
+                "category": "Maritime security",
+                "title": "Drones strike two oil tankers off southern Iraq",
+                "event_date": "2026-12-23",
+                "candidate_id": "iraq-two-oil-tankers-struck-off-basra",
+                "geography": "Off Basra, Iraq",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-23"
+          },
+          "metadata": {
+            "responseId": "resp_0aa050b98edb2f27006b2bffe7da3487d282384fd788e38613",
+            "requestId": "req_a7d93cf6247442e58b17bc5d5a69b8fc",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1505,
+            "inputTokens": 56464,
+            "outputTokens": 3975,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-23",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 90150,
+            "attemptDurationMs": 90150,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-23T17:07:47.873Z",
+        "capturedAt": "2026-12-23T17:09:18.107Z"
       }
     ],
     "sift": null
