@@ -714,6 +714,74 @@
         },
         "observedAt": "2026-12-23T23:07:45.240Z",
         "capturedAt": "2026-12-23T23:08:44.822Z"
+      },
+      {
+        "slot": 24,
+        "fromHour": 18,
+        "priorStories": [
+          {
+            "headline": "EU sends Ukraine nearly €10 billion",
+            "body": "The European Commission said it paid out €8.37 billion for Ukraine’s defense and €1.45 billion in broader financial assistance on Tuesday. The payment brought this year’s disbursements under the EU’s Ukraine Support Loan to more than €44.7 billion of the €45 billion planned for 2026.",
+            "sources": [
+              {
+                "name": "European Commission",
+                "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en?prefLang=hu"
+              }
+            ]
+          },
+          {
+            "headline": "SpaceX recovers both Starship stages for first time",
+            "body": "SpaceX caught Starship’s upper stage at its Starbase launch site in Texas on Tuesday after the spacecraft returned from orbit. The Super Heavy booster had been caught at the same site shortly after liftoff on Monday. It was the first time SpaceX recovered both stages from a single Starship flight.",
+            "sources": [
+              {
+                "name": "SpaceX",
+                "url": "https://www.spacex.com/launches/starship-flight-16/"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d"
+              }
+            ]
+          },
+          {
+            "headline": "Iowa closes stretches of I-80 and I-35",
+            "body": "Iowa transportation officials shut down I-80 between the Council Bluffs and West Des Moines areas and I-35 between Ames and the Minnesota state line on Tuesday night ahead of expected blizzard conditions. Officials advised travelers not to use parallel state or local roads as detours.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-7e24e5f5c2de77f16d7f3a91ca08c9a8"
+              },
+              {
+                "name": "KCCI",
+                "url": "https://www.kcci.com/article/iowa-dot-closes-i-35-i-80-ahead-of-blizzard/74775856"
+              }
+            ]
+          },
+          {
+            "headline": "Actor and director Clint Eastwood dies at 96",
+            "body": "Clint Eastwood died at his ranch in Carmel, California, a family spokesperson said. He starred in *Dirty Harry* and won Academy Awards for directing *Unforgiven* and *Million Dollar Baby*.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/clint-eastwood-died-71c7109f48464406a64c1347ecdfbb63"
+              },
+              {
+                "name": "The Washington Post",
+                "url": "https://www.washingtonpost.com/local/obituaries/2026/12/22/clint-eastwood-died/76fba278-fe7b-11f1-80de-af242cb53285_story.html"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "f12611424ae1335d3983d1bc70f3fe8a0614064b968d76ed845e316f48bb54e7",
+          "claimId": "eb182ec9-9f92-4bd9-ae0f-35dc61f14745",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-24T08:07:46.750Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-24T08:07:46.656Z"
       }
     ],
     "sift": null
