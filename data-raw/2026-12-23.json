@@ -1164,12 +1164,238 @@
       "request": {
         "fingerprint": "65dd675c27edb46e21cb5b3f24c273b1d80d9bad0f1db4eac34930211aa17c47",
         "claimId": "243aae64-1e3a-4ff2-b29c-514c45c2d991",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-24T09:07:55.813Z",
         "responseId": "resp_051f5d8983a5df4b006b2ce0efbe2487d2a4eb731020afd076"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "austin-garces-perez-released-from-federal-custody",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "bahrain-issues-all-clear-after-security-alert",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "central-gaza-strikes-three-deaths",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "china-gallium-export-fines-announced",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "france-moves-2027-presidential-election-forward",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "grace-meng-announces-get-home-safe-agenda",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "iowa-reopens-i80-and-i880-after-blizzard",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "iraq-two-oil-tankers-struck-off-basra",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "ireland-president-refers-triple-lock-bill-to-supreme-court",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "lebanon-hezbollah-morning-roadblocks",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "lebanon-qlayaat-commercial-flight-cairo",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "malaysia-king-directs-resigning-ministers-to-stay",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "miami-trump-library-land-transfer-lawsuit-dismissed",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "myanmar-announces-christmas-ceasefire",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "peru-san-gaban-mudslide-search-and-toll-update",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "philippines-2027-budget-ratification",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "qatar-attributes-al-shamal-strike-to-iran",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "south-korea-student-chief-justice-impeachment-protest",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "spain-new-parliament-elects-chamber-leaders",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "trump-warning-pending-china-chip-export-bill",
+              "code": "speculative_or_sensational"
+            },
+            {
+              "candidate_id": "un-appoints-catherine-pollard-caretaker-secretary-general",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-court-stays-somali-refugee-removal-directive",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-gdp-third-estimate-november-pce-releases",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-holiday-flight-delays-december-23",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "us-urges-jimmy-lai-humanitarian-release",
+              "code": "insufficient_materiality"
+            }
+          ],
+          "stories": [
+            {
+              "body": "President Donald Trump signed the first comprehensive farm bill since 2018. The five-year law updates farm subsidies and loan limits and allows year-round sales of gasoline containing 15% ethanol.\n\nIt also delays until October 2029 a requirement that states pay part of the cost of federal food assistance benefits under the Supplemental Nutrition Assistance Program, or SNAP.",
+              "candidate_id": "us-trump-signs-five-year-farm-bill",
+              "headline": "Trump signs five-year farm bill into law",
+              "sources": [
+                {
+                  "name": "The White House",
+                  "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+                },
+                {
+                  "name": "CBS News",
+                  "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
+                }
+              ]
+            },
+            {
+              "body": "The United States and China agreed to extend their trade truce by six months, through July 10, Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said. The extension keeps existing tariff concessions and a pause on some Chinese rare-earth export restrictions in place.\n\nThe agreement is separate from the bill Congress passed that would restrict exports of advanced chips to China. That bill has not become law.",
+              "candidate_id": "us-china-trade-truce-extended-through-july",
+              "headline": "U.S. and China extend trade truce through July",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+                },
+                {
+                  "name": "Axios",
+                  "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+                }
+              ]
+            },
+            {
+              "body": "Russian missiles and drones struck Kyiv and other parts of Ukraine from Tuesday night into Wednesday. At least 20 people were killed, Reuters reported, citing local authorities.\n\nKyiv officials reported damage to the Podilskyi Bridge and disruptions to electric public transit. The International Committee of the Red Cross said a drone hit its Kyiv offices, injuring one employee and leaving parts of the building unusable.",
+              "candidate_id": "kyiv-morning-strikes-transport-disruption",
+              "headline": "Russian strikes kill at least 20 across Ukraine",
+              "sources": [
+                {
+                  "name": "Reuters via Investing.com",
+                  "url": "https://www.investing.com/news/world-news/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire-5102051"
+                },
+                {
+                  "name": "International Committee of the Red Cross",
+                  "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured"
+                },
+                {
+                  "name": "Hromadske",
+                  "url": "https://hromadske.ua/en/war/276403-russian-ballistic-missile-attacks-halt-electric-public-transport-in-kyiv-kill-at-least-two"
+                }
+              ]
+            },
+            {
+              "body": "The first of three 48-hour holiday ceasefire periods agreed to by Russia and Ukraine began around 11 p.m. Wednesday in Kyiv, or 4 p.m. Eastern time. The United States brokered the agreement.\n\nBoth defense ministries said they would observe the ceasefire but reserved the right to respond to violations. It was not clear whether fighting had stopped across the front.",
+              "candidate_id": "ukraine-russia-christmas-ceasefire-period-begins",
+              "headline": "Russia–Ukraine holiday ceasefire period begins",
+              "sources": [
+                {
+                  "name": "Office of the President of Ukraine",
+                  "url": "https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945"
+                },
+                {
+                  "name": "BBC News via AOL",
+                  "url": "https://www.aol.com/articles/ukraine-russia-two-day-christmas-210705000.html"
+                }
+              ]
+            },
+            {
+              "body": "Nigeria’s Court of Appeal upheld a ruling invalidating the leadership of the opposition African Democratic Congress and decisions it made, including the nomination of former Vice President Atiku Abubakar for the January 16 presidential election, according to Reuters and Channels Television.\n\nThe party’s campaign said it would appeal to the Supreme Court and disputed that the ruling directly decided whether Atiku could run.",
+              "candidate_id": "nigeria-appeals-court-adc-leadership-atiku-nomination",
+              "headline": "Nigerian court upholds ruling voiding Atiku’s nomination",
+              "sources": [
+                {
+                  "name": "Channels Television",
+                  "url": "https://www.channelstv.com/2026/12/23/appeal-court-upholds-judgement-sacking-mark-led-adc-exco-voiding-atikus-candidacy/"
+                },
+                {
+                  "name": "Reuters via KTWB",
+                  "url": "https://ktwb.com/2026/12/23/nigerian-appeals-court-upholds-annulment-of-atikus-presidential-nomination/"
+                },
+                {
+                  "name": "TheCable",
+                  "url": "https://www.thecable.ng/adc-heads-to-supreme-court-over-appeal-court-judgment-nullifying-mark-led-leadership-insists-atiku-remains-candidate/"
+                }
+              ]
+            },
+            {
+              "body": "Vicente “Tito” Sotto III took office as Philippine vice president after both chambers of Congress confirmed him. President Ferdinand Marcos Jr. nominated Sotto to replace Sara Duterte, whom the Senate, sitting as an impeachment court, removed from office on December 17. Sotto took the oath Thursday morning in Manila, while it was still Wednesday in the eastern United States.",
+              "candidate_id": "philippines-sotto-vice-president-confirmation",
+              "headline": "Vicente Sotto sworn in as Philippine vice president",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/da28c4cb3c5ddf58817cbd51cd6d2111"
+                },
+                {
+                  "name": "GMA News",
+                  "url": "https://www.gmanetwork.com/news/topstories/nation/1013585/tito-sotto-sworn-in-as-16th-philippine-vice-president/story/?just_in="
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_051f5d8983a5df4b006b2ce0efbe2487d2a4eb731020afd076",
+          "requestId": "req_a16233c679ed48cb91f6f96c31665cda",
+          "responseModel": "gpt-6.2-sol",
+          "reasoningTokens": 1552,
+          "inputTokens": 8667,
+          "outputTokens": 3566,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-23",
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 54073,
+          "attemptDurationMs": 54073,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v8"
+        }
+      }
     }
   }
 }
