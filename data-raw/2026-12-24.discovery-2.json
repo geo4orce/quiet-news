@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-24",
+  "batch": 2,
+  "captured_at": "2026-12-24T17:08:58.563Z",
+  "coverage": {
+    "from_hour": 6,
+    "through_hour": 12
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "UK Maritime Trade Operations corrected its initial report: an unidentified projectile struck a tug attached to an anchored tanker off Shinas at about 05:00 UTC, not the tanker itself. The tanker’s company security officer reported that all tanker crew members were safe. UKMTO reported no environmental impact and did not separately specify the status of the tug’s crew.",
+        "category": "Maritime security",
+        "title": "UKMTO says tug, not tanker, was struck off Shinas",
+        "event_date": "2026-12-24",
+        "candidate_id": "oman-shinas-anchored-tanker-incident",
+        "geography": "Off Shinas, Oman",
+        "sources": [
+          {
+            "name": "UK Maritime Trade Operations update reproduced by Defcon Level",
+            "url": "https://www.defconlevel.com/alert/2026-12-24-united-kingdom-maritime-trade-operations-unknown-projectile-strikes-tanker-near-shinas-oman"
+          },
+          {
+            "name": "Reuters via gCaptain",
+            "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+          }
+        ]
+      },
+      {
+        "summary": "India’s shipping minister said two Indian seafarers were missing and three were injured after a projectile struck the Nicaragua-flagged tanker MT Al Tarf off Oman. Eight other Indian crew members and one Bangladeshi crew member were evacuated safely, and the Omani Coast Guard was searching for the missing. UK Maritime Trade Operations placed the tanker strike north of Sohar at 07:00 UTC and said no environmental impact had been reported. This was separate from the strike that damaged a tug off Shinas.",
+        "category": "Maritime security",
+        "title": "Two seafarers missing and three injured after tanker strike off Oman",
+        "event_date": "2026-12-24",
+        "candidate_id": "oman-sohar-tanker-strike",
+        "geography": "Gulf of Oman, off Oman",
+        "sources": [
+          {
+            "name": "UK Maritime Trade Operations warning reproduced by Defcon Level",
+            "url": "https://www.defconlevel.com/alert/2026-12-24-ukmto-warning-268-26-ukmto-warning-268-26-attack-incident-date-24-dec-2026-incident-time-7-00-am-utc-0700z-source"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/amp/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063&offset=0"
+          },
+          {
+            "name": "Gulf News",
+            "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+          }
+        ]
+      },
+      {
+        "summary": "Ukraine and Russia accused each other of violating the first holiday truce, chiefly in frontline areas. Ukrainian President Volodymyr Zelenskyy reported Russian fire near the front but said Russia had not launched missiles, long-range drones or glide bombs since the truce began. Russia’s Defense Ministry said its forces were observing the truce and accused Ukraine of attacks. Ukrainian negotiator Davyd Arakhamia said a U.S. European Command monitoring mechanism was operating with Ukrainian and Russian representatives. European leaders called for a continuous ceasefire through January 8; no extension had been agreed.",
+        "category": "Diplomacy",
+        "title": "Ukraine and Russia allege truce violations as European leaders call for an extension",
+        "event_date": "2026-12-24",
+        "candidate_id": "ukraine-truce-monitoring-european-extension-call",
+        "geography": "Ukraine; Russia; Europe; United States",
+        "sources": [
+          {
+            "name": "European Council",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
+          },
+          {
+            "name": "Ukrainian National News",
+            "url": "https://unn.ua/en/amp/arahamiia-the-us-has-launched-a-mechanism-to-monitor-the-christmas-truce"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+          }
+        ]
+      },
+      {
+        "summary": "A unilateral 36-hour suspension of offensive operations ordered by Myanmar’s military was scheduled to begin at 6 p.m. local time (11:30 UTC) on December 24. Military-backed President Min Aung Hlaing announced the pause the previous day for Christmas and said security forces retained the right to act in self-defense. The announcement did not establish that opposing armed groups had agreed to the pause or that fighting had stopped nationwide.",
+        "category": "Conflict",
+        "title": "Myanmar military’s unilateral Christmas pause reaches scheduled start",
+        "event_date": "2026-12-24",
+        "candidate_id": "myanmar-christmas-military-pause",
+        "geography": "Myanmar",
+        "sources": [
+          {
+            "name": "Myanmar Ministry of Information",
+            "url": "https://www.moi.gov.mm/nlm/file-download/download/public/5736#page=2"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/c5b60b7011517c03617dc274fab1e07c"
+          },
+          {
+            "name": "Myanmar Now",
+            "url": "https://myanmar-now.org/en/news/myanmar-junta-announces-christmas-truce-amid-escalating-attacks-on-civilians/?height=500&inline=true&width=500"
+          }
+        ]
+      },
+      {
+        "summary": "A bombing at a funeral in Qambar Khel, in northwestern Pakistan’s Khyber Pakhtunkhwa province, killed at least 27 people and wounded about 20, police and rescue officials told the Associated Press. Provincial government spokesperson Samar Haroon Bilour gave the revised death toll after visiting a hospital.",
+        "category": "Public safety",
+        "title": "Bombing at funeral kills at least 27 in northwestern Pakistan",
+        "event_date": "2026-12-24",
+        "candidate_id": "pakistan-qambar-khel-funeral-bombing",
+        "geography": "Qambar Khel, Khyber Pakhtunkhwa, Pakistan",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/85b9b651ac246fdf24edbb4fc076f188"
+          }
+        ]
+      },
+      {
+        "summary": "New York City Emergency Management reported coastal flooding in low-lying areas around Thursday morning’s high tide. A road through Central Park flooded by late morning, and officials directed drivers to alternate routes. In Iowa, the state transportation department said a stretch of Interstate 35 toward Minnesota reopened after blowing and drifting snow kept it closed early Thursday.",
+        "category": "Weather",
+        "title": "Christmas Eve storm floods parts of New York City; Iowa’s I-35 reopens",
+        "event_date": "2026-12-24",
+        "candidate_id": "us-christmas-eve-storm-travel-impacts",
+        "geography": "New York City and Iowa, United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f"
+          },
+          {
+            "name": "New York City Emergency Management",
+            "url": "https://home4.nyc.gov/site/em/about/press-releases/20261222_pr-NYCEM-Issues-TA-Ahead-Of-Heavy-Rain-And-Gusty-Winds.page"
+          }
+        ]
+      },
+      {
+        "summary": "French President Emmanuel Macron said he spoke with Iranian President Masoud Pezeshkian and urged him to end actions Macron described as hostile to France. Macron did not specify which actions he meant and said France remained committed to negotiations on the crisis in the Middle East.",
+        "category": "Diplomacy",
+        "title": "Macron urges Iran’s president to end actions he calls hostile to France",
+        "event_date": "2026-12-24",
+        "candidate_id": "macron-pezeshkian-call",
+        "geography": "France; Iran",
+        "sources": [
+          {
+            "name": "Agence France-Presse via ABS-CBN News",
+            "url": "https://www.abs-cbn.com/news/world/2026/12/24/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france-2249"
+          },
+          {
+            "name": "Reuters via Arab News",
+            "url": "https://www.arabnews.com/world/macron-speaks-to-iran-president-to-condemn-hostile-actions-against-france-3017660"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-24"
+  },
+  "metadata": {
+    "responseId": "resp_0dcc51c5b8e776ba006b2d5164914c87d28214fbbe23e8cc87",
+    "requestId": "req_bdc010df12ae4e768482624defb17755",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 1239,
+    "inputTokens": 58950,
+    "outputTokens": 3416,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-24",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 73724,
+    "attemptDurationMs": 73724,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 12
+  }
+}
