@@ -645,13 +645,203 @@
         "request": {
           "fingerprint": "fad857fd1a2b869a07515f7dc65f83006e58493f616f282cac7c4bbaf466718f",
           "claimId": "2363e0c7-46c7-444a-b678-f0829f52e332",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-24T23:07:50.962Z",
           "responseId": "resp_0d42b1d4b7037c86006b2da5cb513887d28b3d9f96ccbaf71b"
         },
-        "result": null,
-        "observedAt": "2026-12-24T23:07:50.889Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "President Donald Trump told NBC News on Thursday that he would sign the Export Controls Modernization Act when it reached him, after previously raising concerns about the bill. The measure, already passed by Congress, would tighten restrictions on exports of advanced computing chips and chipmaking equipment to China. Trump announced his intent to sign; he did not announce that he had signed the bill.",
+                "category": "Trade policy",
+                "title": "Trump says he will sign bill tightening advanced chip export controls",
+                "event_date": "2026-12-24",
+                "candidate_id": "trump-chip-export-bill-signing-intent",
+                "geography": "United States; China",
+                "sources": [
+                  {
+                    "name": "NBC News",
+                    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+                  },
+                  {
+                    "name": "CBS News",
+                    "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
+                  }
+                ]
+              },
+              {
+                "summary": "New York officials announced a deal on large data centers after Gov. Kathy Hochul signed the Responsible Data Center Development Act. State Sen. Kristen Gonzalez, the bill’s sponsor, said Thursday that it had been signed the previous night. She said the law extends the permitting moratorium through the end of 2027 and provides for public hearings, community benefit agreements and a separate utility customer class for large data centers.",
+                "category": "State policy",
+                "title": "New York officials announce data center agreement after governor signs bill",
+                "event_date": "2026-12-24",
+                "candidate_id": "new-york-data-center-moratorium-agreement",
+                "geography": "New York, United States",
+                "sources": [
+                  {
+                    "name": "New York State Senate, Sen. Kristen Gonzalez",
+                    "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing"
+                  },
+                  {
+                    "name": "Gothamist",
+                    "url": "https://tollbit.gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+                  }
+                ]
+              },
+              {
+                "summary": "UK Maritime Trade Operations said Thursday it had received a report of a maritime security incident involving a tanker leaving the Strait of Hormuz northeast of Khasab. The vessel’s master said all crew were safe and accounted for. No environmental impact was reported. The agency’s account did not establish what happened or whether the tanker was damaged. The report was separate from the incidents off Shinas and Sohar.",
+                "category": "Maritime security",
+                "title": "UKMTO reports separate tanker incident near Khasab",
+                "event_date": "2026-12-24",
+                "candidate_id": "oman-khasab-tanker-incident",
+                "geography": "Strait of Hormuz, off Oman",
+                "sources": [
+                  {
+                    "name": "Agence France-Presse via Dawn",
+                    "url": "https://www.dawn.com/news/2053511/ukmto-reports-maritime-security-incident-off-oman"
+                  },
+                  {
+                    "name": "Clearwater Dynamics",
+                    "url": "https://www.cwdynamics.com/alerts/alert/33785?page=15"
+                  }
+                ]
+              },
+              {
+                "summary": "UK Maritime Trade Operations corrected its initial report: an unidentified projectile struck a tug attached to an anchored tanker off Shinas at about 05:00 UTC, not the tanker itself. The tanker’s company security officer reported that all tanker crew members were safe. UKMTO reported no environmental impact and did not separately specify the status of the tug’s crew.",
+                "category": "Maritime security",
+                "title": "UKMTO says tug, not tanker, was struck off Shinas",
+                "event_date": "2026-12-24",
+                "candidate_id": "oman-shinas-anchored-tanker-incident",
+                "geography": "Off Shinas, Oman",
+                "sources": [
+                  {
+                    "name": "UK Maritime Trade Operations, Warning 267-26 Update 001",
+                    "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26-update_001.pdf?rev=6c3b07f47f6a4a8fac7c40c42db711a5#page=1"
+                  },
+                  {
+                    "name": "Reuters via gCaptain",
+                    "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+                  }
+                ]
+              },
+              {
+                "summary": "Ukraine and Russia accused each other of violating the first holiday truce. President Volodymyr Zelenskyy reported Russian fire near the front but said Russia had not launched missiles, long-range drones or glide bombs since the truce began. Kramatorsk officials attributed a power outage to a Russian strike on critical infrastructure; the Associated Press could not independently verify either side’s allegations. Ukrainian negotiator Davyd Arakhamia said a U.S.-led monitoring mechanism was operating. European leaders called for a continuous ceasefire through January 8, while the Kremlin said only the three previously announced pauses had been agreed.",
+                "category": "Diplomacy",
+                "title": "Ukraine and Russia allege truce violations; Kremlin says no extension agreed",
+                "event_date": "2026-12-24",
+                "candidate_id": "ukraine-truce-monitoring-european-extension-call",
+                "geography": "Ukraine; Russia; Europe; United States",
+                "sources": [
+                  {
+                    "name": "European Council",
+                    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
+                  },
+                  {
+                    "name": "Ukrainian National News",
+                    "url": "https://unn.ua/en/amp/arahamiia-the-us-has-launched-a-mechanism-to-monitor-the-christmas-truce"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
+                  },
+                  {
+                    "name": "Reuters via StreetInsider",
+                    "url": "https://new.streetinsider.com/Reuters/US%2Bto%2Bmonitor%2BChristmas%2Bceasefire%2Bin%2BUkraine,%2BKyiv%2Bsays/27514178.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Ukraine’s Coordination Headquarters for the Treatment of Prisoners of War said it received 251 bodies and sets of remains that Russia identified as Ukrainian service members. Ukrainian authorities had yet to verify their identities. Belarusian state news agency BelTA reported that Russia received 22 bodies in return and that the exchange took place at a crossing on the Belarus–Ukraine border.",
+                "category": "Humanitarian affairs",
+                "title": "Ukraine receives 251 bodies and sets of remains in exchange with Russia",
+                "event_date": "2026-12-24",
+                "candidate_id": "ukraine-russia-december-remains-exchange",
+                "geography": "Ukraine; Russia; Belarus",
+                "sources": [
+                  {
+                    "name": "Hromadske",
+                    "url": "https://hromadske.ua/en/amp/viyskovi/276494-ukraine-receives-251-bodies-in-latest-repatriation-of-war-dead"
+                  },
+                  {
+                    "name": "Anadolu Agency",
+                    "url": "https://mobil.aa.com.tr/en/russia-ukraine-war/russia-ukraine-exchange-bodies-of-273-soldiers-during-christmas-ceasefire/4169970"
+                  }
+                ]
+              },
+              {
+                "summary": "New York City Emergency Management reported coastal flooding around Thursday morning’s high tide, and a road through Central Park flooded by late morning. The FAA said high winds temporarily grounded flights at New York City-area airports. Iowa’s transportation department said a stretch of Interstate 35 toward Minnesota reopened after blowing and drifting snow forced it to close. On Thursday afternoon, PowerOutage.com listed about 250,000 utility customers without power nationwide, the Associated Press reported.",
+                "category": "Weather",
+                "title": "Christmas Eve storms disrupt flights and flood roads",
+                "event_date": "2026-12-24",
+                "candidate_id": "us-christmas-eve-storm-travel-impacts",
+                "geography": "United States, including New York, New Jersey and Iowa",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f"
+                  },
+                  {
+                    "name": "New York City Emergency Management",
+                    "url": "https://home4.nyc.gov/site/em/about/press-releases/20261222_pr-NYCEM-Issues-TA-Ahead-Of-Heavy-Rain-And-Gusty-Winds.page"
+                  },
+                  {
+                    "name": "ABC News",
+                    "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+                  }
+                ]
+              },
+              {
+                "summary": "Pope Leo XIV celebrated Christmas Eve Mass at St. Peter’s Basilica, his second Christmas Eve Mass as pope. In his homily, he spoke about the birth of Jesus in Bethlehem, contrasting the birth of a child with the wars and fears of the time.",
+                "category": "Religion",
+                "title": "Pope Leo XIV celebrates Christmas Eve Mass at St. Peter’s Basilica",
+                "event_date": "2026-12-24",
+                "candidate_id": "vatican-pope-leo-christmas-eve-mass",
+                "geography": "Vatican City",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/christmas-eve-bethlehem-palestinians-israel-eisenkot-33ce245cdd17082c8544603ff3b6232a"
+                  },
+                  {
+                    "name": "Vatican News",
+                    "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-s-set-to-preside-at-liturgies-throughout-christmas.html"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-24"
+          },
+          "metadata": {
+            "responseId": "resp_0d42b1d4b7037c86006b2da5cb513887d28b3d9f96ccbaf71b",
+            "requestId": "req_39819fce0d3f48428575aff715cc4c40",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1238,
+            "inputTokens": 59996,
+            "outputTokens": 3688,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-24",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 69453,
+            "attemptDurationMs": 69453,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 18
+          }
+        },
+        "observedAt": "2026-12-24T23:07:50.889Z",
+        "capturedAt": "2026-12-24T23:09:00.416Z"
       }
     ],
     "sift": null
