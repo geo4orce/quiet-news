@@ -645,10 +645,10 @@
         "request": {
           "fingerprint": "fad857fd1a2b869a07515f7dc65f83006e58493f616f282cac7c4bbaf466718f",
           "claimId": "2363e0c7-46c7-444a-b678-f0829f52e332",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-24T23:07:50.962Z",
-          "responseId": null
+          "responseId": "resp_0d42b1d4b7037c86006b2da5cb513887d28b3d9f96ccbaf71b"
         },
         "result": null,
         "observedAt": "2026-12-24T23:07:50.889Z"
