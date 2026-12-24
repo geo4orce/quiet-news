@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-23",
+  "batch": 4,
+  "captured_at": "2026-12-24T08:09:47.605Z",
+  "coverage": {
+    "from_hour": 18,
+    "through_hour": 24
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "Iowa reopened the closed stretch of I-80 between Council Bluffs and West Des Moines and the I-880 connection to I-29 at about 8 p.m. Central time on December 23. The Iowa Department of Transportation said I-35 would remain closed overnight from Ames to the Minnesota state line because crews had not been able to clear it safely.",
+        "category": "Transportation",
+        "title": "Iowa reopens I-80 and I-880 after blizzard; I-35 remains closed",
+        "event_date": "2026-12-23",
+        "candidate_id": "iowa-reopens-i80-and-i880-after-blizzard",
+        "geography": "Iowa, United States",
+        "sources": [
+          {
+            "name": "Iowa Department of Transportation",
+            "url": "https://iowadot.gov/news/2026-12-23/iowa-dot-reopening-i-80-8pm-following-blizzard-i-35-remain-closed-overnight"
+          },
+          {
+            "name": "KCRG",
+            "url": "https://www.kcrg.com/2026/12/24/i-80-reopened-i-35-remain-closed-overnight-dot-says/"
+          }
+        ]
+      },
+      {
+        "summary": "More than 10,000 flights had been delayed across the United States and more than 400 canceled by Wednesday night, the Associated Press reported, as winter weather disrupted holiday travel. FlightAware showed large numbers of delays at airports including Chicago O’Hare and hubs in Atlanta and Dallas.",
+        "category": "Transportation",
+        "title": "U.S. flight delays exceed 10,000 during holiday travel disruptions",
+        "event_date": "2026-12-23",
+        "candidate_id": "us-holiday-flight-delays-december-23",
+        "geography": "United States",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f"
+          }
+        ]
+      },
+      {
+        "summary": "U.S. District Judge Rodolfo Ruiz dismissed a lawsuit challenging the transfer of public land for Donald Trump’s proposed presidential library in Miami. Ruiz found that the plaintiffs had not shown that the project would cause them actual and imminent harm. The ruling did not decide their claim that the land transfer conferred an unconstitutional financial benefit.",
+        "category": "Courts",
+        "title": "Federal judge dismisses challenge to Trump presidential library in Miami",
+        "event_date": "2026-12-23",
+        "candidate_id": "miami-trump-library-land-transfer-lawsuit-dismissed",
+        "geography": "Miami, Florida, United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/US%2Bjudge%2Bdismisses%2Blawsuit%2Bto%2Bblock%2BTrump%27s%2Bpresidential%2Blibrary%2Bin%2BFlorida%C2%A0%2B%C2%A0/27514098.html"
+          }
+        ]
+      },
+      {
+        "summary": "Wilber Rafael Garces Perez, a Venezuelan man shot by a federal immigration agent in Austin in September, was released from federal custody Wednesday after three months in detention, his lawyer said. He had pleaded guilty the previous week to misdemeanor simple assault on a federal officer and was sentenced to time served.",
+        "category": "Immigration",
+        "title": "Man shot by immigration agent in Austin released from federal custody",
+        "event_date": "2026-12-23",
+        "candidate_id": "austin-garces-perez-released-from-federal-custody",
+        "geography": "Austin, Texas, United States",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Venezuelan%2Bman%2Bshot%2Bby%2BUS%2Bimmigration%2Bagent%2Bin%2BTexas%2Bis%2Breleased%2Bfrom%2Bfederal%2Bcustody/27514100.html"
+          }
+        ]
+      },
+      {
+        "summary": "Both chambers of Congress confirmed Vicente “Tito” Sotto III as vice president after President Ferdinand Marcos Jr. nominated him to replace Sara Duterte, whom the Senate impeachment court removed on December 17. Supreme Court Senior Associate Justice Marvic Leonen then administered Sotto’s oath on the morning of December 24 in Manila, still December 23 in New York.",
+        "category": "Government",
+        "title": "Vicente Sotto sworn in as Philippine vice president after congressional confirmation",
+        "event_date": "2026-12-23",
+        "candidate_id": "philippines-sotto-vice-president-confirmation",
+        "geography": "Manila, Philippines",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/da28c4cb3c5ddf58817cbd51cd6d2111"
+          },
+          {
+            "name": "GMA News",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/1013585/tito-sotto-sworn-in-as-16th-philippine-vice-president/story/?just_in="
+          }
+        ]
+      },
+      {
+        "summary": "Malaysia’s palace said King Sultan Ibrahim directed ministers and deputy ministers who sought to resign to remain in their posts for government stability. The directive came on December 24 in Malaysia, still December 23 in New York, after the Barisan Nasional coalition withdrew its support for Prime Minister Anwar Ibrahim and its officeholders submitted resignation letters.",
+        "category": "Government",
+        "title": "Malaysia’s king directs ministers who submitted resignations to stay in office",
+        "event_date": "2026-12-23",
+        "candidate_id": "malaysia-king-directs-resigning-ministers-to-stay",
+        "geography": "Malaysia",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Malaysia%27s%2Bking%2Borders%2Bcabinet%2Bministers%2Bwho%2Bquit%2Bto%2Bremain%2Bin%2Bgovernment/27514073.html"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/asia/malaysia-king-rejects-umno-bn-cabinet-resignations-anwar-ibrahim-6735221"
+          }
+        ]
+      },
+      {
+        "summary": "Bahrain’s Interior Ministry issued a security alert urging residents to seek shelter, then said the threat had passed. The alerts came early December 24 in Bahrain, while it was still December 23 in New York. The ministry did not specify the nature or source of the threat.",
+        "category": "Public safety",
+        "title": "Bahrain issues all-clear after brief security alert",
+        "event_date": "2026-12-23",
+        "candidate_id": "bahrain-issues-all-clear-after-security-alert",
+        "geography": "Bahrain",
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Bahrain%2Bsays%2Bthreat%2Bhas%2Bpassed%2Bafter%2Bissuing%2Bsecurity%2Balert/27514020.html"
+          }
+        ]
+      },
+      {
+        "summary": "The U.S. State Department called for Hong Kong authorities to release jailed Apple Daily founder Jimmy Lai on humanitarian grounds after the Financial Times and Hong Kong media reported that he had been hospitalized. Hong Kong authorities did not confirm the hospitalization to Reuters, citing restrictions on releasing detainees’ private information.",
+        "category": "Human rights",
+        "title": "U.S. urges humanitarian release of Jimmy Lai after hospitalization reports",
+        "event_date": "2026-12-23",
+        "candidate_id": "us-urges-jimmy-lai-humanitarian-release",
+        "geography": "Hong Kong; United States",
+        "sources": [
+          {
+            "name": "Reuters via WHBL",
+            "url": "https://whbl.com/2026/12/23/us-urges-humanitarian-release-of-jailed-hong-kong-activist-jimmy-lai/"
+          }
+        ]
+      },
+      {
+        "summary": "Peruvian authorities intensified the search for victims of the December 21 mudslide that buried vehicles on a highway near San Gabán. Civil defense officials raised the confirmed death toll to 61 on Wednesday and reported 60 people still missing.",
+        "category": "Disaster",
+        "title": "Peru intensifies search as San Gabán mudslide death toll reaches 61",
+        "event_date": "2026-12-23",
+        "candidate_id": "peru-san-gaban-mudslide-search-and-toll-update",
+        "geography": "San Gabán, Puno, Peru",
+        "sources": [
+          {
+            "name": "Associated Press via Local 10",
+            "url": "https://www.local10.com/espanol/2026/12/23/peru-intensifica-la-busqueda-de-victimas-de-deslizamiento-que-dejo-al-menos-54-muertos/"
+          },
+          {
+            "name": "Agence France-Presse via TV5MONDE",
+            "url": "https://information.tv5monde.com/international/le-bilan-de-la-coulee-de-boue-dans-les-andes-au-perou-salourdit-61-morts-2850252"
+          }
+        ]
+      },
+      {
+        "summary": "The UN General Assembly appointed Catherine Pollard of Guyana as caretaker secretary-general from January 1 through February 28, 2027. She took the oath on December 23. Pollard will be the first woman to lead the organization while the Security Council continues its search for a permanent successor to António Guterres.",
+        "category": "International organizations",
+        "title": "UN General Assembly appoints Catherine Pollard caretaker secretary-general",
+        "event_date": "2026-12-23",
+        "candidate_id": "un-appoints-catherine-pollard-caretaker-secretary-general",
+        "geography": "United Nations headquarters, New York, United States",
+        "sources": [
+          {
+            "name": "United Nations in the Caribbean",
+            "url": "https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/0f15911af66bf8e17f5c923582916725"
+          }
+        ]
+      },
+      {
+        "summary": "The French presidential palace announced that the first round of the 2027 presidential election would move from April 18 to April 11, with a runoff if needed on April 25 instead of May 2. The change followed objections to holding the runoff the day after May Day demonstrations.",
+        "category": "Elections",
+        "title": "France moves 2027 presidential election dates forward by a week",
+        "event_date": "2026-12-23",
+        "candidate_id": "france-moves-2027-presidential-election-forward",
+        "geography": "France",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/74736d73915f5c116636f1e6e7b106aa"
+          },
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://www.marketscreener.com/news/france-bring-presidential-election-forward-a-week-ce7959dade88f224"
+          }
+        ]
+      },
+      {
+        "summary": "Qatar’s Foreign Ministry blamed Iran for the December 22 strike on the liquefied natural gas carrier Al Shamal in the Gulf. The vessel’s co-owner, Nakilat, had previously said it was struck by an unidentified object. Qatar’s December 23 statement was an attribution of responsibility for the previous day’s incident, not a report of another strike.",
+        "category": "Maritime security",
+        "title": "Qatar blames Iran for strike on LNG carrier Al Shamal",
+        "event_date": "2026-12-23",
+        "candidate_id": "qatar-attributes-al-shamal-strike-to-iran",
+        "geography": "Qatar; Iran; Persian Gulf",
+        "sources": [
+          {
+            "name": "Qatar Ministry of Foreign Affairs",
+            "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
+          },
+          {
+            "name": "The Express Tribune",
+            "url": "https://tribune.com.pk/story/2647025/trump-says-us-has-no-immediate-plan-on-iran-at-meeting-with-israels-eisenkot"
+          }
+        ]
+      },
+      {
+        "summary": "Iraqi military officials reported a third tanker hit by drones on Wednesday, updating earlier accounts of two strikes. They identified the vessels as Floria, MT Wildebeest and Stella and reported material damage but no casualties. The officials did not identify who was responsible.",
+        "category": "Maritime security",
+        "title": "Iraq reports drone attacks on three oil tankers off Basra",
+        "event_date": "2026-12-23",
+        "candidate_id": "iraq-two-oil-tankers-struck-off-basra",
+        "geography": "Off Basra, Iraq",
+        "sources": [
+          {
+            "name": "Anadolu Agency, citing the Iraqi News Agency",
+            "url": "https://m.aa.com.tr/en/middle-east/3rd-tanker-attacked-in-iraqi-waters-off-basra-in-a-single-day/4169081"
+          },
+          {
+            "name": "Emirates News Agency",
+            "url": "https://www.wam.ae/en/article/17laduj-drones-target-three-oil-tankers-off-basra-iraq"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50"
+          }
+        ]
+      },
+      {
+        "summary": "Gaza’s Health Ministry said Israeli strikes killed five people across the Gaza Strip on Wednesday, including one of its engineers. The Associated Press separately reported three deaths in central Gaza, in the Maghazi and Nuseirat refugee camps and in Zawaida. The figures cover different geographic scopes and are not additive. Israel’s military said its strikes targeted militants.",
+        "category": "War",
+        "title": "Gaza Health Ministry reports five killed in Israeli strikes across the territory",
+        "event_date": "2026-12-23",
+        "candidate_id": "central-gaza-strikes-three-deaths",
+        "geography": "Gaza Strip",
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/world-news/israeli-strikes-kill-five-people-in-gaza-health-ministry-says-5102243"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50"
+          }
+        ]
+      },
+      {
+        "summary": "Russian missiles and drones struck Kyiv and other parts of Ukraine from Tuesday night into Wednesday. Reuters reported at least 20 deaths across the full barrage, based on local authority reports, compared with the 17 reported by the Associated Press. Kyiv authorities reported damage to the Podilskyi Bridge and disruptions to electric public transport. The International Committee of the Red Cross said a drone hit its Kyiv offices, injuring one staff member and putting parts of the building out of use.",
+        "category": "War",
+        "title": "Russian barrage kills at least 20 across Ukraine, Reuters reports",
+        "event_date": "2026-12-23",
+        "candidate_id": "kyiv-morning-strikes-transport-disruption",
+        "geography": "Ukraine",
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/world-news/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire-5102051"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-kyiv-missiles-attack-16ed459d78e231239a6012df8f8ef2d6"
+          },
+          {
+            "name": "International Committee of the Red Cross",
+            "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured"
+          },
+          {
+            "name": "Hromadske",
+            "url": "https://hromadske.ua/en/war/276403-russian-ballistic-missile-attacks-halt-electric-public-transport-in-kyiv-kill-at-least-two"
+          }
+        ]
+      },
+      {
+        "summary": "Hezbollah supporters blocked roads in and around Beirut, including both routes to the main airport, to protest government decisions on disarmament and the referral of a seized explosives shipment case to the Judicial Council. Lebanese media reported that the army reopened roads around midday. Prime Minister Nawaf Salam called for firmer enforcement. A Christmas tree in Martyrs’ Square was set on fire; the Hezbollah-affiliated committee organizing the protests denied that demonstrators set it ablaze.",
+        "category": "Protests",
+        "title": "Lebanese army reopens Beirut routes after Hezbollah supporters block roads",
+        "event_date": "2026-12-23",
+        "candidate_id": "lebanon-hezbollah-morning-roadblocks",
+        "geography": "Beirut and surrounding areas, Lebanon",
+        "sources": [
+          {
+            "name": "L’Orient Today",
+            "url": "https://today.lorientlejour.com/article/1558686/hezbollah-supporters-stage-surprise-early-road-blocks-in-beirut-and-other-regions-martyrs-square-christmas-tree-set-ablaze-live.html"
+          },
+          {
+            "name": "L’Orient Today evening recap",
+            "url": "https://today.lorientlejour.com/article/1558766/evening-recap-hezbollah-roadblocks-first-commercial-flight-at-qleiaat-eisenkot-sends-warning-to-iran.html"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/4a02681869b3bb1634b5344bb817d4d2"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-23"
+  },
+  "metadata": {
+    "responseId": "resp_0a168ede0bf74f18006b2cd2d78c0487d281b343a22be7f959",
+    "requestId": "req_aac9bca950f74d2d9c2463fe2270874f",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 1981,
+    "inputTokens": 90053,
+    "outputTokens": 6210,
+    "webSearchCalls": 11,
+    "stage": "discovery",
+    "targetDate": "2026-12-23",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 120855,
+    "attemptDurationMs": 120855,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 24
+  }
+}
