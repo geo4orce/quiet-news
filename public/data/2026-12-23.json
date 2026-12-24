@@ -1,0 +1,99 @@
+{
+  "edition_date": "2026-12-23",
+  "published_at": "2026-12-24T09:08:52.442Z",
+  "expires_at": "2026-12-25T10:00:00.000Z",
+  "stories": [
+    {
+      "headline": "Trump signs five-year farm bill into law",
+      "body": "President Donald Trump signed the first comprehensive farm bill since 2018. The five-year law updates farm subsidies and loan limits and allows year-round sales of gasoline containing 15% ethanol.\n\nIt also delays until October 2029 a requirement that states pay part of the cost of federal food assistance benefits under the Supplemental Nutrition Assistance Program, or SNAP.",
+      "sources": [
+        {
+          "name": "The White House",
+          "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
+        }
+      ]
+    },
+    {
+      "headline": "U.S. and China extend trade truce through July",
+      "body": "The United States and China agreed to extend their trade truce by six months, through July 10, Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said. The extension keeps existing tariff concessions and a pause on some Chinese rare-earth export restrictions in place.\n\nThe agreement is separate from the bill Congress passed that would restrict exports of advanced chips to China. That bill has not become law.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+        }
+      ]
+    },
+    {
+      "headline": "Russian strikes kill at least 20 across Ukraine",
+      "body": "Russian missiles and drones struck Kyiv and other parts of Ukraine from Tuesday night into Wednesday. At least 20 people were killed, Reuters reported, citing local authorities.\n\nKyiv officials reported damage to the Podilskyi Bridge and disruptions to electric public transit. The International Committee of the Red Cross said a drone hit its Kyiv offices, injuring one employee and leaving parts of the building unusable.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/world-news/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire-5102051"
+        },
+        {
+          "name": "International Committee of the Red Cross",
+          "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured"
+        },
+        {
+          "name": "Hromadske",
+          "url": "https://hromadske.ua/en/war/276403-russian-ballistic-missile-attacks-halt-electric-public-transport-in-kyiv-kill-at-least-two"
+        }
+      ]
+    },
+    {
+      "headline": "Russia–Ukraine holiday ceasefire period begins",
+      "body": "The first of three 48-hour holiday ceasefire periods agreed to by Russia and Ukraine began around 11 p.m. Wednesday in Kyiv, or 4 p.m. Eastern time. The United States brokered the agreement.\n\nBoth defense ministries said they would observe the ceasefire but reserved the right to respond to violations. It was not clear whether fighting had stopped across the front.",
+      "sources": [
+        {
+          "name": "Office of the President of Ukraine",
+          "url": "https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945"
+        },
+        {
+          "name": "BBC News via AOL",
+          "url": "https://www.aol.com/articles/ukraine-russia-two-day-christmas-210705000.html"
+        }
+      ]
+    },
+    {
+      "headline": "Nigerian court upholds ruling voiding Atiku’s nomination",
+      "body": "Nigeria’s Court of Appeal upheld a ruling invalidating the leadership of the opposition African Democratic Congress and decisions it made, including the nomination of former Vice President Atiku Abubakar for the January 16 presidential election, according to Reuters and Channels Television.\n\nThe party’s campaign said it would appeal to the Supreme Court and disputed that the ruling directly decided whether Atiku could run.",
+      "sources": [
+        {
+          "name": "Channels Television",
+          "url": "https://www.channelstv.com/2026/12/23/appeal-court-upholds-judgement-sacking-mark-led-adc-exco-voiding-atikus-candidacy/"
+        },
+        {
+          "name": "Reuters via KTWB",
+          "url": "https://ktwb.com/2026/12/23/nigerian-appeals-court-upholds-annulment-of-atikus-presidential-nomination/"
+        },
+        {
+          "name": "TheCable",
+          "url": "https://www.thecable.ng/adc-heads-to-supreme-court-over-appeal-court-judgment-nullifying-mark-led-leadership-insists-atiku-remains-candidate/"
+        }
+      ]
+    },
+    {
+      "headline": "Vicente Sotto sworn in as Philippine vice president",
+      "body": "Vicente “Tito” Sotto III took office as Philippine vice president after both chambers of Congress confirmed him. President Ferdinand Marcos Jr. nominated Sotto to replace Sara Duterte, whom the Senate, sitting as an impeachment court, removed from office on December 17. Sotto took the oath Thursday morning in Manila, while it was still Wednesday in the eastern United States.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/da28c4cb3c5ddf58817cbd51cd6d2111"
+        },
+        {
+          "name": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1013585/tito-sotto-sworn-in-as-16th-philippine-vice-president/story/?just_in="
+        }
+      ]
+    }
+  ]
+}
