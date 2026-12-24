@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-24",
+  "batch": 1,
+  "captured_at": "2026-12-24T11:08:47.870Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "France, Germany, Italy, Poland, the United Kingdom and the heads of the European Council and European Commission jointly called for the three holiday truces to become one continuous ceasefire through January 8. They said they were ready to join talks with the United States, Ukraine and Russia. Separately, Ukrainian negotiator Davyd Arakhamia said a U.S. European Command mechanism to monitor the truce was operating with Ukrainian and Russian representatives. The European statement was a proposal, not an agreed extension.",
+        "category": "Diplomacy",
+        "title": "European leaders call for continuous Ukraine ceasefire; Kyiv reports monitoring has begun",
+        "event_date": "2026-12-24",
+        "candidate_id": "ukraine-truce-monitoring-european-extension-call",
+        "geography": "Ukraine; Russia; Europe; United States",
+        "sources": [
+          {
+            "name": "European Council",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
+          },
+          {
+            "name": "Ukrainian National News",
+            "url": "https://unn.ua/en/amp/arahamiia-the-us-has-launched-a-mechanism-to-monitor-the-christmas-truce"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
+          }
+        ]
+      },
+      {
+        "summary": "Malaysia's United Malays National Organisation declared itself part of the opposition. Secretary-General Asyraf Wajdi Dusuki said seven ministers and five deputy ministers had formally submitted resignations, despite King Sultan Ibrahim's earlier directive that ministers remain in office. Investment, Trade and Industry Minister Johari Abdul Ghani, an UMNO vice president, said separately that he would comply with the king's directive and stay in office.",
+        "category": "Politics",
+        "title": "Malaysia’s UMNO declares itself in opposition after king directs ministers to stay",
+        "event_date": "2026-12-24",
+        "candidate_id": "malaysia-umno-opposition-declaration",
+        "geography": "Malaysia",
+        "sources": [
+          {
+            "name": "Malay Mail via Yahoo News Malaysia",
+            "url": "https://malaysia.news.yahoo.com/umno-declares-itself-part-opposition-072100061.html"
+          },
+          {
+            "name": "Scoop",
+            "url": "https://www.scoop.my/news/306327/umno-defies-agongs-decree-insists-its-ministers-have-quit-government/"
+          },
+          {
+            "name": "MalaysiaNow",
+            "url": "https://www.malaysianow.com/news/2026/12/24/in-loke-style-royal-order-for-u-turn-bn-ministers-told-to-return-to-anwars-cabinet"
+          }
+        ]
+      },
+      {
+        "summary": "The Seoul High Court increased Unification Church leader Han Hak-ja’s prison sentence from 24 to 28 months in a case involving illegal political contributions and gifts prosecutors said were intended to secure favors from former President Yoon Suk Yeol’s administration. Han had denied wrongdoing. It was not immediately clear whether she would appeal to South Korea’s Supreme Court.",
+        "category": "Courts",
+        "title": "Seoul appeals court increases Unification Church leader’s sentence to 28 months",
+        "event_date": "2026-12-24",
+        "candidate_id": "seoul-han-hak-ja-appeal-sentence",
+        "geography": "Seoul, South Korea",
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/world-news/seoul-court-orders-28-months-jail-for-unification-church-leader-5103713"
+          },
+          {
+            "name": "The Chosun Daily",
+            "url": "https://www.chosun.com/english/national-en/2026/12/24/ENENU462UNCCFM4ODDOQSDVLGU/"
+          }
+        ]
+      },
+      {
+        "summary": "UK Maritime Trade Operations reported an unidentified projectile strike involving a tanker at anchor off Shinas at approximately 05:00 UTC. All crew were reported safe. The initial advisory described the tanker as having been struck; the Associated Press reported that a tugboat attached to the anchored vessel was damaged.",
+        "category": "Maritime security",
+        "title": "Projectile strike reported near anchored tanker off Shinas, Oman",
+        "event_date": "2026-12-24",
+        "candidate_id": "oman-shinas-anchored-tanker-incident",
+        "geography": "Off Shinas, Oman",
+        "sources": [
+          {
+            "name": "UK Maritime Trade Operations",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26.pdf?rev=507bd82314e340088e689b501636b179#page=1"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
+          }
+        ]
+      },
+      {
+        "summary": "UK Maritime Trade Operations said local authorities reported that an unidentified projectile struck an anchored tanker north of Sohar at 07:00 UTC, resulting in multiple casualties. The notice did not specify how many people were killed or injured and said no environmental impact had been reported.",
+        "category": "Maritime security",
+        "title": "Multiple casualties reported after projectile strikes tanker off Sohar, Oman",
+        "event_date": "2026-12-24",
+        "candidate_id": "oman-sohar-tanker-strike",
+        "geography": "Off Sohar, Oman",
+        "sources": [
+          {
+            "name": "UK Maritime Trade Operations warning reproduced by Defcon Level",
+            "url": "https://www.defconlevel.com/alert/2026-12-24-ukmto-warning-268-26-ukmto-warning-268-26-attack-incident-date-24-dec-2026-incident-time-7-00-am-utc-0700z-source"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/"
+          }
+        ]
+      },
+      {
+        "summary": "Hezbollah announced it would pause anti-government protests and roadblocks on December 24 and 25 for Christmas. Supporters had been demonstrating for more than three weeks amid a dispute with Lebanon’s government over efforts to disarm the group. The announcement did not resolve that dispute.",
+        "category": "Politics",
+        "title": "Hezbollah announces two-day pause in Lebanese protests and roadblocks",
+        "event_date": "2026-12-24",
+        "candidate_id": "lebanon-hezbollah-christmas-protest-pause",
+        "geography": "Lebanon",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
+          }
+        ]
+      },
+      {
+        "summary": "Thousands gathered in Bethlehem’s Manger Square for Christmas Eve celebrations, including a parade of scout bands, the Associated Press reported. Bethlehem canceled its public Christmas celebrations in the first two years of the Gaza war and resumed them on a smaller scale in 2025.",
+        "category": "Culture",
+        "title": "Thousands gather in Bethlehem for Christmas Eve celebrations",
+        "event_date": "2026-12-24",
+        "candidate_id": "bethlehem-christmas-eve-gathering",
+        "geography": "Bethlehem, West Bank",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/christmas-eve-bethlehem-palestinians-israel-eisenkot-33ce245cdd17082c8544603ff3b6232a"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-24"
+  },
+  "metadata": {
+    "responseId": "resp_02f6a321efaec4f7006b2cfd0404ec87d2add85b1105830947",
+    "requestId": "req_28805e6db69544a59b13830e6024a55a",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 1237,
+    "inputTokens": 48970,
+    "outputTokens": 3146,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-24",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 63723,
+    "attemptDurationMs": 63723,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
