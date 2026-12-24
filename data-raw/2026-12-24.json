@@ -369,10 +369,10 @@
         "request": {
           "fingerprint": "a1e10b952cd2c5464a4ac80b394d3be1165617611bb42f9b5ee7d43f55e0b6fd",
           "claimId": "717e0141-d163-40d0-9e90-b5fda5f1179e",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-24T17:07:44.839Z",
-          "responseId": null
+          "responseId": "resp_0dcc51c5b8e776ba006b2d5164914c87d28214fbbe23e8cc87"
         },
         "result": null,
         "observedAt": "2026-12-24T17:07:44.804Z"
