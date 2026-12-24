@@ -775,10 +775,10 @@
         "request": {
           "fingerprint": "f12611424ae1335d3983d1bc70f3fe8a0614064b968d76ed845e316f48bb54e7",
           "claimId": "eb182ec9-9f92-4bd9-ae0f-35dc61f14745",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-24T08:07:46.750Z",
-          "responseId": null
+          "responseId": "resp_0a168ede0bf74f18006b2cd2d78c0487d281b343a22be7f959"
         },
         "result": null,
         "observedAt": "2026-12-24T08:07:46.656Z"
