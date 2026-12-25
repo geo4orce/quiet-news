@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-25",
+  "batch": 1,
+  "captured_at": "2026-12-25T11:08:28.164Z",
+  "coverage": {
+    "from_hour": 0,
+    "through_hour": 6
+  },
+  "output": {
+    "candidates": [
+      {
+        "summary": "The National Water Prediction Service recorded the Yantic River at 14.29 feet early Friday, above major flood stage. Mandatory evacuations remained in effect for designated areas of Norwich, Bozrah and Franklin after being ordered Thursday evening. The 14.29-foot reading was an observation, not a confirmed crest.",
+        "category": "Weather",
+        "title": "Yantic River measures 14.29 feet during major flooding",
+        "event_date": "2026-12-25",
+        "candidate_id": "yantic-river-christmas-morning-flood-level",
+        "geography": "New London County, Connecticut, United States",
+        "sources": [
+          {
+            "name": "Eastern CT News",
+            "url": "https://easternctnews.com/story/eastern-ct-christmas-eve-rain-wind-dec2026"
+          },
+          {
+            "name": "National Weather Service",
+            "url": "https://www.ready.noaa.gov/ready2-bin/state.pl?product=warn&state=ct"
+          }
+        ]
+      },
+      {
+        "summary": "Ausgrid data showed about 13,400 customers affected by unplanned power outages at 5 p.m. local time Friday, mostly in the Sydney basin, after heavy rain and damaging winds hit coastal New South Wales. Earlier that day, the New South Wales State Emergency Service reported responding to 850 incidents, including nine flood rescues.",
+        "category": "Weather",
+        "title": "Christmas Day storms leave thousands without power around Sydney",
+        "event_date": "2026-12-25",
+        "candidate_id": "nsw-christmas-storm-outages",
+        "geography": "New South Wales, Australia",
+        "sources": [
+          {
+            "name": "Brisbane Times",
+            "url": "https://www.brisbanetimes.com.au/national/nsw/one-shower-after-another-sydney-braces-for-sodden-christmas-as-winds-lash-coastline-20261225-p61or0.html"
+          },
+          {
+            "name": "New South Wales State Emergency Service via Medianet",
+            "url": "https://newshub.medianet.com.au/2026/12/media-release-christmas-day-floods-and-storms-impact-nsw/188032/"
+          },
+          {
+            "name": "ABC News Australia",
+            "url": "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796"
+          }
+        ]
+      },
+      {
+        "summary": "During Christmas Day Mass at St. Peter’s Basilica, Pope Leo XIV warned against putting economic interests ahead of human dignity and described artificial intelligence and technological progress as posing increasingly urgent challenges. He contrasted the vulnerability of the infant Jesus with a culture that prizes efficiency and individual success.",
+        "category": "Religion",
+        "title": "Pope Leo XIV addresses AI and human dignity in Christmas Day homily",
+        "event_date": "2026-12-25",
+        "candidate_id": "pope-leo-christmas-day-ai-homily",
+        "geography": "Vatican City",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e"
+          },
+          {
+            "name": "Holy See Press Office",
+            "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/24/261124b.html"
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "target_date": "2026-12-25"
+  },
+  "metadata": {
+    "responseId": "resp_0333df0ee9e78410006b2e4e84abf087d2958758578bba512a",
+    "requestId": "req_91cab697293247eda58d8e9c7cfd339f",
+    "responseModel": "gpt-6.2-sol",
+    "reasoningTokens": 948,
+    "inputTokens": 46640,
+    "outputTokens": 1796,
+    "webSearchCalls": 7,
+    "stage": "discovery",
+    "targetDate": "2026-12-25",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "httpStatus": 200,
+    "durationMs": 43523,
+    "attemptDurationMs": 43524,
+    "softTimeoutMs": 300000,
+    "timeoutMs": 600000,
+    "background": true,
+    "promptVersion": "quiet-collection-v1",
+    "slot": 6
+  }
+}
