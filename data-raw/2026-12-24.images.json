@@ -17,6 +17,13 @@
       "quality": "medium",
       "prompt_version": "quiet-illustration-v1",
       "completed_at": "2026-12-25T09:09:10.347Z"
+    },
+    "f268b5301f422363576061ff7cd8e14acc8e6e181fc310b3fb9227d2e3a54405": {
+      "status": "claimed",
+      "claimed_at": "2026-12-25T09:09:12.532Z",
+      "model": "gpt-image-2.6-sunburst",
+      "quality": "medium",
+      "prompt_version": "quiet-illustration-v1"
     }
   }
 }
