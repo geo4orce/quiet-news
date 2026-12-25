@@ -943,10 +943,10 @@
         "request": {
           "fingerprint": "62a8c478bf78d23e53dc0979a2e4e921a58b775c5035ada3d7a0fa994b2b2ea5",
           "claimId": "c8d1ce9a-1a7b-4bf9-9955-b4466765c201",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-25T08:07:50.650Z",
-          "responseId": null
+          "responseId": "resp_023c088bb4976e10006b2e245ab55c87d2a51bd87273f12f46"
         },
         "result": null,
         "observedAt": "2026-12-25T08:07:50.537Z"
