@@ -172,6 +172,86 @@
         },
         "observedAt": "2026-12-25T11:07:44.558Z",
         "capturedAt": "2026-12-25T11:08:28.164Z"
+      },
+      {
+        "slot": 12,
+        "fromHour": 6,
+        "priorStories": [
+          {
+            "headline": "Christmas Eve storms prompt evacuations and disrupt travel",
+            "body": "Officials ordered evacuations Thursday evening in parts of Norwich, Bozrah and Franklin along Connecticut’s Yantic River. Norwich Fire Chief Sam Wilson said crews had moved close to 100 people out of floodwaters.\n\nAbout 200,000 utility customers were without power Thursday night, mostly in the Northeast, according to PowerOutage.com figures reported by the Associated Press. ABC News reported that FlightAware had logged more than 600 flight cancellations and nearly 6,000 delays by late Thursday.",
+            "sources": [
+              {
+                "name": "City of Norwich",
+                "url": "https://www.norwichct.gov/AlertCenter.aspx?AID=Storm-Update-24"
+              },
+              {
+                "name": "CT Insider",
+                "url": "https://www.ctinsider.com/news/article/norwich-yantic-river-flooding-christmas-eve-storm-22596997.php"
+              },
+              {
+                "name": "ABC News",
+                "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f"
+              }
+            ]
+          },
+          {
+            "headline": "Kinshasa floods and landslides kill 115",
+            "body": "The government of the Democratic Republic of the Congo said Thursday that floods and landslides in the capital, Kinshasa, had killed 115 people after two bouts of heavy rain this week. Twelve people were missing, and search and rescue operations were still underway.\n\nKinshasa’s provincial health division said 81 of the deaths occurred Wednesday and Thursday and that at least 5,600 households were affected.",
+            "sources": [
+              {
+                "name": "Agence Congolaise de Presse",
+                "url": "https://acp.cd/nation/rdc-115-morts-et-12-personnes-disparues-bilan-des-pluies-torrentielles-a-kinshasagouvernement/"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e"
+              }
+            ]
+          },
+          {
+            "headline": "Pakistan official says funeral bombing killed 27",
+            "body": "A bomb struck a funeral Thursday in Qambar Khel, in northwestern Pakistan’s Khyber Pakhtunkhwa province. Provincial government spokesperson Samar Haroon Bilour said 27 people were killed. Reports on the number of wounded differed: police and rescue officials cited by the Associated Press put it at about 20, while officials cited by Geo News put it at 52.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/85b9b651ac246fdf24edbb4fc076f188"
+              },
+              {
+                "name": "Geo News",
+                "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber"
+              }
+            ]
+          },
+          {
+            "headline": "Judge orders ICE to restore detainee listings",
+            "body": "A federal judge ordered Immigration and Customs Enforcement to put people with final deportation orders back in its public detainee locator. ICE had removed them from the online tool under a policy it adopted in September, making it harder for families and lawyers to find where they were being held.\n\nJudge Allison Burroughs found that other ways of locating detainees were often slow, unreliable or ineffective. The order is temporary while a lawsuit brought by immigrant legal services organizations proceeds.",
+            "sources": [
+              {
+                "name": "ACLU of Massachusetts",
+                "url": "https://www.aclum.org/press-releases/federal-court-orders-ice-to-stop-hiding-the-location-of-detained-people/"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/b269c667ce2b09375d64bc379ea054b9"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "a095de7e4af442127e3c462464beb691e4ce7234e1fcdbb051428b607308d3a4",
+          "claimId": "0a711372-1b6f-4dad-95ec-0d814d37592b",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-25T17:07:52.138Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-25T17:07:52.060Z"
       }
     ],
     "sift": null
