@@ -511,10 +511,10 @@
         "request": {
           "fingerprint": "b617f9ffd5f4e60df09d9849f884afce712b3159a62b37730a53dcaaef076780",
           "claimId": "87206bd8-af0e-40ba-8bb9-b6d725b8b64f",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-25T23:07:47.896Z",
-          "responseId": null
+          "responseId": "resp_09120a974b6d9d09006b2ef747b95087d2b27b0d946c73d0ea"
         },
         "result": null,
         "observedAt": "2026-12-25T23:07:47.803Z"
