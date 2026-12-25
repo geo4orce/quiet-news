@@ -245,13 +245,199 @@
         "request": {
           "fingerprint": "a095de7e4af442127e3c462464beb691e4ce7234e1fcdbb051428b607308d3a4",
           "claimId": "0a711372-1b6f-4dad-95ec-0d814d37592b",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-25T17:07:52.138Z",
           "responseId": "resp_0f3cb5b949561f69006b2ea2eca45487d2bd3fd346174e687c"
         },
-        "result": null,
-        "observedAt": "2026-12-25T17:07:52.060Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Finnish President Alexander Stubb said Friday that the object Finland shot down in its airspace on December 23 was very likely a Russian cruise missile carrying explosives. He said Finnish authorities had no reason to believe it had been deliberately directed at Finland.",
+                "category": "Diplomacy and security",
+                "title": "Finland says object shot down December 23 was likely a Russian cruise missile",
+                "event_date": "2026-12-25",
+                "candidate_id": "finland-identifies-downed-object-dec25",
+                "geography": "Finland",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/bb36b7a2ce3ce3b6762454b486165257"
+                  },
+                  {
+                    "name": "Euronews",
+                    "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+                  }
+                ]
+              },
+              {
+                "summary": "Russia’s Defense Ministry accused Ukraine on Friday of more than 3,000 violations of the Christmas ceasefire in the preceding 24 hours, a claim the Associated Press could not independently verify. Ukrainian officials reported civilian casualties in Russian attacks during the truce, including two deaths in Donetsk region on Thursday. Kremlin spokesperson Dmitry Peskov said Friday that Moscow had received no concrete proposal to extend the pause; Ukrainian President Volodymyr Zelenskyy had publicly called for a longer truce on Thursday.",
+                "category": "War and diplomacy",
+                "title": "Russia and Ukraine report further Christmas ceasefire violations",
+                "event_date": "2026-12-25",
+                "candidate_id": "ukraine-russia-christmas-truce-dec25",
+                "geography": "Ukraine and Russia",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-b2d225c16d8643a3b0d788f915843cb0"
+                  },
+                  {
+                    "name": "Agence France-Presse",
+                    "url": "https://www.afp.com/ar/node/3859564"
+                  },
+                  {
+                    "name": "Radio Free Europe/Radio Liberty",
+                    "url": "https://www.rferl.org/amp/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+                  }
+                ]
+              },
+              {
+                "summary": "Japan’s Defense Ministry released preliminary findings Friday on its handling of the September death of a Ground Self-Defense Force officer after unofficial training. Defense Minister Shinjiro Koizumi acknowledged that he had not actively sought further information after receiving internal reports. He directed officials to promptly flag serious incidents even when they occur outside official duties. The investigation is ongoing.",
+                "category": "Government oversight",
+                "title": "Japan’s defense minister acknowledges reporting failures after officer’s death",
+                "event_date": "2026-12-25",
+                "candidate_id": "japan-defense-officer-death-preliminary-findings",
+                "geography": "Japan",
+                "sources": [
+                  {
+                    "name": "Japan Ministry of Defense",
+                    "url": "https://www.mod.go.jp/j/press/kisha/2026/1225a.html"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/japan-army-assault-death-defense-koizumi-847c171aa2a96fb5233bd0955cd20d0e"
+                  }
+                ]
+              },
+              {
+                "summary": "Versant Power reported about 43,400 customer outages and Central Maine Power reported more than 76,600 on Friday morning after heavy rain and strong winds swept through Maine. The National Weather Service office in Caribou warned that fallen trees and power lines made travel hazardous in Washington, Hancock, Penobscot and Piscataquis counties.",
+                "category": "Weather",
+                "title": "More than 120,000 Maine utility customers lose power on Christmas morning",
+                "event_date": "2026-12-25",
+                "candidate_id": "maine-christmas-morning-storm-outages",
+                "geography": "Maine, United States",
+                "sources": [
+                  {
+                    "name": "Bangor Daily News",
+                    "url": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storm-flooding-power-outages-rain-wind/"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/holiday-travel-christmas-storms-0eebcec812ed50b7eaac1e8b51618dbe"
+                  }
+                ]
+              },
+              {
+                "summary": "The Yantic River gauge recorded 14.29 feet at 12:45 a.m. and again at 1:45 a.m. Friday. The river fell to 13.07 feet by 7:45 a.m., still above the 11-foot major flood threshold. The mandatory evacuation order issued Thursday evening for designated flood-prone areas of Norwich, Bozrah and Franklin remained in effect at that morning reading.",
+                "category": "Weather",
+                "title": "Yantic River recedes but remains above major flood stage Friday morning",
+                "event_date": "2026-12-25",
+                "candidate_id": "yantic-river-christmas-morning-flood-level",
+                "geography": "New London County, Connecticut, United States",
+                "sources": [
+                  {
+                    "name": "City of Norwich",
+                    "url": "https://norwichct.gov/AlertCenter.aspx?AID=Storm-Update-24"
+                  },
+                  {
+                    "name": "NBC Connecticut",
+                    "url": "https://www.nbcconnecticut.com/weather-news/live-updates-flooding-power-outages-storm-damage-in-connecticut-on-christmas-day/3808772/"
+                  },
+                  {
+                    "name": "ForecastQuant",
+                    "url": "https://forecastquant.com/news/norwich-yantic-river-mandatory-evacuation-near-record-14-5-foot-crest/"
+                  }
+                ]
+              },
+              {
+                "summary": "Ausgrid data showed about 13,400 customers affected by unplanned outages at 5 p.m. Friday, mostly in the Sydney basin. The New South Wales State Emergency Service reported responding to 850 incidents, including nine flood rescues, earlier in the day. ABC News Australia later reported that emergency crews had rescued 34 people after their cars became trapped in floodwater. Just after 6 p.m., the agency issued a warning for parts of Newcastle and surrounding suburbs, saying flash flooding was occurring.",
+                "category": "Weather",
+                "title": "Christmas Day storms cut power around Sydney and cause flash flooding in Newcastle",
+                "event_date": "2026-12-25",
+                "candidate_id": "nsw-christmas-storm-outages",
+                "geography": "New South Wales, Australia",
+                "sources": [
+                  {
+                    "name": "New South Wales State Emergency Service",
+                    "url": "https://www.ses.nsw.gov.au/news/christmas-day-floods-and-storms-impact-nsw"
+                  },
+                  {
+                    "name": "ABC News Australia",
+                    "url": "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796"
+                  },
+                  {
+                    "name": "Brisbane Times",
+                    "url": "https://www.brisbanetimes.com.au/national/nsw/one-shower-after-another-sydney-braces-for-sodden-christmas-as-winds-lash-coastline-20261225-p61or0.html"
+                  }
+                ]
+              },
+              {
+                "summary": "At Christmas Day Mass in St. Peter’s Basilica, Pope Leo XIV spoke about challenges posed by artificial intelligence and other technological advances. He contrasted the vulnerability of the infant Jesus with a culture that prizes efficiency and individual success, and linked war, injustice and violence to a disregard for human dignity.",
+                "category": "Religion",
+                "title": "Pope Leo XIV addresses AI and human dignity in Christmas Day homily",
+                "event_date": "2026-12-25",
+                "candidate_id": "pope-leo-christmas-day-ai-homily",
+                "geography": "Vatican City",
+                "sources": [
+                  {
+                    "name": "Vatican News",
+                    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-war-injustices-stem-from-failure-recognize-face-god-took-on.html"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e"
+                  }
+                ]
+              },
+              {
+                "summary": "In his noon Christmas message and Urbi et Orbi blessing from St. Peter’s Basilica, Pope Leo XIV drew attention to the suffering of children in Ukraine, Gaza and Sudan. He also spoke about homelessness and loneliness and thanked people working to resolve conflicts.",
+                "category": "Religion",
+                "title": "Pope Leo XIV highlights children affected by war in Christmas blessing",
+                "event_date": "2026-12-25",
+                "candidate_id": "pope-leo-christmas-urbi-et-orbi",
+                "geography": "Vatican City",
+                "sources": [
+                  {
+                    "name": "Vatican News",
+                    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-25"
+          },
+          "metadata": {
+            "responseId": "resp_0f3cb5b949561f69006b2ea2eca45487d2bd3fd346174e687c",
+            "requestId": "req_eb494e65c96b4e77a80517288b39c30a",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1312,
+            "inputTokens": 57709,
+            "outputTokens": 3575,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-25",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 69697,
+            "attemptDurationMs": 69697,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 12
+          }
+        },
+        "observedAt": "2026-12-25T17:07:52.060Z",
+        "capturedAt": "2026-12-25T17:09:01.835Z"
       }
     ],
     "sift": null
