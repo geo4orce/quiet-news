@@ -943,13 +943,295 @@
         "request": {
           "fingerprint": "62a8c478bf78d23e53dc0979a2e4e921a58b775c5035ada3d7a0fa994b2b2ea5",
           "claimId": "c8d1ce9a-1a7b-4bf9-9955-b4466765c201",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-25T08:07:50.650Z",
           "responseId": "resp_023c088bb4976e10006b2e245ab55c87d2a51bd87273f12f46"
         },
-        "result": null,
-        "observedAt": "2026-12-25T08:07:50.537Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Officials in Norwich, Bozrah and Franklin ordered evacuations in designated areas along Connecticut’s Yantic River on Thursday evening. Norwich Fire Chief Sam Wilson said crews had moved close to 100 people out of floodwaters. FlightAware recorded more than 600 cancellations and nearly 6,000 delays, ABC News reported late Thursday. About 200,000 utility customers were without power Thursday night, primarily in the Northeast, according to PowerOutage.com figures reported by the Associated Press.",
+                "category": "Weather",
+                "title": "Christmas Eve storms prompt Connecticut evacuations and disrupt flights",
+                "event_date": "2026-12-24",
+                "candidate_id": "us-christmas-eve-storm-travel-impacts",
+                "geography": "United States, including Connecticut and New York",
+                "sources": [
+                  {
+                    "name": "City of Norwich",
+                    "url": "https://www.norwichct.gov/AlertCenter.aspx?AID=Storm-Update-24"
+                  },
+                  {
+                    "name": "CT Insider",
+                    "url": "https://www.ctinsider.com/news/article/norwich-yantic-river-flooding-christmas-eve-storm-22596997.php"
+                  },
+                  {
+                    "name": "ABC News",
+                    "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f"
+                  }
+                ]
+              },
+              {
+                "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a six-hour, 20-minute spacewalk Thursday to prepare a failed cooling pump for replacement. A stuck component prevented them from finishing the disconnections, and the pump was not replaced. In an evening update, NASA said the crew was safe, the station’s other cooling loop was operating normally and the next repair spacewalk was scheduled for no earlier than December 27.",
+                "category": "Space",
+                "title": "Astronauts begin space station cooling repairs; failed pump remains in place",
+                "event_date": "2026-12-24",
+                "candidate_id": "iss-cooling-pump-repair-spacewalk",
+                "geography": "International Space Station, low Earth orbit",
+                "sources": [
+                  {
+                    "name": "NASA spacewalk report",
+                    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+                  },
+                  {
+                    "name": "NASA evening update",
+                    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+                  }
+                ]
+              },
+              {
+                "summary": "The Congolese government said Thursday that flooding and landslides in Kinshasa had killed 115 people across two episodes of heavy rain that week and that 12 people were missing. The provincial health division reported that 81 of the deaths occurred Wednesday and Thursday and that at least 5,600 households were affected. The government said search and rescue operations were continuing.",
+                "category": "Disaster",
+                "title": "Congo reports 115 deaths and 12 missing after Kinshasa floods",
+                "event_date": "2026-12-24",
+                "candidate_id": "kinshasa-floods-government-toll",
+                "geography": "Kinshasa, Democratic Republic of the Congo",
+                "sources": [
+                  {
+                    "name": "Agence Congolaise de Presse",
+                    "url": "https://acp.cd/nation/rdc-115-morts-et-12-personnes-disparues-bilan-des-pluies-torrentielles-a-kinshasagouvernement/"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e"
+                  }
+                ]
+              },
+              {
+                "summary": "The Amsterdam District Court issued an interim order directing Meta to stop offering its camera-equipped smart glasses in the Netherlands immediately. The court found the glasses could be used to record people without their knowledge. It also barred Meta from processing recordings of Dutch residents and using them to train AI models. Meta said it would appeal.",
+                "category": "Courts",
+                "title": "Dutch court orders Meta to halt smart-glasses sales in the Netherlands",
+                "event_date": "2026-12-24",
+                "candidate_id": "netherlands-meta-smart-glasses-interim-order",
+                "geography": "Netherlands",
+                "sources": [
+                  {
+                    "name": "Amsterdam District Court",
+                    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+                  },
+                  {
+                    "name": "Reuters via Euronext",
+                    "url": "https://live.euronext.com/en/financial-news/meta-ordered-halt-sales-smart-glasses-netherlands"
+                  }
+                ]
+              },
+              {
+                "summary": "U.S. District Judge Allison Burroughs temporarily blocked a September policy under which Immigration and Customs Enforcement removed people with final deportation orders from its public detainee locator. The order requires ICE to resume listing those detainees while a lawsuit by immigrant legal services organizations proceeds. The judge found that alternatives to the online locator were often delayed, unreliable or ineffective.",
+                "category": "Courts",
+                "title": "Federal judge orders ICE to restore detainee listings while lawsuit proceeds",
+                "event_date": "2026-12-24",
+                "candidate_id": "ice-detainee-locator-temporary-order",
+                "geography": "Massachusetts, United States",
+                "sources": [
+                  {
+                    "name": "ACLU of Massachusetts",
+                    "url": "https://www.aclum.org/press-releases/federal-court-orders-ice-to-stop-hiding-the-location-of-detained-people/"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/b269c667ce2b09375d64bc379ea054b9"
+                  }
+                ]
+              },
+              {
+                "summary": "Eastern Libyan commander Khalifa Haftar said in a speech Thursday that he was handing command of his forces to his son Saddam Haftar, who was appointed commander-in-chief earlier in the week. The Tripoli-based parliament criticized the appointment. The handover concerns forces based in eastern Libya, not a unified national military.",
+                "category": "Politics",
+                "title": "Khalifa Haftar announces handover of eastern Libyan military command to his son",
+                "event_date": "2026-12-24",
+                "candidate_id": "libya-haftar-command-handover",
+                "geography": "Libya",
+                "sources": [
+                  {
+                    "name": "Reuters via MarketScreener",
+                    "url": "https://ca.marketscreener.com/news/libya-s-khalifa-haftar-formally-hands-command-to-son-consolidating-family-s-grip-on-power-ce7959dbdb8cf327"
+                  },
+                  {
+                    "name": "Reuters via Internazionale",
+                    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/24/libya-s-khalifa-haftar-hands-command-over-divided-country-s-east-to-his-son"
+                  }
+                ]
+              },
+              {
+                "summary": "Turkey’s Defense Ministry said Thursday that it had begun the process of relinquishing ownership of its Russian-made S-400 air defense systems, without naming a recipient or giving a timetable. Reuters reported that components were being packed for shipment to Indonesia. Hürriyet Daily News reported that shipping began Thursday evening; neither government had publicly confirmed a delivery.",
+                "category": "Diplomacy",
+                "title": "Turkey says it has begun relinquishing its S-400 air defense systems",
+                "event_date": "2026-12-24",
+                "candidate_id": "turkey-s400-relinquishment-process",
+                "geography": "Turkey; Indonesia",
+                "sources": [
+                  {
+                    "name": "Anadolu Agency",
+                    "url": "https://f.aa.com.tr/en/turkiye/turkiye-began-process-to-relinquish-ownership-of-s-400-air-defense-defense-ministry/4169714"
+                  },
+                  {
+                    "name": "Reuters via Investing.com",
+                    "url": "https://www.investing.com/news/world-news/turkey-set-to-transfer-russian-s400-missile-systems-to-indonesia-sources-say-5104029"
+                  },
+                  {
+                    "name": "Hürriyet Daily News",
+                    "url": "https://www.hurriyetdailynews.com/turkiye-starts-shipping-s-400s-to-indonesia-reports-say-230990"
+                  }
+                ]
+              },
+              {
+                "summary": "Two Iraqi security sources told Reuters that at least five people died in an incident involving vehicles belonging to Kataib Hezbollah in Jurf al-Sakhar. The sources described it as an attack, and two militia officials also told the Associated Press that vehicles were struck. Iraqi authorities said they found no evidence of an airstrike or that the vehicles had been targeted. Iraq’s state news agency reported that the vehicles caught fire and that the cause was unclear.",
+                "category": "Public safety",
+                "title": "Deaths reported in incident involving Iraqi militia vehicles; cause disputed",
+                "event_date": "2026-12-24",
+                "candidate_id": "iraq-jurf-al-sakhar-disputed-vehicle-incident",
+                "geography": "Jurf al-Sakhar, Iraq",
+                "sources": [
+                  {
+                    "name": "Reuters via Internazionale",
+                    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/24/five-killed-in-iraq-militia-incident-cause-disputed"
+                  },
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+                  },
+                  {
+                    "name": "Rudaw",
+                    "url": "https://www.rudaw.net/english/categories/iraq/1080767/iraq-denies-airstrikes-in-longtime-kata-ib-hezbollah-stronghold"
+                  }
+                ]
+              },
+              {
+                "summary": "New York officials described a deal Thursday on changes to the Responsible Data Center Development Act, which Gov. Kathy Hochul signed December 23. The signed text provides for a one-year pause on certain new environmental approvals for data centers with peak demand of at least 20 megawatts. The announced deal would extend the pause for facilities of 36 megawatts or more through the end of 2027 and revise requirements for hearings and community benefits. Those changes require separate legislative action.",
+                "category": "State policy",
+                "title": "New York officials describe proposed data center changes after governor signs bill",
+                "event_date": "2026-12-24",
+                "candidate_id": "new-york-data-center-moratorium-agreement",
+                "geography": "New York, United States",
+                "sources": [
+                  {
+                    "name": "New York State Legislature, bill text and action history",
+                    "url": "https://www.nysenate.gov/legislation/bills/2025/A11560"
+                  },
+                  {
+                    "name": "New York State Senate, Sen. Kristen Gonzalez",
+                    "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing"
+                  },
+                  {
+                    "name": "Newsday",
+                    "url": "https://newsday.atexcloud.io/long-island/politics/hochul-data-centers-tq6qxggw"
+                  }
+                ]
+              },
+              {
+                "summary": "A bombing struck a funeral in Qambar Khel in Khyber Pakhtunkhwa province. Provincial government spokesperson Samar Haroon Bilour reported 27 deaths. Injury figures differed: the Associated Press cited police and rescue officials who reported about 20 wounded, while Geo News cited officials who put the number at 52. Dawn reported a separate count of at least 22 dead and 50 injured.",
+                "category": "Public safety",
+                "title": "Provincial spokesperson reports 27 killed in northwestern Pakistan funeral bombing",
+                "event_date": "2026-12-24",
+                "candidate_id": "pakistan-qambar-khel-funeral-bombing",
+                "geography": "Qambar Khel, Khyber Pakhtunkhwa, Pakistan",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/85b9b651ac246fdf24edbb4fc076f188"
+                  },
+                  {
+                    "name": "Geo News",
+                    "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber"
+                  },
+                  {
+                    "name": "Dawn",
+                    "url": "https://www.dawn.com/news/2053654/grief-turns-into-carnage-for-22-khyber-mourners"
+                  }
+                ]
+              },
+              {
+                "summary": "India’s shipping minister reported two Indian seafarers missing and three injured after the tanker MT Al Tarf was struck off Oman. Eight other Indian crew members and one Bangladeshi crew member were evacuated. Indian officials described the location as off Shinas. UK Maritime Trade Operations reported a separate tanker strike with casualties north of Sohar but did not name the vessel; its corrected warning for the Shinas incident said a tug attached to a tanker was struck. The warnings did not definitively link Al Tarf to either incident.",
+                "category": "Maritime security",
+                "title": "India reports two missing and three injured after tanker strike off Oman",
+                "event_date": "2026-12-24",
+                "candidate_id": "oman-sohar-tanker-strike",
+                "geography": "Gulf of Oman, off Oman",
+                "sources": [
+                  {
+                    "name": "The Indian Express",
+                    "url": "https://indianexpress.com/article/world/indian-seafarers-missing-projectile-strikes-oil-tanker-mt-al-tarf-gulf-of-oman-shinas-11019898/"
+                  },
+                  {
+                    "name": "UK Maritime Trade Operations warning reproduced by Defcon Level",
+                    "url": "https://www.defconlevel.com/alert/2026-12-24-ukmto-warning-268-26-ukmto-warning-268-26-attack-incident-date-24-dec-2026-incident-time-7-00-am-utc-0700z-source"
+                  },
+                  {
+                    "name": "UK Maritime Trade Operations, Warning 267-26 Update 001",
+                    "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26-update_001.pdf?rev=6c3b07f47f6a4a8fac7c40c42db711a5#page=1"
+                  },
+                  {
+                    "name": "ABC News",
+                    "url": "https://abcnews.com/amp/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063&offset=0"
+                  }
+                ]
+              },
+              {
+                "summary": "Pope Leo XIV celebrated Christmas Eve Mass at St. Peter’s Basilica, his second Christmas Eve Mass as pope. In his homily, he reflected on the birth of Jesus in Bethlehem and called on Christians to show God’s love in how they treat others.",
+                "category": "Religion",
+                "title": "Pope Leo XIV celebrates Christmas Eve Mass at St. Peter’s Basilica",
+                "event_date": "2026-12-24",
+                "candidate_id": "vatican-pope-leo-christmas-eve-mass",
+                "geography": "Vatican City",
+                "sources": [
+                  {
+                    "name": "Holy See, text of the homily",
+                    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261224-messa-notte-natale.html"
+                  },
+                  {
+                    "name": "Vatican News, homily recording",
+                    "url": "https://www.vaticannews.va/en/podcast/the-voice-of-the-pope/2026/12/24-12-2026-homily.html"
+                  },
+                  {
+                    "name": "Agence France-Presse via ABS-CBN News",
+                    "url": "https://www.abs-cbn.com/news/world/2026/12/25/pope-hopes-peace-of-christmas-will-spread-around-the-world-0714"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-24"
+          },
+          "metadata": {
+            "responseId": "resp_023c088bb4976e10006b2e245ab55c87d2a51bd87273f12f46",
+            "requestId": "req_2e4de01f0bcd4de489305fcb6a10af93",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1950,
+            "inputTokens": 83934,
+            "outputTokens": 5753,
+            "webSearchCalls": 11,
+            "stage": "discovery",
+            "targetDate": "2026-12-24",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 110597,
+            "attemptDurationMs": 110597,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 24
+          }
+        },
+        "observedAt": "2026-12-25T08:07:50.537Z",
+        "capturedAt": "2026-12-25T08:09:41.247Z"
       }
     ],
     "sift": null
