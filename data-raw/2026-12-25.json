@@ -77,10 +77,10 @@
         "request": {
           "fingerprint": "11a2a53f5cc0a29b31623511c79a5e37440cb6e37954b4f122e74020613f7989",
           "claimId": "96947a42-5628-4348-8588-1ff396038c2e",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-25T11:07:44.640Z",
-          "responseId": null
+          "responseId": "resp_0333df0ee9e78410006b2e4e84abf087d2958758578bba512a"
         },
         "result": null,
         "observedAt": "2026-12-25T11:07:44.558Z"
