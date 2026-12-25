@@ -1,97 +1,69 @@
 {
-  "edition_date": "2026-12-23",
-  "published_at": "2026-12-24T09:08:52.442Z",
-  "expires_at": "2026-12-25T10:00:00.000Z",
+  "edition_date": "2026-12-24",
+  "published_at": "2026-12-25T09:08:20.974Z",
+  "expires_at": "2026-12-26T10:00:00.000Z",
   "stories": [
     {
-      "headline": "Trump signs five-year farm bill into law",
-      "body": "President Donald Trump signed the first comprehensive farm bill since 2018. The five-year law updates farm subsidies and loan limits and allows year-round sales of gasoline containing 15% ethanol.\n\nIt also delays until October 2029 a requirement that states pay part of the cost of federal food assistance benefits under the Supplemental Nutrition Assistance Program, or SNAP.",
+      "headline": "Christmas Eve storms prompt evacuations and disrupt travel",
+      "body": "Officials ordered evacuations Thursday evening in parts of Norwich, Bozrah and Franklin along Connecticut’s Yantic River. Norwich Fire Chief Sam Wilson said crews had moved close to 100 people out of floodwaters.\n\nAbout 200,000 utility customers were without power Thursday night, mostly in the Northeast, according to PowerOutage.com figures reported by the Associated Press. ABC News reported that FlightAware had logged more than 600 flight cancellations and nearly 6,000 delays by late Thursday.",
       "sources": [
         {
-          "name": "The White House",
-          "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+          "name": "City of Norwich",
+          "url": "https://www.norwichct.gov/AlertCenter.aspx?AID=Storm-Update-24"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
+          "name": "CT Insider",
+          "url": "https://www.ctinsider.com/news/article/norwich-yantic-river-flooding-christmas-eve-storm-22596997.php"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f"
         }
       ]
     },
     {
-      "headline": "U.S. and China extend trade truce through July",
-      "body": "The United States and China agreed to extend their trade truce by six months, through July 10, Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said. The extension keeps existing tariff concessions and a pause on some Chinese rare-earth export restrictions in place.\n\nThe agreement is separate from the bill Congress passed that would restrict exports of advanced chips to China. That bill has not become law.",
+      "headline": "Kinshasa floods and landslides kill 115",
+      "body": "The government of the Democratic Republic of the Congo said Thursday that floods and landslides in the capital, Kinshasa, had killed 115 people after two bouts of heavy rain this week. Twelve people were missing, and search and rescue operations were still underway.\n\nKinshasa’s provincial health division said 81 of the deaths occurred Wednesday and Thursday and that at least 5,600 households were affected.",
+      "sources": [
+        {
+          "name": "Agence Congolaise de Presse",
+          "url": "https://acp.cd/nation/rdc-115-morts-et-12-personnes-disparues-bilan-des-pluies-torrentielles-a-kinshasagouvernement/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e"
+        }
+      ]
+    },
+    {
+      "headline": "Pakistan official says funeral bombing killed 27",
+      "body": "A bomb struck a funeral Thursday in Qambar Khel, in northwestern Pakistan’s Khyber Pakhtunkhwa province. Provincial government spokesperson Samar Haroon Bilour said 27 people were killed. Reports on the number of wounded differed: police and rescue officials cited by the Associated Press put it at about 20, while officials cited by Geo News put it at 52.",
       "sources": [
         {
           "name": "Associated Press",
-          "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+          "url": "https://apnews.com/article/85b9b651ac246fdf24edbb4fc076f188"
         },
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber"
         }
       ]
     },
     {
-      "headline": "Russian strikes kill at least 20 across Ukraine",
-      "body": "Russian missiles and drones struck Kyiv and other parts of Ukraine from Tuesday night into Wednesday. At least 20 people were killed, Reuters reported, citing local authorities.\n\nKyiv officials reported damage to the Podilskyi Bridge and disruptions to electric public transit. The International Committee of the Red Cross said a drone hit its Kyiv offices, injuring one employee and leaving parts of the building unusable.",
+      "headline": "Judge orders ICE to restore detainee listings",
+      "body": "A federal judge ordered Immigration and Customs Enforcement to put people with final deportation orders back in its public detainee locator. ICE had removed them from the online tool under a policy it adopted in September, making it harder for families and lawyers to find where they were being held.\n\nJudge Allison Burroughs found that other ways of locating detainees were often slow, unreliable or ineffective. The order is temporary while a lawsuit brought by immigrant legal services organizations proceeds.",
       "sources": [
         {
-          "name": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/world-news/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire-5102051"
+          "name": "ACLU of Massachusetts",
+          "url": "https://www.aclum.org/press-releases/federal-court-orders-ice-to-stop-hiding-the-location-of-detained-people/"
         },
-        {
-          "name": "International Committee of the Red Cross",
-          "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured"
-        },
-        {
-          "name": "Hromadske",
-          "url": "https://hromadske.ua/en/war/276403-russian-ballistic-missile-attacks-halt-electric-public-transport-in-kyiv-kill-at-least-two"
-        }
-      ]
-    },
-    {
-      "headline": "Russia–Ukraine holiday ceasefire period begins",
-      "body": "The first of three 48-hour holiday ceasefire periods agreed to by Russia and Ukraine began around 11 p.m. Wednesday in Kyiv, or 4 p.m. Eastern time. The United States brokered the agreement.\n\nBoth defense ministries said they would observe the ceasefire but reserved the right to respond to violations. It was not clear whether fighting had stopped across the front.",
-      "sources": [
-        {
-          "name": "Office of the President of Ukraine",
-          "url": "https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945"
-        },
-        {
-          "name": "BBC News via AOL",
-          "url": "https://www.aol.com/articles/ukraine-russia-two-day-christmas-210705000.html"
-        }
-      ]
-    },
-    {
-      "headline": "Nigerian court upholds ruling voiding Atiku’s nomination",
-      "body": "Nigeria’s Court of Appeal upheld a ruling invalidating the leadership of the opposition African Democratic Congress and decisions it made, including the nomination of former Vice President Atiku Abubakar for the January 16 presidential election, according to Reuters and Channels Television.\n\nThe party’s campaign said it would appeal to the Supreme Court and disputed that the ruling directly decided whether Atiku could run.",
-      "sources": [
-        {
-          "name": "Channels Television",
-          "url": "https://www.channelstv.com/2026/12/23/appeal-court-upholds-judgement-sacking-mark-led-adc-exco-voiding-atikus-candidacy/"
-        },
-        {
-          "name": "Reuters via KTWB",
-          "url": "https://ktwb.com/2026/12/23/nigerian-appeals-court-upholds-annulment-of-atikus-presidential-nomination/"
-        },
-        {
-          "name": "TheCable",
-          "url": "https://www.thecable.ng/adc-heads-to-supreme-court-over-appeal-court-judgment-nullifying-mark-led-leadership-insists-atiku-remains-candidate/"
-        }
-      ]
-    },
-    {
-      "headline": "Vicente Sotto sworn in as Philippine vice president",
-      "body": "Vicente “Tito” Sotto III took office as Philippine vice president after both chambers of Congress confirmed him. President Ferdinand Marcos Jr. nominated Sotto to replace Sara Duterte, whom the Senate, sitting as an impeachment court, removed from office on December 17. Sotto took the oath Thursday morning in Manila, while it was still Wednesday in the eastern United States.",
-      "sources": [
         {
           "name": "Associated Press",
-          "url": "https://apnews.com/article/da28c4cb3c5ddf58817cbd51cd6d2111"
-        },
-        {
-          "name": "GMA News",
-          "url": "https://www.gmanetwork.com/news/topstories/nation/1013585/tito-sotto-sworn-in-as-16th-philippine-vice-president/story/?just_in="
+          "url": "https://apnews.com/article/b269c667ce2b09375d64bc379ea054b9"
         }
       ]
     }
