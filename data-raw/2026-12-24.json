@@ -1340,12 +1340,184 @@
       "request": {
         "fingerprint": "cb122f0a75cf6cbed4aebf4ad35e0bd8a20b2598747d0121d355a8721489e924",
         "claimId": "60fa85fe-6ebd-4d11-8e59-ffaedd4399a2",
-        "status": "in_progress",
+        "status": "completed",
         "attempts": 1,
         "startedAt": "2026-12-25T09:07:46.117Z",
         "responseId": "resp_0cce825b8129d6eb006b2e3265eb0887d29535b7aff07181ee"
       },
-      "result": null
+      "result": {
+        "output": {
+          "rejections": [
+            {
+              "candidate_id": "bethlehem-christmas-eve-gathering",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "iraq-jurf-al-sakhar-disputed-vehicle-incident",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "iss-cooling-pump-repair-spacewalk",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "lebanon-hezbollah-christmas-protest-pause",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "libya-haftar-command-handover",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "macron-pezeshkian-call",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "malaysia-umno-opposition-declaration",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "myanmar-christmas-military-pause",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "netherlands-meta-smart-glasses-interim-order",
+              "code": "narrow_interest"
+            },
+            {
+              "candidate_id": "new-york-data-center-moratorium-agreement",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "oman-khasab-tanker-incident",
+              "code": "weak_support"
+            },
+            {
+              "candidate_id": "oman-shinas-anchored-tanker-incident",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "oman-sohar-tanker-strike",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "seoul-han-hak-ja-appeal-sentence",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "trump-chip-export-bill-signing-intent",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "turkey-s400-relinquishment-process",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "ukraine-russia-december-remains-exchange",
+              "code": "insufficient_materiality"
+            },
+            {
+              "candidate_id": "ukraine-truce-monitoring-european-extension-call",
+              "code": "incremental_update"
+            },
+            {
+              "candidate_id": "vatican-pope-leo-christmas-eve-mass",
+              "code": "narrow_interest"
+            }
+          ],
+          "stories": [
+            {
+              "body": "Officials ordered evacuations Thursday evening in parts of Norwich, Bozrah and Franklin along Connecticut’s Yantic River. Norwich Fire Chief Sam Wilson said crews had moved close to 100 people out of floodwaters.\n\nAbout 200,000 utility customers were without power Thursday night, mostly in the Northeast, according to PowerOutage.com figures reported by the Associated Press. ABC News reported that FlightAware had logged more than 600 flight cancellations and nearly 6,000 delays by late Thursday.",
+              "candidate_id": "us-christmas-eve-storm-travel-impacts",
+              "headline": "Christmas Eve storms prompt evacuations and disrupt travel",
+              "sources": [
+                {
+                  "name": "City of Norwich",
+                  "url": "https://www.norwichct.gov/AlertCenter.aspx?AID=Storm-Update-24"
+                },
+                {
+                  "name": "CT Insider",
+                  "url": "https://www.ctinsider.com/news/article/norwich-yantic-river-flooding-christmas-eve-storm-22596997.php"
+                },
+                {
+                  "name": "ABC News",
+                  "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+                },
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f"
+                }
+              ]
+            },
+            {
+              "body": "The government of the Democratic Republic of the Congo said Thursday that floods and landslides in the capital, Kinshasa, had killed 115 people after two bouts of heavy rain this week. Twelve people were missing, and search and rescue operations were still underway.\n\nKinshasa’s provincial health division said 81 of the deaths occurred Wednesday and Thursday and that at least 5,600 households were affected.",
+              "candidate_id": "kinshasa-floods-government-toll",
+              "headline": "Kinshasa floods and landslides kill 115",
+              "sources": [
+                {
+                  "name": "Agence Congolaise de Presse",
+                  "url": "https://acp.cd/nation/rdc-115-morts-et-12-personnes-disparues-bilan-des-pluies-torrentielles-a-kinshasagouvernement/"
+                },
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e"
+                }
+              ]
+            },
+            {
+              "body": "A bomb struck a funeral Thursday in Qambar Khel, in northwestern Pakistan’s Khyber Pakhtunkhwa province. Provincial government spokesperson Samar Haroon Bilour said 27 people were killed. Reports on the number of wounded differed: police and rescue officials cited by the Associated Press put it at about 20, while officials cited by Geo News put it at 52.",
+              "candidate_id": "pakistan-qambar-khel-funeral-bombing",
+              "headline": "Pakistan official says funeral bombing killed 27",
+              "sources": [
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/85b9b651ac246fdf24edbb4fc076f188"
+                },
+                {
+                  "name": "Geo News",
+                  "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber"
+                }
+              ]
+            },
+            {
+              "body": "A federal judge ordered Immigration and Customs Enforcement to put people with final deportation orders back in its public detainee locator. ICE had removed them from the online tool under a policy it adopted in September, making it harder for families and lawyers to find where they were being held.\n\nJudge Allison Burroughs found that other ways of locating detainees were often slow, unreliable or ineffective. The order is temporary while a lawsuit brought by immigrant legal services organizations proceeds.",
+              "candidate_id": "ice-detainee-locator-temporary-order",
+              "headline": "Judge orders ICE to restore detainee listings",
+              "sources": [
+                {
+                  "name": "ACLU of Massachusetts",
+                  "url": "https://www.aclum.org/press-releases/federal-court-orders-ice-to-stop-hiding-the-location-of-detained-people/"
+                },
+                {
+                  "name": "Associated Press",
+                  "url": "https://apnews.com/article/b269c667ce2b09375d64bc379ea054b9"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "responseId": "resp_0cce825b8129d6eb006b2e3265eb0887d29535b7aff07181ee",
+          "requestId": "req_55686e8d200b419698ed9697c1c5a98a",
+          "responseModel": "gpt-6.2-sol",
+          "reasoningTokens": 670,
+          "inputTokens": 7944,
+          "outputTokens": 2295,
+          "webSearchCalls": 0,
+          "stage": "sift",
+          "targetDate": "2026-12-24",
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "attempts": 1,
+          "httpStatus": 200,
+          "durationMs": 32790,
+          "attemptDurationMs": 32790,
+          "softTimeoutMs": 180000,
+          "timeoutMs": 600000,
+          "background": true,
+          "promptVersion": "quiet-sift-v8"
+        }
+      }
     }
   }
 }
