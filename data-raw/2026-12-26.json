@@ -99,10 +99,10 @@
         "request": {
           "fingerprint": "8773893ad45ce54b6845ca5194b7d66c8a5cccf70c7ebf646cefdc9f6d8dbd83",
           "claimId": "b175811d-dd26-4dd2-ab4e-ef57035752e7",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-26T11:07:47.323Z",
-          "responseId": null
+          "responseId": "resp_001ef5246e0b50a2006b2fa006786887d29b7c39e0fbb31877"
         },
         "result": null,
         "observedAt": "2026-12-26T11:07:47.267Z"
