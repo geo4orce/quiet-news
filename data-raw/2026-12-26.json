@@ -99,13 +99,137 @@
         "request": {
           "fingerprint": "8773893ad45ce54b6845ca5194b7d66c8a5cccf70c7ebf646cefdc9f6d8dbd83",
           "claimId": "b175811d-dd26-4dd2-ab4e-ef57035752e7",
-          "status": "in_progress",
+          "status": "completed",
           "attempts": 1,
           "startedAt": "2026-12-26T11:07:47.323Z",
           "responseId": "resp_001ef5246e0b50a2006b2fa006786887d29b7c39e0fbb31877"
         },
-        "result": null,
-        "observedAt": "2026-12-26T11:07:47.267Z"
+        "result": {
+          "output": {
+            "candidates": [
+              {
+                "summary": "Indonesia’s Defence Ministry said it had no agreement or plans to acquire Turkey’s Russian-made S-400 air defense systems and that no transfer was taking place. Reuters had reported on December 24, citing two people familiar with the matter, that Turkey was preparing to begin the transfer. Turkey’s Defence Ministry had said it had begun the process of relinquishing the systems but had not named a destination or given a timetable.",
+                "category": "Defense and diplomacy",
+                "title": "Indonesia denies plans to acquire Turkey’s S-400 systems",
+                "event_date": "2026-12-26",
+                "candidate_id": "indonesia-denies-turkey-s400-transfer",
+                "geography": "Indonesia; Turkey",
+                "sources": [
+                  {
+                    "name": "Reuters via AOL",
+                    "url": "https://www.aol.com/articles/indonesia-denies-planning-buy-400-065556000.html"
+                  },
+                  {
+                    "name": "Reuters via The Straits Times",
+                    "url": "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
+                  }
+                ]
+              },
+              {
+                "summary": "Finland’s Border Guard said a Russian military An-124 transport aircraft was suspected of entering Finnish airspace off Porvoo on December 25 and that the suspected incursion lasted about two minutes. A preliminary investigation remained underway. The case concerns a separate incident from the object Finland shot down on December 23.",
+                "category": "Defense and diplomacy",
+                "title": "Finnish Border Guard identifies aircraft in suspected Porvoo incursion",
+                "event_date": "2026-12-26",
+                "candidate_id": "finland-border-guard-porvoo-aircraft-update",
+                "geography": "Porvoo, Finland",
+                "sources": [
+                  {
+                    "name": "Nordic Security Watch",
+                    "url": "https://war.zerwiz.org/briefings/2026-12-26/"
+                  },
+                  {
+                    "name": "Agence France-Presse",
+                    "url": "https://www.afp.com/en/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
+                  }
+                ]
+              },
+              {
+                "summary": "Ukrainian emergency services reported that one person was killed and 13 were hospitalized after the Russian strikes on Kyiv that followed the end of the Christmas truce. Earlier reports had put the number of injured at 11 and had not reported a death.",
+                "category": "War and conflict",
+                "title": "Kyiv casualty update records one death and 13 hospitalized",
+                "event_date": "2026-12-26",
+                "candidate_id": "kyiv-post-truce-strike-casualty-update",
+                "geography": "Kyiv, Ukraine",
+                "sources": [
+                  {
+                    "name": "Associated Press",
+                    "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0"
+                  },
+                  {
+                    "name": "The Kyiv Independent",
+                    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+                  },
+                  {
+                    "name": "Hromadske",
+                    "url": "https://hromadske.ua/viyna/276575-vnochi-rosiiany-atakuvaly-kyyiv-balistykoiu-narazi-u-stolytsi-vidomo-pro-11-postrazdalykh"
+                  }
+                ]
+              },
+              {
+                "summary": "Officials said Meghalaya deployed its State Disaster Response Force to search for miners feared trapped after a coal mine explosion in East Jaintia Hills and called in the national response force. Assam police reported eight workers killed, while the local police superintendent said his team had not recovered bodies or confirmed deaths at the mine on Friday night.",
+                "category": "Disaster and emergency response",
+                "title": "Meghalaya deploys search team after coal mine blast",
+                "event_date": "2026-12-26",
+                "candidate_id": "meghalaya-coal-mine-blast-search-deployment",
+                "geography": "East Jaintia Hills, Meghalaya, India",
+                "sources": [
+                  {
+                    "name": "Press Trust of India via ThePrint",
+                    "url": "https://theprint.in/india/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/3136794/"
+                  }
+                ]
+              },
+              {
+                "summary": "Rescuers were searching for a missing girl in Tulail after an avalanche killed three people, local officials said. In a separate incident near Banihal, four people died when a boulder struck their vehicle. Heavy snowfall disrupted road travel, and Srinagar airport said airlines suspended all flights to and from the airport for December 26.",
+                "category": "Severe weather",
+                "title": "Search continues after deadly Kashmir avalanche as snow disrupts travel",
+                "event_date": "2026-12-26",
+                "candidate_id": "kashmir-snowfall-avalanche-search",
+                "geography": "Jammu and Kashmir, India",
+                "sources": [
+                  {
+                    "name": "Reuters via WSAU",
+                    "url": "https://wsau.com/2026/12/26/avalanche-falling-boulder-kill-seven-in-indian-kashmir-after-heavy-snowfall/"
+                  },
+                  {
+                    "name": "CNA",
+                    "url": "https://www.channelnewsasia.com/asia/kashmir-snowfall-avalanche-kill-seven-6737471"
+                  },
+                  {
+                    "name": "Omni",
+                    "url": "https://omni.se/fyraaring-bland-de-doda-i-lavin-i-kashmir/a/Br3K6l"
+                  }
+                ]
+              }
+            ],
+            "withdrawals": [],
+            "target_date": "2026-12-26"
+          },
+          "metadata": {
+            "responseId": "resp_001ef5246e0b50a2006b2fa006786887d29b7c39e0fbb31877",
+            "requestId": "req_c88dfd4bed204361a32680ec5f5ea281",
+            "responseModel": "gpt-6.2-sol",
+            "reasoningTokens": 1221,
+            "inputTokens": 57332,
+            "outputTokens": 2586,
+            "webSearchCalls": 7,
+            "stage": "discovery",
+            "targetDate": "2026-12-26",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "attempts": 1,
+            "httpStatus": 200,
+            "durationMs": 52423,
+            "attemptDurationMs": 52424,
+            "softTimeoutMs": 300000,
+            "timeoutMs": 600000,
+            "background": true,
+            "promptVersion": "quiet-collection-v1",
+            "slot": 6
+          }
+        },
+        "observedAt": "2026-12-26T11:07:47.267Z",
+        "capturedAt": "2026-12-26T11:08:39.747Z"
       }
     ],
     "sift": null
