@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-26",
+  "runs": [],
+  "collection": {
+    "version": 1,
+    "batches": [
+      {
+        "slot": 6,
+        "fromHour": 0,
+        "priorStories": [
+          {
+            "headline": "Finland says downed object was likely a Russian missile",
+            "body": "Finnish President Alexander Stubb said Friday that the object Finland shot down after it entered Finnish airspace on December 23 was very likely a Russian cruise missile carrying explosives. He said authorities had no reason to believe it had been deliberately aimed at Finland.\n\nFinland summoned Russia’s ambassador to demand an explanation. The leaders of eight Nordic and Baltic countries said they would strengthen regional defenses, including air defense.",
+            "sources": [
+              {
+                "name": "Office of the President of Finland",
+                "url": "https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257"
+              },
+              {
+                "name": "Euronews",
+                "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+              }
+            ]
+          },
+          {
+            "headline": "Russia strikes Kyiv after Christmas truce ends",
+            "body": "Russia struck Kyiv around midnight local time, about an hour after a 48-hour Christmas truce expired. Kyiv’s military administration said at least 11 people were injured, and Mayor Vitali Klitschko said a strike on infrastructure disrupted water service.\n\nU.S. European Command said neither side had reported a major long-range strike during the truce. Both sides alleged violations along the front, and Ukrainian officials reported civilian casualties during the pause.",
+            "sources": [
+              {
+                "name": "Agence France-Presse",
+                "url": "https://www.afp.com/en/russian-missiles-target-kyiv-after-christmas-truce-ends"
+              },
+              {
+                "name": "Kyiv City Military Administration",
+                "url": "https://t.me/VA_Kyiv/23623"
+              },
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/US%2Bmilitary%2Bsays%2Bno%2Bmajor%2Blong-range%2Battacks%2Breported%2Bduring%2BUkraine%2Bceasefire/27514724.html"
+              },
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+              }
+            ]
+          },
+          {
+            "headline": "Crowd crush kills at least 19 in Nigeria",
+            "body": "Police said at least 19 people were killed and 12 were injured Friday in a crowd crush in Calabar, the capital of Nigeria’s Cross River state. People had gathered at the City Boy Movement’s offices expecting a Christmas food handout. A police spokesperson told Reuters that no rice distribution was underway and investigators had not established what triggered the crush.",
+            "sources": [
+              {
+                "name": "Associated Press",
+                "url": "https://apnews.com/article/nigeria-stampede-christmas-charity-68c1070deab91b557bd06b8da8a0c24f"
+              },
+              {
+                "name": "Reuters via MarketScreener",
+                "url": "https://www.marketscreener.com/news/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout-ce7959dbda8ef424"
+              }
+            ]
+          },
+          {
+            "headline": "Landslides kill at least 17 in Ecuador",
+            "body": "Ecuador’s infrastructure minister said Friday evening that at least 17 people had died in landslides in the Esmeraldas and Atacames cantons. Heavy rain overnight into Christmas morning also flooded parts of the area, damaged homes and blocked roads. Authorities opened temporary shelter for affected families and sent crews to clear roads and pump out floodwater.",
+            "sources": [
+              {
+                "name": "Ecuador National Secretariat for Risk Management",
+                "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_166_Lluvias_29082026_al_25122026_16h19.pdf#page=12"
+              },
+              {
+                "name": "Teleamazonas",
+                "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/lluvias-navidad-inundaciones-cierres-viales-esmeraldas-136914/"
+              },
+              {
+                "name": "Reuters via StreetInsider",
+                "url": "https://new.streetinsider.com/Reuters/Ecuador%2Blandslides%2Btriggered%2Bby%2Bheavy%2Brains%2Bkill%2B17/27514802.html"
+              }
+            ]
+          },
+          {
+            "headline": "Japan breach may have exposed 300,000 people’s data",
+            "body": "Japan’s Digital Agency said Friday that unauthorized access to application services linked to the government’s Mynaportal may have exposed personal information for about 300,000 people. The data potentially exposed included about 9,000 national identification numbers and 11,000 bank account numbers.\n\nThe agency said it detected the unauthorized access and shut down the affected services on December 19. It was still investigating.",
+            "sources": [
+              {
+                "name": "Japan Digital Agency",
+                "url": "https://www.digital.go.jp/en/press/20261225_01"
+              },
+              {
+                "name": "Japan Digital Agency FAQ",
+                "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
+              }
+            ]
+          }
+        ],
+        "request": {
+          "fingerprint": "8773893ad45ce54b6845ca5194b7d66c8a5cccf70c7ebf646cefdc9f6d8dbd83",
+          "claimId": "b175811d-dd26-4dd2-ab4e-ef57035752e7",
+          "status": "submitting",
+          "attempts": 1,
+          "startedAt": "2026-12-26T11:07:47.323Z",
+          "responseId": null
+        },
+        "result": null,
+        "observedAt": "2026-12-26T11:07:47.267Z"
+      }
+    ],
+    "sift": null
+  }
+}
