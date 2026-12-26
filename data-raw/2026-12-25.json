@@ -745,10 +745,10 @@
         "request": {
           "fingerprint": "8ce60e5cda70edd83b1751141ca3f5a7a5f4b846f92fa2ff8c7966c59c898231",
           "claimId": "52c1e956-369b-43b7-87dc-e4b5796aff44",
-          "status": "submitting",
+          "status": "in_progress",
           "attempts": 1,
           "startedAt": "2026-12-26T08:07:54.076Z",
-          "responseId": null
+          "responseId": "resp_0e5a7c49442ee890006b2f75de477487d29a93f36a424553c4"
         },
         "result": null,
         "observedAt": "2026-12-26T08:07:53.940Z"
